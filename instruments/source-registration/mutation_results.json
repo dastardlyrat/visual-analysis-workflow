@@ -1,0 +1,44 @@
+[
+  {
+    "mutation_name": "omit_geometry_binding",
+    "detecting_test": "test_geometry_binding",
+    "detected": true,
+    "return_code": 1
+  },
+  {
+    "mutation_name": "permit_duplicate_properties",
+    "detecting_test": "test_duplicate_property",
+    "detected": true,
+    "return_code": 1
+  },
+  {
+    "mutation_name": "permit_native_null",
+    "detecting_test": "test_native_null",
+    "detected": true,
+    "return_code": 1
+  },
+  {
+    "mutation_name": "ignore_expected_digest",
+    "detecting_test": "test_digest_mismatch",
+    "detected": true,
+    "return_code": 1
+  },
+  {
+    "mutation_name": "ignore_encoded_limit",
+    "detecting_test": "test_encoded_limit",
+    "detected": true,
+    "return_code": 1
+  },
+  {
+    "mutation_name": "ignore_orientation",
+    "detecting_test": "test_orientation",
+    "detected": true,
+    "return_code": 1
+  },
+  {
+    "mutation_name": "lose_transparent_channels",
+    "detecting_test": "test_transparent_channels",
+    "detected": true,
+    "return_code": 1
+  }
+]

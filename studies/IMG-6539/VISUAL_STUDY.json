@@ -1,0 +1,4172 @@
+{
+  "study_identifier": "visual_study_image_6539",
+  "document_status": "RESEARCH_DRAFT",
+  "workflow_source": {
+    "archive_sha256": "2a0961a3c61602b9d4dd4401389ca6f69f0b3b79a18b63db55db8843e2bf2c5f",
+    "manifest_entries_verified": 2,
+    "profile_selected": "comprehensive",
+    "implementation_mode": "manual_assisted_and_deterministic_measurement"
+  },
+  "source_registration": {
+    "source_filename": "IMG_6539.JPG",
+    "encoded_format": "JPEG",
+    "byte_length": 413226,
+    "source_sha256": "512213996aebff99e479c04132bace5cc220019a6d591b5f8eb79f6657922258",
+    "dimensions_pixels": [
+      1536,
+      2048
+    ],
+    "decoded_mode": "RGB",
+    "pixel_payload_sha256": "6b45aac96b39b62f66f89698b20e1b4368e465677daf31cd4b28ed4e19d3ccfb",
+    "raster_object_sha256": "eb547e18e1ed5ec0d9ae56a95a264a29580857790af0a666968528949123c873",
+    "raster_descriptor": {
+      "width_pixels": 1536,
+      "height_pixels": 2048,
+      "channel_layout": "RGBA8",
+      "storage_order": "row_major_interleaved",
+      "orientation_policy": "stored_pixel_order",
+      "decoder_policy": "Pillow_convert_RGBA"
+    },
+    "embedded_profile_name": "sRGB",
+    "embedded_profile_sha256": "12afb4d9953adee0607d347daee5b78b18d6b3cab2d572b88970703f5edb37bc",
+    "orientation_metadata": "ABSENT",
+    "artwork_authorship": "UNKNOWN",
+    "artwork_identity": "UNKNOWN"
+  },
+  "measurement_contract": {
+    "coordinate_frame": "stored_pixel_order",
+    "rectangle_convention": "half_open",
+    "luma_formula": "0.299 red + 0.587 green + 0.114 blue (encoded RGB codes, not luminance)",
+    "dark_threshold": "luma_code <= 32",
+    "near_white_threshold": "all RGB channels >= 245",
+    "nonwhite_proxy": "any RGB channel < 245; includes artifacts and light artwork, not semantic mask",
+    "palette_quantization": "32-code uniform RGB bins, inclusive endpoints",
+    "color_management": "embedded sRGB profile preserved; no ICC conversion performed",
+    "landmark_method": "approximate model-assisted selection from displayed source; mapped to stored frame",
+    "measurement_method": "Pillow and NumPy deterministic local calculations"
+  },
+  "whole_image_measurements": {
+    "pixel_count": 3145728,
+    "mean_rgb": [
+      184.9176,
+      182.7015,
+      182.7315
+    ],
+    "minimum_rgb": [
+      0,
+      0,
+      0
+    ],
+    "maximum_rgb": [
+      255,
+      255,
+      255
+    ],
+    "mean_luma_code": 183.3676,
+    "dark_fraction": 0.236199,
+    "near_white_fraction": 0.632357,
+    "nonwhite_proxy_fraction": 0.367643,
+    "nonwhite_proxy_bounding_box": [
+      42,
+      0,
+      1530,
+      2048
+    ]
+  },
+  "encoded_palette_bins": [
+    {
+      "bin_lower_rgb": [
+        224,
+        224,
+        224
+      ],
+      "bin_upper_rgb": [
+        255,
+        255,
+        255
+      ],
+      "pixel_count": 2014738,
+      "fraction": 0.640468
+    },
+    {
+      "bin_lower_rgb": [
+        0,
+        0,
+        0
+      ],
+      "bin_upper_rgb": [
+        31,
+        31,
+        31
+      ],
+      "pixel_count": 733699,
+      "fraction": 0.233237
+    },
+    {
+      "bin_lower_rgb": [
+        224,
+        192,
+        224
+      ],
+      "bin_upper_rgb": [
+        255,
+        223,
+        255
+      ],
+      "pixel_count": 87720,
+      "fraction": 0.027885
+    },
+    {
+      "bin_lower_rgb": [
+        224,
+        192,
+        192
+      ],
+      "bin_upper_rgb": [
+        255,
+        223,
+        223
+      ],
+      "pixel_count": 67805,
+      "fraction": 0.021555
+    },
+    {
+      "bin_lower_rgb": [
+        32,
+        32,
+        32
+      ],
+      "bin_upper_rgb": [
+        63,
+        63,
+        63
+      ],
+      "pixel_count": 42882,
+      "fraction": 0.013632
+    },
+    {
+      "bin_lower_rgb": [
+        224,
+        224,
+        192
+      ],
+      "bin_upper_rgb": [
+        255,
+        255,
+        223
+      ],
+      "pixel_count": 28796,
+      "fraction": 0.009154
+    },
+    {
+      "bin_lower_rgb": [
+        64,
+        64,
+        64
+      ],
+      "bin_upper_rgb": [
+        95,
+        95,
+        95
+      ],
+      "pixel_count": 26083,
+      "fraction": 0.008292
+    },
+    {
+      "bin_lower_rgb": [
+        96,
+        96,
+        96
+      ],
+      "bin_upper_rgb": [
+        127,
+        127,
+        127
+      ],
+      "pixel_count": 21648,
+      "fraction": 0.006882
+    },
+    {
+      "bin_lower_rgb": [
+        128,
+        128,
+        128
+      ],
+      "bin_upper_rgb": [
+        159,
+        159,
+        159
+      ],
+      "pixel_count": 17082,
+      "fraction": 0.00543
+    },
+    {
+      "bin_lower_rgb": [
+        160,
+        160,
+        160
+      ],
+      "bin_upper_rgb": [
+        191,
+        191,
+        191
+      ],
+      "pixel_count": 15906,
+      "fraction": 0.005056
+    },
+    {
+      "bin_lower_rgb": [
+        32,
+        32,
+        0
+      ],
+      "bin_upper_rgb": [
+        63,
+        63,
+        31
+      ],
+      "pixel_count": 11174,
+      "fraction": 0.003552
+    },
+    {
+      "bin_lower_rgb": [
+        192,
+        192,
+        192
+      ],
+      "bin_upper_rgb": [
+        223,
+        223,
+        223
+      ],
+      "pixel_count": 9580,
+      "fraction": 0.003045
+    }
+  ],
+  "grid_measurements": [
+    {
+      "division_count": 3,
+      "cells": [
+        {
+          "region_identifier": "grid_03_row_01_column_01",
+          "bounding_box": [
+            0,
+            0,
+            512,
+            682
+          ],
+          "measurements": {
+            "pixel_count": 349184,
+            "mean_rgb": [
+              204.1744,
+              204.1708,
+              204.1632
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 204.171,
+            "dark_fraction": 0.197973,
+            "near_white_fraction": 0.798132
+          }
+        },
+        {
+          "region_identifier": "grid_03_row_01_column_02",
+          "bounding_box": [
+            512,
+            0,
+            1024,
+            682
+          ],
+          "measurements": {
+            "pixel_count": 349184,
+            "mean_rgb": [
+              154.0553,
+              141.3043,
+              143.2844
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 145.3426,
+            "dark_fraction": 0.330946,
+            "near_white_fraction": 0.211616
+          }
+        },
+        {
+          "region_identifier": "grid_03_row_01_column_03",
+          "bounding_box": [
+            1024,
+            0,
+            1536,
+            682
+          ],
+          "measurements": {
+            "pixel_count": 349184,
+            "mean_rgb": [
+              202.1914,
+              202.1914,
+              202.1914
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 202.1914,
+            "dark_fraction": 0.205539,
+            "near_white_fraction": 0.790426
+          }
+        },
+        {
+          "region_identifier": "grid_03_row_02_column_01",
+          "bounding_box": [
+            0,
+            682,
+            512,
+            1365
+          ],
+          "measurements": {
+            "pixel_count": 349696,
+            "mean_rgb": [
+              210.0108,
+              208.1131,
+              208.8794
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 208.7679,
+            "dark_fraction": 0.161497,
+            "near_white_fraction": 0.765748
+          }
+        },
+        {
+          "region_identifier": "grid_03_row_02_column_02",
+          "bounding_box": [
+            512,
+            682,
+            1024,
+            1365
+          ],
+          "measurements": {
+            "pixel_count": 349696,
+            "mean_rgb": [
+              130.9134,
+              126.9923,
+              127.0716
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 128.1738,
+            "dark_fraction": 0.39361,
+            "near_white_fraction": 0.257555
+          }
+        },
+        {
+          "region_identifier": "grid_03_row_02_column_03",
+          "bounding_box": [
+            1024,
+            682,
+            1536,
+            1365
+          ],
+          "measurements": {
+            "pixel_count": 349696,
+            "mean_rgb": [
+              192.5062,
+              192.497,
+              192.4724
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 192.4969,
+            "dark_fraction": 0.227929,
+            "near_white_fraction": 0.740906
+          }
+        },
+        {
+          "region_identifier": "grid_03_row_03_column_01",
+          "bounding_box": [
+            0,
+            1365,
+            512,
+            2048
+          ],
+          "measurements": {
+            "pixel_count": 349696,
+            "mean_rgb": [
+              249.3348,
+              249.2161,
+              249.2043
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 249.2502,
+            "dark_fraction": 0.020458,
+            "near_white_fraction": 0.975136
+          }
+        },
+        {
+          "region_identifier": "grid_03_row_03_column_02",
+          "bounding_box": [
+            512,
+            1365,
+            1024,
+            2048
+          ],
+          "measurements": {
+            "pixel_count": 349696,
+            "mean_rgb": [
+              108.441,
+              107.2188,
+              104.7642
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 107.3044,
+            "dark_fraction": 0.441137,
+            "near_white_fraction": 0.332772
+          }
+        },
+        {
+          "region_identifier": "grid_03_row_03_column_03",
+          "bounding_box": [
+            1024,
+            1365,
+            1536,
+            2048
+          ],
+          "measurements": {
+            "pixel_count": 349696,
+            "mean_rgb": [
+              212.6398,
+              212.6095,
+              212.5544
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 212.6122,
+            "dark_fraction": 0.146736,
+            "near_white_fraction": 0.818783
+          }
+        }
+      ]
+    },
+    {
+      "division_count": 5,
+      "cells": [
+        {
+          "region_identifier": "grid_05_row_01_column_01",
+          "bounding_box": [
+            0,
+            0,
+            307,
+            409
+          ],
+          "measurements": {
+            "pixel_count": 125563,
+            "mean_rgb": [
+              254.9947,
+              254.9947,
+              254.9947
+            ],
+            "minimum_rgb": [
+              21,
+              21,
+              21
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 254.9947,
+            "dark_fraction": 8e-06,
+            "near_white_fraction": 0.999952
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_01_column_02",
+          "bounding_box": [
+            307,
+            0,
+            614,
+            409
+          ],
+          "measurements": {
+            "pixel_count": 125563,
+            "mean_rgb": [
+              191.7441,
+              191.602,
+              191.3337
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 191.6139,
+            "dark_fraction": 0.238151,
+            "near_white_fraction": 0.742719
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_01_column_03",
+          "bounding_box": [
+            614,
+            0,
+            921,
+            409
+          ],
+          "measurements": {
+            "pixel_count": 125563,
+            "mean_rgb": [
+              163.823,
+              146.2785,
+              143.1353
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 151.166,
+            "dark_fraction": 0.266822,
+            "near_white_fraction": 0.162835
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_01_column_04",
+          "bounding_box": [
+            921,
+            0,
+            1228,
+            409
+          ],
+          "measurements": {
+            "pixel_count": 125563,
+            "mean_rgb": [
+              182.9809,
+              181.9309,
+              181.844
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 182.2349,
+            "dark_fraction": 0.261192,
+            "near_white_fraction": 0.682996
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_01_column_05",
+          "bounding_box": [
+            1228,
+            0,
+            1536,
+            409
+          ],
+          "measurements": {
+            "pixel_count": 125972,
+            "mean_rgb": [
+              254.9952,
+              254.9952,
+              254.9952
+            ],
+            "minimum_rgb": [
+              65,
+              65,
+              65
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 254.9952,
+            "dark_fraction": 0.0,
+            "near_white_fraction": 0.999952
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_02_column_01",
+          "bounding_box": [
+            0,
+            409,
+            307,
+            819
+          ],
+          "measurements": {
+            "pixel_count": 125870,
+            "mean_rgb": [
+              217.0624,
+              215.4185,
+              216.3342
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 216.0144,
+            "dark_fraction": 0.138397,
+            "near_white_fraction": 0.795622
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_02_column_02",
+          "bounding_box": [
+            307,
+            409,
+            614,
+            819
+          ],
+          "measurements": {
+            "pixel_count": 125870,
+            "mean_rgb": [
+              91.847,
+              89.9388,
+              88.7957
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 90.3791,
+            "dark_fraction": 0.626734,
+            "near_white_fraction": 0.256535
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_02_column_03",
+          "bounding_box": [
+            614,
+            409,
+            921,
+            819
+          ],
+          "measurements": {
+            "pixel_count": 125870,
+            "mean_rgb": [
+              136.4226,
+              120.1364,
+              131.1291
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 126.2591,
+            "dark_fraction": 0.406546,
+            "near_white_fraction": 0.000294
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_02_column_04",
+          "bounding_box": [
+            921,
+            409,
+            1228,
+            819
+          ],
+          "measurements": {
+            "pixel_count": 125870,
+            "mean_rgb": [
+              81.1783,
+              79.335,
+              80.951
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 80.0704,
+            "dark_fraction": 0.671868,
+            "near_white_fraction": 0.252951
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_02_column_05",
+          "bounding_box": [
+            1228,
+            409,
+            1536,
+            819
+          ],
+          "measurements": {
+            "pixel_count": 126280,
+            "mean_rgb": [
+              235.1085,
+              235.1085,
+              235.1085
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 235.1085,
+            "dark_fraction": 0.076267,
+            "near_white_fraction": 0.919354
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_03_column_01",
+          "bounding_box": [
+            0,
+            819,
+            307,
+            1228
+          ],
+          "measurements": {
+            "pixel_count": 125563,
+            "mean_rgb": [
+              220.2118,
+              217.7385,
+              219.1115
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 218.6346,
+            "dark_fraction": 0.123556,
+            "near_white_fraction": 0.782762
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_03_column_02",
+          "bounding_box": [
+            307,
+            819,
+            614,
+            1228
+          ],
+          "measurements": {
+            "pixel_count": 125563,
+            "mean_rgb": [
+              202.092,
+              201.3175,
+              200.7829
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 201.4881,
+            "dark_fraction": 0.171125,
+            "near_white_fraction": 0.725174
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_03_column_03",
+          "bounding_box": [
+            614,
+            819,
+            921,
+            1228
+          ],
+          "measurements": {
+            "pixel_count": 125563,
+            "mean_rgb": [
+              121.6571,
+              115.6442,
+              114.8497
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 117.3515,
+            "dark_fraction": 0.410694,
+            "near_white_fraction": 0.037423
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_03_column_04",
+          "bounding_box": [
+            921,
+            819,
+            1228,
+            1228
+          ],
+          "measurements": {
+            "pixel_count": 125563,
+            "mean_rgb": [
+              192.7445,
+              192.1451,
+              191.8936
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 192.2957,
+            "dark_fraction": 0.213319,
+            "near_white_fraction": 0.723645
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_03_column_05",
+          "bounding_box": [
+            1228,
+            819,
+            1536,
+            1228
+          ],
+          "measurements": {
+            "pixel_count": 125972,
+            "mean_rgb": [
+              188.0121,
+              187.9867,
+              187.9185
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 187.9865,
+            "dark_fraction": 0.250746,
+            "near_white_fraction": 0.726836
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_04_column_01",
+          "bounding_box": [
+            0,
+            1228,
+            307,
+            1638
+          ],
+          "measurements": {
+            "pixel_count": 125870,
+            "mean_rgb": [
+              254.9905,
+              254.9905,
+              254.9905
+            ],
+            "minimum_rgb": [
+              75,
+              75,
+              75
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 254.9905,
+            "dark_fraction": 0.0,
+            "near_white_fraction": 0.999936
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_04_column_02",
+          "bounding_box": [
+            307,
+            1228,
+            614,
+            1638
+          ],
+          "measurements": {
+            "pixel_count": 125870,
+            "mean_rgb": [
+              160.5271,
+              158.7046,
+              157.4296
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 159.1042,
+            "dark_fraction": 0.278954,
+            "near_white_fraction": 0.557877
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_04_column_03",
+          "bounding_box": [
+            614,
+            1228,
+            921,
+            1638
+          ],
+          "measurements": {
+            "pixel_count": 125870,
+            "mean_rgb": [
+              95.4782,
+              94.2238,
+              91.6143
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 94.3014,
+            "dark_fraction": 0.462406,
+            "near_white_fraction": 0.250012
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_04_column_04",
+          "bounding_box": [
+            921,
+            1228,
+            1228,
+            1638
+          ],
+          "measurements": {
+            "pixel_count": 125870,
+            "mean_rgb": [
+              166.1935,
+              165.5429,
+              164.296
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 165.5953,
+            "dark_fraction": 0.242711,
+            "near_white_fraction": 0.578279
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_04_column_05",
+          "bounding_box": [
+            1228,
+            1228,
+            1536,
+            1638
+          ],
+          "measurements": {
+            "pixel_count": 126280,
+            "mean_rgb": [
+              229.9989,
+              229.9989,
+              229.9989
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 229.9989,
+            "dark_fraction": 0.09433,
+            "near_white_fraction": 0.896555
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_05_column_01",
+          "bounding_box": [
+            0,
+            1638,
+            307,
+            2048
+          ],
+          "measurements": {
+            "pixel_count": 125870,
+            "mean_rgb": [
+              255.0,
+              255.0,
+              255.0
+            ],
+            "minimum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 255.0,
+            "dark_fraction": 0.0,
+            "near_white_fraction": 1.0
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_05_column_02",
+          "bounding_box": [
+            307,
+            1638,
+            614,
+            2048
+          ],
+          "measurements": {
+            "pixel_count": 125870,
+            "mean_rgb": [
+              210.9283,
+              210.7082,
+              210.2844
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 210.7257,
+            "dark_fraction": 0.146826,
+            "near_white_fraction": 0.807031
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_05_column_03",
+          "bounding_box": [
+            614,
+            1638,
+            921,
+            2048
+          ],
+          "measurements": {
+            "pixel_count": 125870,
+            "mean_rgb": [
+              115.0389,
+              114.0198,
+              112.0429
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 114.0992,
+            "dark_fraction": 0.434726,
+            "near_white_fraction": 0.372432
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_05_column_04",
+          "bounding_box": [
+            921,
+            1638,
+            1228,
+            2048
+          ],
+          "measurements": {
+            "pixel_count": 125870,
+            "mean_rgb": [
+              166.3877,
+              166.2034,
+              165.8678
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 166.2202,
+            "dark_fraction": 0.305927,
+            "near_white_fraction": 0.621435
+          }
+        },
+        {
+          "region_identifier": "grid_05_row_05_column_05",
+          "bounding_box": [
+            1228,
+            1638,
+            1536,
+            2048
+          ],
+          "measurements": {
+            "pixel_count": 126280,
+            "mean_rgb": [
+              233.1212,
+              233.1212,
+              233.1212
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 233.1212,
+            "dark_fraction": 0.084819,
+            "near_white_fraction": 0.912749
+          }
+        }
+      ]
+    },
+    {
+      "division_count": 8,
+      "cells": [
+        {
+          "region_identifier": "grid_08_row_01_column_01",
+          "bounding_box": [
+            0,
+            0,
+            192,
+            256
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              255.0,
+              255.0,
+              255.0
+            ],
+            "minimum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 255.0,
+            "dark_fraction": 0.0,
+            "near_white_fraction": 1.0
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_01_column_02",
+          "bounding_box": [
+            192,
+            0,
+            384,
+            256
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              254.9864,
+              254.9864,
+              254.9864
+            ],
+            "minimum_rgb": [
+              21,
+              21,
+              21
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 254.9864,
+            "dark_fraction": 2e-05,
+            "near_white_fraction": 0.999878
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_01_column_03",
+          "bounding_box": [
+            384,
+            0,
+            576,
+            256
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              254.588,
+              254.588,
+              254.588
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 254.5879,
+            "dark_fraction": 0.001444,
+            "near_white_fraction": 0.998006
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_01_column_04",
+          "bounding_box": [
+            576,
+            0,
+            768,
+            256
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              215.8726,
+              212.3427,
+              206.4388
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 212.7251,
+            "dark_fraction": 0.105876,
+            "near_white_fraction": 0.549723
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_01_column_05",
+          "bounding_box": [
+            768,
+            0,
+            960,
+            256
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              149.5686,
+              137.4022,
+              141.5946
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 141.5179,
+            "dark_fraction": 0.288554,
+            "near_white_fraction": 0.136454
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_01_column_06",
+          "bounding_box": [
+            960,
+            0,
+            1152,
+            256
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              250.8521,
+              250.7988,
+              250.7019
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 250.8037,
+            "dark_fraction": 0.009705,
+            "near_white_fraction": 0.978414
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_01_column_07",
+          "bounding_box": [
+            1152,
+            0,
+            1344,
+            256
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              254.9933,
+              254.9933,
+              254.9933
+            ],
+            "minimum_rgb": [
+              113,
+              113,
+              113
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 254.9933,
+            "dark_fraction": 0.0,
+            "near_white_fraction": 0.999939
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_01_column_08",
+          "bounding_box": [
+            1344,
+            0,
+            1536,
+            256
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              254.9926,
+              254.9926,
+              254.9926
+            ],
+            "minimum_rgb": [
+              65,
+              65,
+              65
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 254.9926,
+            "dark_fraction": 0.0,
+            "near_white_fraction": 0.999959
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_02_column_01",
+          "bounding_box": [
+            0,
+            256,
+            192,
+            512
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              255.0,
+              255.0,
+              255.0
+            ],
+            "minimum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 255.0,
+            "dark_fraction": 0.0,
+            "near_white_fraction": 1.0
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_02_column_02",
+          "bounding_box": [
+            192,
+            256,
+            384,
+            512
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              214.9258,
+              214.9258,
+              214.9258
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 214.9258,
+            "dark_fraction": 0.154622,
+            "near_white_fraction": 0.838969
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_02_column_03",
+          "bounding_box": [
+            384,
+            256,
+            576,
+            512
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              32.5856,
+              32.5856,
+              32.5856
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 32.5856,
+            "dark_fraction": 0.868856,
+            "near_white_fraction": 0.122864
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_02_column_04",
+          "bounding_box": [
+            576,
+            256,
+            768,
+            512
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              101.7562,
+              90.7467,
+              92.9342
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              254,
+              251,
+              246
+            ],
+            "mean_luma_code": 94.2879,
+            "dark_fraction": 0.534078,
+            "near_white_fraction": 4.1e-05
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_02_column_05",
+          "bounding_box": [
+            768,
+            256,
+            960,
+            512
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              127.2518,
+              96.6754,
+              96.1415
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 105.7569,
+            "dark_fraction": 0.41687,
+            "near_white_fraction": 0.001933
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_02_column_06",
+          "bounding_box": [
+            960,
+            256,
+            1152,
+            512
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              28.3617,
+              28.2012,
+              27.8944
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 28.2142,
+            "dark_fraction": 0.878845,
+            "near_white_fraction": 0.100301
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_02_column_07",
+          "bounding_box": [
+            1152,
+            256,
+            1344,
+            512
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              204.7104,
+              204.7104,
+              204.7104
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 204.7104,
+            "dark_fraction": 0.193298,
+            "near_white_fraction": 0.79659
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_02_column_08",
+          "bounding_box": [
+            1344,
+            256,
+            1536,
+            512
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              255.0,
+              255.0,
+              255.0
+            ],
+            "minimum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 255.0,
+            "dark_fraction": 0.0,
+            "near_white_fraction": 1.0
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_03_column_01",
+          "bounding_box": [
+            0,
+            512,
+            192,
+            768
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              245.1662,
+              244.8562,
+              245.0372
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 244.9695,
+            "dark_fraction": 0.034505,
+            "near_white_fraction": 0.948344
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_03_column_02",
+          "bounding_box": [
+            192,
+            512,
+            384,
+            768
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              98.7706,
+              98.4219,
+              98.6155
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 98.5482,
+            "dark_fraction": 0.606628,
+            "near_white_fraction": 0.368388
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_03_column_03",
+          "bounding_box": [
+            384,
+            512,
+            576,
+            768
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              133.103,
+              131.3779,
+              128.6146
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 131.5787,
+            "dark_fraction": 0.460551,
+            "near_white_fraction": 0.372355
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_03_column_04",
+          "bounding_box": [
+            576,
+            512,
+            768,
+            768
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              159.6736,
+              139.9398,
+              148.3654
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 146.8007,
+            "dark_fraction": 0.308594,
+            "near_white_fraction": 0.002116
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_03_column_05",
+          "bounding_box": [
+            768,
+            512,
+            960,
+            768
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              160.5288,
+              143.0423,
+              155.9748
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 149.7451,
+            "dark_fraction": 0.300171,
+            "near_white_fraction": 0.044027
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_03_column_06",
+          "bounding_box": [
+            960,
+            512,
+            1152,
+            768
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              108.8217,
+              107.4115,
+              108.8512
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 107.9973,
+            "dark_fraction": 0.564962,
+            "near_white_fraction": 0.373759
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_03_column_07",
+          "bounding_box": [
+            1152,
+            512,
+            1344,
+            768
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              125.0624,
+              125.0624,
+              125.0624
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 125.0624,
+            "dark_fraction": 0.504862,
+            "near_white_fraction": 0.482808
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_03_column_08",
+          "bounding_box": [
+            1344,
+            512,
+            1536,
+            768
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              254.9715,
+              254.9715,
+              254.9715
+            ],
+            "minimum_rgb": [
+              53,
+              53,
+              53
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 254.9715,
+            "dark_fraction": 0.0,
+            "near_white_fraction": 0.999756
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_04_column_01",
+          "bounding_box": [
+            0,
+            768,
+            192,
+            1024
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              200.7445,
+              197.1735,
+              199.2172
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 198.4742,
+            "dark_fraction": 0.191406,
+            "near_white_fraction": 0.666707
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_04_column_02",
+          "bounding_box": [
+            192,
+            768,
+            384,
+            1024
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              148.3955,
+              141.9766,
+              145.2208
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 144.2657,
+            "dark_fraction": 0.373657,
+            "near_white_fraction": 0.367554
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_04_column_03",
+          "bounding_box": [
+            384,
+            768,
+            576,
+            1024
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              232.6373,
+              232.6156,
+              232.57
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 232.6169,
+            "dark_fraction": 0.07725,
+            "near_white_fraction": 0.903076
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_04_column_04",
+          "bounding_box": [
+            576,
+            768,
+            768,
+            1024
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              103.5219,
+              97.2586,
+              96.3186
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 99.0242,
+            "dark_fraction": 0.551147,
+            "near_white_fraction": 0.050557
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_04_column_05",
+          "bounding_box": [
+            768,
+            768,
+            960,
+            1024
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              143.1849,
+              137.9144,
+              138.5534
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 139.5631,
+            "dark_fraction": 0.388326,
+            "near_white_fraction": 0.185465
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_04_column_06",
+          "bounding_box": [
+            960,
+            768,
+            1152,
+            1024
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              246.7233,
+              246.7233,
+              246.7233
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 246.7233,
+            "dark_fraction": 0.031698,
+            "near_white_fraction": 0.966207
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_04_column_07",
+          "bounding_box": [
+            1152,
+            768,
+            1344,
+            1024
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              53.5838,
+              53.5226,
+              53.368
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 53.5233,
+            "dark_fraction": 0.764486,
+            "near_white_fraction": 0.188253
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_04_column_08",
+          "bounding_box": [
+            1344,
+            768,
+            1536,
+            1024
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              251.5526,
+              251.5486,
+              251.5285
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 251.5475,
+            "dark_fraction": 0.011495,
+            "near_white_fraction": 0.984456
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_05_column_01",
+          "bounding_box": [
+            0,
+            1024,
+            192,
+            1280
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              255.0,
+              255.0,
+              255.0
+            ],
+            "minimum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 255.0,
+            "dark_fraction": 0.0,
+            "near_white_fraction": 1.0
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_05_column_02",
+          "bounding_box": [
+            192,
+            1024,
+            384,
+            1280
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              255.0,
+              255.0,
+              255.0
+            ],
+            "minimum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 255.0,
+            "dark_fraction": 0.0,
+            "near_white_fraction": 1.0
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_05_column_03",
+          "bounding_box": [
+            384,
+            1024,
+            576,
+            1280
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              187.2029,
+              185.6364,
+              185.2016
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 186.0552,
+            "dark_fraction": 0.240438,
+            "near_white_fraction": 0.689392
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_05_column_04",
+          "bounding_box": [
+            576,
+            1024,
+            768,
+            1280
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              103.0029,
+              98.9008,
+              98.53
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 100.085,
+            "dark_fraction": 0.391276,
+            "near_white_fraction": 0.039062
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_05_column_05",
+          "bounding_box": [
+            768,
+            1024,
+            960,
+            1280
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              96.5487,
+              93.2402,
+              91.466
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 94.0272,
+            "dark_fraction": 0.471517,
+            "near_white_fraction": 0.081258
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_05_column_06",
+          "bounding_box": [
+            960,
+            1024,
+            1152,
+            1280
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              238.9218,
+              238.0764,
+              237.329
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 238.244,
+            "dark_fraction": 0.03359,
+            "near_white_fraction": 0.916117
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_05_column_07",
+          "bounding_box": [
+            1152,
+            1024,
+            1344,
+            1280
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              123.5565,
+              123.5565,
+              123.5565
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 123.5565,
+            "dark_fraction": 0.459452,
+            "near_white_fraction": 0.438802
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_05_column_08",
+          "bounding_box": [
+            1344,
+            1024,
+            1536,
+            1280
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              253.8529,
+              253.8529,
+              253.8529
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 253.8529,
+            "dark_fraction": 0.003967,
+            "near_white_fraction": 0.994812
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_06_column_01",
+          "bounding_box": [
+            0,
+            1280,
+            192,
+            1536
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              255.0,
+              255.0,
+              255.0
+            ],
+            "minimum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 255.0,
+            "dark_fraction": 0.0,
+            "near_white_fraction": 1.0
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_06_column_02",
+          "bounding_box": [
+            192,
+            1280,
+            384,
+            1536
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              254.9723,
+              254.9722,
+              254.9723
+            ],
+            "minimum_rgb": [
+              75,
+              75,
+              75
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 254.9722,
+            "dark_fraction": 0.0,
+            "near_white_fraction": 0.999797
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_06_column_03",
+          "bounding_box": [
+            384,
+            1280,
+            576,
+            1536
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              128.6468,
+              125.9496,
+              124.0811
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 126.543,
+            "dark_fraction": 0.40446,
+            "near_white_fraction": 0.424357
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_06_column_04",
+          "bounding_box": [
+            576,
+            1280,
+            768,
+            1536
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              82.7174,
+              80.4653,
+              75.7325
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 80.5991,
+            "dark_fraction": 0.401571,
+            "near_white_fraction": 0.124329
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_06_column_05",
+          "bounding_box": [
+            768,
+            1280,
+            960,
+            1536
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              84.3169,
+              83.715,
+              82.4127
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 83.7465,
+            "dark_fraction": 0.576518,
+            "near_white_fraction": 0.269979
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_06_column_06",
+          "bounding_box": [
+            960,
+            1280,
+            1152,
+            1536
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              205.848,
+              204.5592,
+              202.0878
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 204.6628,
+            "dark_fraction": 0.123962,
+            "near_white_fraction": 0.753235
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_06_column_07",
+          "bounding_box": [
+            1152,
+            1280,
+            1344,
+            1536
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              179.8381,
+              179.8381,
+              179.8381
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 179.8381,
+            "dark_fraction": 0.214091,
+            "near_white_fraction": 0.647949
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_06_column_08",
+          "bounding_box": [
+            1344,
+            1280,
+            1536,
+            1536
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              254.9933,
+              254.9933,
+              254.9933
+            ],
+            "minimum_rgb": [
+              202,
+              202,
+              202
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 254.9933,
+            "dark_fraction": 0.0,
+            "near_white_fraction": 0.999939
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_07_column_01",
+          "bounding_box": [
+            0,
+            1536,
+            192,
+            1792
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              255.0,
+              255.0,
+              255.0
+            ],
+            "minimum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 255.0,
+            "dark_fraction": 0.0,
+            "near_white_fraction": 1.0
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_07_column_02",
+          "bounding_box": [
+            192,
+            1536,
+            384,
+            1792
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              255.0,
+              255.0,
+              255.0
+            ],
+            "minimum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 255.0,
+            "dark_fraction": 0.0,
+            "near_white_fraction": 1.0
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_07_column_03",
+          "bounding_box": [
+            384,
+            1536,
+            576,
+            1792
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              199.119,
+              198.3362,
+              197.543
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 198.4798,
+            "dark_fraction": 0.167745,
+            "near_white_fraction": 0.740946
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_07_column_04",
+          "bounding_box": [
+            576,
+            1536,
+            768,
+            1792
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              48.551,
+              46.8853,
+              43.6025
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 47.0091,
+            "dark_fraction": 0.616292,
+            "near_white_fraction": 0.059163
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_07_column_05",
+          "bounding_box": [
+            768,
+            1536,
+            960,
+            1792
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              116.7143,
+              116.0901,
+              114.9417
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 116.1458,
+            "dark_fraction": 0.470032,
+            "near_white_fraction": 0.406718
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_07_column_06",
+          "bounding_box": [
+            960,
+            1536,
+            1152,
+            1792
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              190.1393,
+              190.1368,
+              190.1258
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 190.1363,
+            "dark_fraction": 0.223958,
+            "near_white_fraction": 0.72227
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_07_column_07",
+          "bounding_box": [
+            1152,
+            1536,
+            1344,
+            1792
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              98.4494,
+              98.4494,
+              98.4494
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 98.4494,
+            "dark_fraction": 0.564575,
+            "near_white_fraction": 0.345846
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_07_column_08",
+          "bounding_box": [
+            1344,
+            1536,
+            1536,
+            1792
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              255.0,
+              255.0,
+              255.0
+            ],
+            "minimum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 255.0,
+            "dark_fraction": 0.0,
+            "near_white_fraction": 1.0
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_08_column_01",
+          "bounding_box": [
+            0,
+            1792,
+            192,
+            2048
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              255.0,
+              255.0,
+              255.0
+            ],
+            "minimum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 255.0,
+            "dark_fraction": 0.0,
+            "near_white_fraction": 1.0
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_08_column_02",
+          "bounding_box": [
+            192,
+            1792,
+            384,
+            2048
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              254.9957,
+              254.9957,
+              254.9957
+            ],
+            "minimum_rgb": [
+              205,
+              205,
+              205
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 254.9957,
+            "dark_fraction": 0.0,
+            "near_white_fraction": 0.999959
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_08_column_03",
+          "bounding_box": [
+            384,
+            1792,
+            576,
+            2048
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              236.5583,
+              236.4803,
+              236.3394
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 236.4876,
+            "dark_fraction": 0.065959,
+            "near_white_fraction": 0.920654
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_08_column_04",
+          "bounding_box": [
+            576,
+            1792,
+            768,
+            2048
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              64.7889,
+              63.3691,
+              60.4855
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 63.4649,
+            "dark_fraction": 0.554077,
+            "near_white_fraction": 0.124471
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_08_column_05",
+          "bounding_box": [
+            768,
+            1792,
+            960,
+            2048
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              181.6668,
+              181.4938,
+              181.235
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 181.516,
+            "dark_fraction": 0.261943,
+            "near_white_fraction": 0.690145
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_08_column_06",
+          "bounding_box": [
+            960,
+            1792,
+            1152,
+            2048
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              178.2773,
+              177.976,
+              177.3987
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 178.0003,
+            "dark_fraction": 0.246541,
+            "near_white_fraction": 0.658488
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_08_column_07",
+          "bounding_box": [
+            1152,
+            1792,
+            1344,
+            2048
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              254.9907,
+              254.9907,
+              254.9907
+            ],
+            "minimum_rgb": [
+              94,
+              94,
+              94
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 254.9907,
+            "dark_fraction": 0.0,
+            "near_white_fraction": 0.999919
+          }
+        },
+        {
+          "region_identifier": "grid_08_row_08_column_08",
+          "bounding_box": [
+            1344,
+            1792,
+            1536,
+            2048
+          ],
+          "measurements": {
+            "pixel_count": 49152,
+            "mean_rgb": [
+              254.173,
+              254.173,
+              254.173
+            ],
+            "minimum_rgb": [
+              0,
+              0,
+              0
+            ],
+            "maximum_rgb": [
+              255,
+              255,
+              255
+            ],
+            "mean_luma_code": 254.173,
+            "dark_fraction": 0.002848,
+            "near_white_fraction": 0.996358
+          }
+        }
+      ]
+    }
+  ],
+  "region_records": [
+    {
+      "region_identifier": "cranial_and_face",
+      "bounding_box": [
+        655,
+        0,
+        969,
+        410
+      ],
+      "observation": "Shaved-looking cranial envelope, black forehead optics, red-orange facial accents, ear ring; three-quarter turn toward image right.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION",
+      "geometry_status": "APPROXIMATE_ANALYST_BOX",
+      "coordinate_frame": "stored_pixel_order",
+      "measurements": {
+        "pixel_count": 128740,
+        "mean_rgb": [
+          160.497,
+          142.5455,
+          139.8243
+        ],
+        "minimum_rgb": [
+          0,
+          0,
+          0
+        ],
+        "maximum_rgb": [
+          255,
+          255,
+          255
+        ],
+        "mean_luma_code": 147.6028,
+        "dark_fraction": 0.274336,
+        "near_white_fraction": 0.138807
+      }
+    },
+    {
+      "region_identifier": "shoulder_left",
+      "bounding_box": [
+        308,
+        218,
+        676,
+        563
+      ],
+      "observation": "Large near-black nubby shoulder armor, with repeated short, blunt, rounded perimeter projections; raised metallic-looking collar spike. The covering is armor, not hair or fur, as corrected by the user.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION",
+      "geometry_status": "APPROXIMATE_ANALYST_BOX",
+      "coordinate_frame": "stored_pixel_order",
+      "measurements": {
+        "pixel_count": 126960,
+        "mean_rgb": [
+          74.924,
+          73.5503,
+          72.861
+        ],
+        "minimum_rgb": [
+          0,
+          0,
+          0
+        ],
+        "maximum_rgb": [
+          255,
+          255,
+          255
+        ],
+        "mean_luma_code": 73.8824,
+        "dark_fraction": 0.68316,
+        "near_white_fraction": 0.230545
+      }
+    },
+    {
+      "region_identifier": "shoulder_right",
+      "bounding_box": [
+        861,
+        207,
+        1242,
+        614
+      ],
+      "observation": "Matching broad near-black nubby shoulder armor with repeated short, blunt projections and raised collar spike. Interior construction and material remain unresolved.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION",
+      "geometry_status": "APPROXIMATE_ANALYST_BOX",
+      "coordinate_frame": "stored_pixel_order",
+      "measurements": {
+        "pixel_count": 155067,
+        "mean_rgb": [
+          93.3131,
+          87.0137,
+          88.5581
+        ],
+        "minimum_rgb": [
+          0,
+          0,
+          0
+        ],
+        "maximum_rgb": [
+          255,
+          255,
+          255
+        ],
+        "mean_luma_code": 89.0733,
+        "dark_fraction": 0.606422,
+        "near_white_fraction": 0.234473
+      }
+    },
+    {
+      "region_identifier": "exposed_torso",
+      "bounding_box": [
+        502,
+        385,
+        996,
+        799
+      ],
+      "observation": "Pale pink and cream exposed-looking chest and abdomen, irregular angular line divisions, black harness and paired rings.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION",
+      "geometry_status": "APPROXIMATE_ANALYST_BOX",
+      "coordinate_frame": "stored_pixel_order",
+      "measurements": {
+        "pixel_count": 204516,
+        "mean_rgb": [
+          135.4295,
+          122.8683,
+          129.8489
+        ],
+        "minimum_rgb": [
+          0,
+          0,
+          0
+        ],
+        "maximum_rgb": [
+          255,
+          255,
+          255
+        ],
+        "mean_luma_code": 127.4199,
+        "dark_fraction": 0.420877,
+        "near_white_fraction": 0.096589
+      }
+    },
+    {
+      "region_identifier": "arm_left",
+      "bounding_box": [
+        169,
+        444,
+        522,
+        825
+      ],
+      "observation": "Diagonal descending black nubby arm armor with repeated blunt edge protrusions; elbow and muscle form obscured. Not a hair or fur covering.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION",
+      "geometry_status": "APPROXIMATE_ANALYST_BOX",
+      "coordinate_frame": "stored_pixel_order",
+      "measurements": {
+        "pixel_count": 134493,
+        "mean_rgb": [
+          123.9194,
+          122.4194,
+          123.0909
+        ],
+        "minimum_rgb": [
+          0,
+          0,
+          0
+        ],
+        "maximum_rgb": [
+          255,
+          255,
+          255
+        ],
+        "mean_luma_code": 122.9445,
+        "dark_fraction": 0.503892,
+        "near_white_fraction": 0.429249
+      }
+    },
+    {
+      "region_identifier": "hand_left_weapon",
+      "bounding_box": [
+        35,
+        727,
+        473,
+        1024
+      ],
+      "observation": "Visible pink clenched hand, dark spiked grip and pointed guard; long dark weapon extends diagonally toward pelvis.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION",
+      "geometry_status": "APPROXIMATE_ANALYST_BOX",
+      "coordinate_frame": "stored_pixel_order",
+      "measurements": {
+        "pixel_count": 130086,
+        "mean_rgb": [
+          168.5575,
+          164.5277,
+          166.6541
+        ],
+        "minimum_rgb": [
+          0,
+          0,
+          0
+        ],
+        "maximum_rgb": [
+          255,
+          255,
+          255
+        ],
+        "mean_luma_code": 165.975,
+        "dark_fraction": 0.307766,
+        "near_white_fraction": 0.521417
+      }
+    },
+    {
+      "region_identifier": "arm_right",
+      "bounding_box": [
+        1009,
+        477,
+        1359,
+        1145
+      ],
+      "observation": "Descending black nubby arm armor with overlapping masses and repeated blunt projections; distal grasp partly obscured. Not a hair or fur covering.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION",
+      "geometry_status": "APPROXIMATE_ANALYST_BOX",
+      "coordinate_frame": "stored_pixel_order",
+      "measurements": {
+        "pixel_count": 233800,
+        "mean_rgb": [
+          123.5902,
+          123.5766,
+          123.5401
+        ],
+        "minimum_rgb": [
+          0,
+          0,
+          0
+        ],
+        "maximum_rgb": [
+          255,
+          255,
+          255
+        ],
+        "mean_luma_code": 123.5765,
+        "dark_fraction": 0.505026,
+        "near_white_fraction": 0.473781
+      }
+    },
+    {
+      "region_identifier": "pelvic_assembly",
+      "bounding_box": [
+        556,
+        755,
+        983,
+        1167
+      ],
+      "observation": "Black harness, pale upper thighs, central ivory-colored skull-like ornament and asymmetrical circular attachments.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION",
+      "geometry_status": "APPROXIMATE_ANALYST_BOX",
+      "coordinate_frame": "stored_pixel_order",
+      "measurements": {
+        "pixel_count": 175924,
+        "mean_rgb": [
+          135.039,
+          129.6769,
+          129.2075
+        ],
+        "minimum_rgb": [
+          0,
+          0,
+          0
+        ],
+        "maximum_rgb": [
+          255,
+          255,
+          255
+        ],
+        "mean_luma_code": 131.2267,
+        "dark_fraction": 0.392346,
+        "near_white_fraction": 0.174348
+      }
+    },
+    {
+      "region_identifier": "leg_left",
+      "bounding_box": [
+        390,
+        1031,
+        781,
+        2048
+      ],
+      "observation": "Forward-looking leg with dark layered angular armor, bright axial gradients, lateral red-ended projections and prominent knee assembly; foot cropped.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION",
+      "geometry_status": "APPROXIMATE_ANALYST_BOX",
+      "coordinate_frame": "stored_pixel_order",
+      "measurements": {
+        "pixel_count": 397647,
+        "mean_rgb": [
+          132.659,
+          130.8747,
+          129.0822
+        ],
+        "minimum_rgb": [
+          0,
+          0,
+          0
+        ],
+        "maximum_rgb": [
+          255,
+          255,
+          255
+        ],
+        "mean_luma_code": 131.2039,
+        "dark_fraction": 0.350426,
+        "near_white_fraction": 0.395217
+      }
+    },
+    {
+      "region_identifier": "leg_right",
+      "bounding_box": [
+        762,
+        1053,
+        1149,
+        1997
+      ],
+      "observation": "Angled leg with layered dark armor, pointed plates and visible angular pointed footwear.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION",
+      "geometry_status": "APPROXIMATE_ANALYST_BOX",
+      "coordinate_frame": "stored_pixel_order",
+      "measurements": {
+        "pixel_count": 365328,
+        "mean_rgb": [
+          155.0278,
+          154.1914,
+          153.064
+        ],
+        "minimum_rgb": [
+          0,
+          0,
+          0
+        ],
+        "maximum_rgb": [
+          255,
+          255,
+          255
+        ],
+        "mean_luma_code": 154.3129,
+        "dark_fraction": 0.322622,
+        "near_white_fraction": 0.538773
+      }
+    },
+    {
+      "region_identifier": "right_axe",
+      "bounding_box": [
+        1034,
+        815,
+        1373,
+        1782
+      ],
+      "observation": "Long gently curved dark shaft and large hooked black blade with angular inner notch; bottom clear of frame.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION",
+      "geometry_status": "APPROXIMATE_ANALYST_BOX",
+      "coordinate_frame": "stored_pixel_order",
+      "measurements": {
+        "pixel_count": 327813,
+        "mean_rgb": [
+          168.3203,
+          168.3105,
+          168.2843
+        ],
+        "minimum_rgb": [
+          0,
+          0,
+          0
+        ],
+        "maximum_rgb": [
+          255,
+          255,
+          255
+        ],
+        "mean_luma_code": 168.3104,
+        "dark_fraction": 0.304936,
+        "near_white_fraction": 0.632836
+      }
+    },
+    {
+      "region_identifier": "waist_harness",
+      "bounding_box": [
+        560,
+        614,
+        950,
+        953
+      ],
+      "observation": "Paired gold-rimmed rings, vertical and diagonal straps and dark waist construction.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION",
+      "geometry_status": "APPROXIMATE_ANALYST_BOX",
+      "coordinate_frame": "stored_pixel_order",
+      "measurements": {
+        "pixel_count": 132210,
+        "mean_rgb": [
+          125.2889,
+          115.0843,
+          118.8877
+        ],
+        "minimum_rgb": [
+          0,
+          0,
+          0
+        ],
+        "maximum_rgb": [
+          255,
+          255,
+          255
+        ],
+        "mean_luma_code": 118.5691,
+        "dark_fraction": 0.458241,
+        "near_white_fraction": 0.083428
+      }
+    }
+  ],
+  "landmark_records": [
+    {
+      "landmark_identifier": "cranial_apex",
+      "coordinate_pixels": [
+        788,
+        9
+      ],
+      "sampled_rgb": [
+        239,
+        209,
+        219
+      ],
+      "geometry_status": "APPROXIMATE_ANALYST_POINT",
+      "evidence_class": "MODEL_ASSISTED_ANNOTATION"
+    },
+    {
+      "landmark_identifier": "optical_center",
+      "coordinate_pixels": [
+        858,
+        67
+      ],
+      "sampled_rgb": [
+        58,
+        158,
+        181
+      ],
+      "geometry_status": "APPROXIMATE_ANALYST_POINT",
+      "evidence_class": "MODEL_ASSISTED_ANNOTATION"
+    },
+    {
+      "landmark_identifier": "visible_ear_ring",
+      "coordinate_pixels": [
+        710,
+        212
+      ],
+      "sampled_rgb": [
+        198,
+        178,
+        81
+      ],
+      "geometry_status": "APPROXIMATE_ANALYST_POINT",
+      "evidence_class": "MODEL_ASSISTED_ANNOTATION"
+    },
+    {
+      "landmark_identifier": "visible_chin",
+      "coordinate_pixels": [
+        867,
+        310
+      ],
+      "sampled_rgb": [
+        13,
+        2,
+        0
+      ],
+      "geometry_status": "APPROXIMATE_ANALYST_POINT",
+      "evidence_class": "MODEL_ASSISTED_ANNOTATION"
+    },
+    {
+      "landmark_identifier": "left_collar_tip",
+      "coordinate_pixels": [
+        589,
+        192
+      ],
+      "sampled_rgb": [
+        4,
+        4,
+        4
+      ],
+      "geometry_status": "APPROXIMATE_ANALYST_POINT",
+      "evidence_class": "MODEL_ASSISTED_ANNOTATION"
+    },
+    {
+      "landmark_identifier": "right_collar_tip",
+      "coordinate_pixels": [
+        1005,
+        215
+      ],
+      "sampled_rgb": [
+        250,
+        250,
+        250
+      ],
+      "geometry_status": "APPROXIMATE_ANALYST_POINT",
+      "evidence_class": "MODEL_ASSISTED_ANNOTATION"
+    },
+    {
+      "landmark_identifier": "left_shoulder_outer",
+      "coordinate_pixels": [
+        349,
+        377
+      ],
+      "sampled_rgb": [
+        255,
+        255,
+        255
+      ],
+      "geometry_status": "APPROXIMATE_ANALYST_POINT",
+      "evidence_class": "MODEL_ASSISTED_ANNOTATION"
+    },
+    {
+      "landmark_identifier": "right_shoulder_outer",
+      "coordinate_pixels": [
+        1206,
+        399
+      ],
+      "sampled_rgb": [
+        254,
+        254,
+        254
+      ],
+      "geometry_status": "APPROXIMATE_ANALYST_POINT",
+      "evidence_class": "MODEL_ASSISTED_ANNOTATION"
+    },
+    {
+      "landmark_identifier": "left_harness_ring",
+      "coordinate_pixels": [
+        673,
+        628
+      ],
+      "sampled_rgb": [
+        237,
+        208,
+        228
+      ],
+      "geometry_status": "APPROXIMATE_ANALYST_POINT",
+      "evidence_class": "MODEL_ASSISTED_ANNOTATION"
+    },
+    {
+      "landmark_identifier": "right_harness_ring",
+      "coordinate_pixels": [
+        835,
+        624
+      ],
+      "sampled_rgb": [
+        239,
+        208,
+        226
+      ],
+      "geometry_status": "APPROXIMATE_ANALYST_POINT",
+      "evidence_class": "MODEL_ASSISTED_ANNOTATION"
+    },
+    {
+      "landmark_identifier": "waist_center",
+      "coordinate_pixels": [
+        765,
+        774
+      ],
+      "sampled_rgb": [
+        0,
+        0,
+        0
+      ],
+      "geometry_status": "APPROXIMATE_ANALYST_POINT",
+      "evidence_class": "MODEL_ASSISTED_ANNOTATION"
+    },
+    {
+      "landmark_identifier": "pelvic_ornament_center",
+      "coordinate_pixels": [
+        797,
+        1004
+      ],
+      "sampled_rgb": [
+        251,
+        247,
+        244
+      ],
+      "geometry_status": "APPROXIMATE_ANALYST_POINT",
+      "evidence_class": "MODEL_ASSISTED_ANNOTATION"
+    },
+    {
+      "landmark_identifier": "left_hand_center",
+      "coordinate_pixels": [
+        215,
+        833
+      ],
+      "sampled_rgb": [
+        233,
+        206,
+        221
+      ],
+      "geometry_status": "APPROXIMATE_ANALYST_POINT",
+      "evidence_class": "MODEL_ASSISTED_ANNOTATION"
+    },
+    {
+      "landmark_identifier": "right_grip_center",
+      "coordinate_pixels": [
+        1242,
+        1075
+      ],
+      "sampled_rgb": [
+        0,
+        0,
+        0
+      ],
+      "geometry_status": "APPROXIMATE_ANALYST_POINT",
+      "evidence_class": "MODEL_ASSISTED_ANNOTATION"
+    },
+    {
+      "landmark_identifier": "left_knee_center",
+      "coordinate_pixels": [
+        663,
+        1674
+      ],
+      "sampled_rgb": [
+        0,
+        0,
+        0
+      ],
+      "geometry_status": "APPROXIMATE_ANALYST_POINT",
+      "evidence_class": "MODEL_ASSISTED_ANNOTATION"
+    },
+    {
+      "landmark_identifier": "right_knee_center",
+      "coordinate_pixels": [
+        945,
+        1521
+      ],
+      "sampled_rgb": [
+        3,
+        3,
+        3
+      ],
+      "geometry_status": "APPROXIMATE_ANALYST_POINT",
+      "evidence_class": "MODEL_ASSISTED_ANNOTATION"
+    },
+    {
+      "landmark_identifier": "right_boot_tip",
+      "coordinate_pixels": [
+        1132,
+        1974
+      ],
+      "sampled_rgb": [
+        250,
+        250,
+        250
+      ],
+      "geometry_status": "APPROXIMATE_ANALYST_POINT",
+      "evidence_class": "MODEL_ASSISTED_ANNOTATION"
+    },
+    {
+      "landmark_identifier": "axe_blade_tip",
+      "coordinate_pixels": [
+        1296,
+        1412
+      ],
+      "sampled_rgb": [
+        0,
+        0,
+        0
+      ],
+      "geometry_status": "APPROXIMATE_ANALYST_POINT",
+      "evidence_class": "MODEL_ASSISTED_ANNOTATION"
+    }
+  ],
+  "projected_geometry": {
+    "projected_outer_shoulder_separation_pixels": 857.28,
+    "projected_harness_ring_separation_pixels": 162.05,
+    "projected_cranial_apex_to_chin_pixels": 311.19,
+    "projected_waist_to_pelvic_ornament_pixels": 232.22,
+    "illustrative_angle_left_ring_waist_right_ring_degrees": 57.233,
+    "illustrative_angle_right_grip_waist_left_hand_degrees": 141.624,
+    "golden_angle_reference_degrees": 137.508,
+    "limitations": "Approximate analyst-selected visible points, not anatomical joint centers; exploratory angles not a statistical test of intentional composition."
+  },
+  "examination_records": [
+    {
+      "examination_identifier": "visual_lexical_analysis",
+      "observation": "Angular, serrated, segmented, layered, tapered, faceted, hooked, irregular, bilateral, asymmetrical, contrasted, near-achromatic, saturated-accented, outlined, graduated, interrupted, nubby, blunt-projected.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION_OR_INTERPRETATION",
+      "source_reference": "512213996aebff99e479c04132bace5cc220019a6d591b5f8eb79f6657922258",
+      "region_reference": "whole_image_and_applicable_registered_regions",
+      "qualification_status": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "examination_identifier": "visual_grammar",
+      "observation": "Paired nubby shoulder armor masses and collar spikes flank head; straps intersect at chest; rings connect vertical and diagonal harness; skull-like pelvic motif overlays harness; armor plates overlap along leg axes; weapon diagonals cross or flank figure.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION_OR_INTERPRETATION",
+      "source_reference": "512213996aebff99e479c04132bace5cc220019a6d591b5f8eb79f6657922258",
+      "region_reference": "whole_image_and_applicable_registered_regions",
+      "qualification_status": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "examination_identifier": "composition_analysis",
+      "observation": "Portrait format; central tall figure dominates white field, cranial focus near top edge; image-left leg continues out of bottom; axe on image-right balances diagonal weapon across lower torso; pronounced dark lateral masses flank pale torso.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION_OR_INTERPRETATION",
+      "source_reference": "512213996aebff99e479c04132bace5cc220019a6d591b5f8eb79f6657922258",
+      "region_reference": "whole_image_and_applicable_registered_regions",
+      "qualification_status": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "examination_identifier": "anatomy_analysis",
+      "observation": "Broad apparent shoulder envelope, narrowed waist, exposed-looking thorax and upper thighs, tall limb proportions. Underlying shoulder breadth, muscularity, pelvis breadth and leg articulation cannot be measured reliably through equipment. Cranial contour rounded, jaw angular, neck visible; head turned toward image right. Image-left hand visible and clenched; opposite hand largely obscured.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION_OR_INTERPRETATION",
+      "source_reference": "512213996aebff99e479c04132bace5cc220019a6d591b5f8eb79f6657922258",
+      "region_reference": "whole_image_and_applicable_registered_regions",
+      "qualification_status": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "examination_identifier": "morphology_analysis",
+      "observation": "Humanoid represented form, paired arms and legs; modular augmentation through bulky nubby shoulder and arm armor, segmented lower armor, spikes, optical headpiece, harness and suspended ornament. No nonhuman biological anatomy established.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION_OR_INTERPRETATION",
+      "source_reference": "512213996aebff99e479c04132bace5cc220019a6d591b5f8eb79f6657922258",
+      "region_reference": "whole_image_and_applicable_registered_regions",
+      "qualification_status": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "examination_identifier": "gesture_analysis",
+      "observation": "Head turns toward image right; left-side arm extends diagonally downward and outward; right-side arm descends near vertical; leg axes unequal, suggesting staggered posture. Physical weight distribution unresolved.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION_OR_INTERPRETATION",
+      "source_reference": "512213996aebff99e479c04132bace5cc220019a6d591b5f8eb79f6657922258",
+      "region_reference": "whole_image_and_applicable_registered_regions",
+      "qualification_status": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "examination_identifier": "chromatic_analysis",
+      "observation": "Predominantly black, white and pale pink/cream with concentrated electric-blue optical accent, red-orange facial accent, warm metallic ring accents and small red lateral leg accents. Encoded statistics separately recorded; embedded profile retained.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION_OR_INTERPRETATION",
+      "source_reference": "512213996aebff99e479c04132bace5cc220019a6d591b5f8eb79f6657922258",
+      "region_reference": "whole_image_and_applicable_registered_regions",
+      "qualification_status": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "examination_identifier": "tonal_analysis",
+      "observation": "Large nearly black masses contrast against white field and pale torso. Lower armor uses long smooth gray-to-black gradients and subdued warm reflections; shoulder masses have comparatively little internal tonal differentiation.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION_OR_INTERPRETATION",
+      "source_reference": "512213996aebff99e479c04132bace5cc220019a6d591b5f8eb79f6657922258",
+      "region_reference": "whole_image_and_applicable_registered_regions",
+      "qualification_status": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "examination_identifier": "surface_analysis",
+      "observation": "Metal-like sheen suggested by axial gradients and sharp plane transitions; black nubby shoulder and arm armor shows repeated short, blunt projections, with internal surface details poorly resolved; skull-like ornament has pale sculptural treatment. Actual physical materials unknown.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION_OR_INTERPRETATION",
+      "source_reference": "512213996aebff99e479c04132bace5cc220019a6d591b5f8eb79f6657922258",
+      "region_reference": "whole_image_and_applicable_registered_regions",
+      "qualification_status": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "examination_identifier": "execution_analysis",
+      "observation": "Fine dark outlines and angular interior line networks contrast with flat color fills and smooth synthetic-looking gradients. Jagged boundaries and isolated background speckles visible; physical drawing medium, process and cause of speckles not established.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION_OR_INTERPRETATION",
+      "source_reference": "512213996aebff99e479c04132bace5cc220019a6d591b5f8eb79f6657922258",
+      "region_reference": "whole_image_and_applicable_registered_regions",
+      "qualification_status": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "examination_identifier": "rhythm_analysis",
+      "observation": "Repeated blunt shoulder and arm armor nubs, paired chest rings, repeated leg plates and red-ended lateral elements form distinct repetition systems.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION_OR_INTERPRETATION",
+      "source_reference": "512213996aebff99e479c04132bace5cc220019a6d591b5f8eb79f6657922258",
+      "region_reference": "whole_image_and_applicable_registered_regions",
+      "qualification_status": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "examination_identifier": "cadence_analysis",
+      "observation": "Candidate reading path from blue head optic and warm facial accents through pale chest and rings to ivory pelvic motif and dark leg armor; alternate path follows weapon diagonals. No eye-tracking evidence.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION_OR_INTERPRETATION",
+      "source_reference": "512213996aebff99e479c04132bace5cc220019a6d591b5f8eb79f6657922258",
+      "region_reference": "whole_image_and_applicable_registered_regions",
+      "qualification_status": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "examination_identifier": "meter_analysis",
+      "observation": "Armor nubs along the perimeter and lateral leg attachments present intermittent recurrence; exact interval regularity not measured because no qualified feature sequence selected.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION_OR_INTERPRETATION",
+      "source_reference": "512213996aebff99e479c04132bace5cc220019a6d591b5f8eb79f6657922258",
+      "region_reference": "whole_image_and_applicable_registered_regions",
+      "qualification_status": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "examination_identifier": "perspective_analysis",
+      "observation": "Head rendered in oblique view, torso more frontal, legs differently angled. Exact camera, vanishing points and depth unavailable; single-view projected relationships only.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION_OR_INTERPRETATION",
+      "source_reference": "512213996aebff99e479c04132bace5cc220019a6d591b5f8eb79f6657922258",
+      "region_reference": "whole_image_and_applicable_registered_regions",
+      "qualification_status": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "examination_identifier": "negative_space_analysis",
+      "observation": "Large white lateral field separates weapon forms from figure; gaps between legs and arm/torso are important compositional voids. Threshold proxy is not a semantic segmentation.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION_OR_INTERPRETATION",
+      "source_reference": "512213996aebff99e479c04132bace5cc220019a6d591b5f8eb79f6657922258",
+      "region_reference": "whole_image_and_applicable_registered_regions",
+      "qualification_status": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "examination_identifier": "iconographic_analysis",
+      "observation": "Skull-like central ornament, ring-and-strap harness, optical headpiece, nubby shoulder and arm armor, spikes, pointed leg armor and axe-like implement. Identity, cultural significance, faction and narrative role unresolved.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION_OR_INTERPRETATION",
+      "source_reference": "512213996aebff99e479c04132bace5cc220019a6d591b5f8eb79f6657922258",
+      "region_reference": "whole_image_and_applicable_registered_regions",
+      "qualification_status": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "examination_identifier": "narrative_analysis",
+      "observation": "Armed humanoid in a static depicted pose; no verified preceding or subsequent event, motive or character identity.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION_OR_INTERPRETATION",
+      "source_reference": "512213996aebff99e479c04132bace5cc220019a6d591b5f8eb79f6657922258",
+      "region_reference": "whole_image_and_applicable_registered_regions",
+      "qualification_status": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "examination_identifier": "technical_forensics",
+      "observation": "JPEG encoding confirmed; embedded profile present; no EXIF orientation tag reported. No claim about editing sequence, authorship, physical origin, or manipulation authenticity.",
+      "evidence_class": "DETERMINISTIC_MEASUREMENT_SUMMARY",
+      "source_reference": "512213996aebff99e479c04132bace5cc220019a6d591b5f8eb79f6657922258",
+      "region_reference": "whole_image_and_applicable_registered_regions",
+      "qualification_status": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "examination_identifier": "mathematical_analysis",
+      "observation": "98 nonoverlapping grid regions across three resolutions, 12 analyst regions, 18 analyst landmarks, encoded RGB and luma summaries, threshold proxies and exploratory projected geometry.",
+      "evidence_class": "DETERMINISTIC_MEASUREMENT_SUMMARY",
+      "source_reference": "512213996aebff99e479c04132bace5cc220019a6d591b5f8eb79f6657922258",
+      "region_reference": "whole_image_and_applicable_registered_regions",
+      "qualification_status": "LOCAL_REVIEW_ONLY"
+    },
+    {
+      "examination_identifier": "preservation_analysis",
+      "observation": "Preserve exact JPEG bytes, dimensions, profile, crop, asymmetry, visible figure and weapon silhouettes, black nubby shoulder and arm armor and its blunt projections, local accents, harness topology, ornament, line networks and value gradients. Preserve uncertainties and avoid reconstructing hidden anatomy as observation.",
+      "evidence_class": "MODEL_ASSISTED_VISIBLE_OBSERVATION_OR_INTERPRETATION",
+      "source_reference": "512213996aebff99e479c04132bace5cc220019a6d591b5f8eb79f6657922258",
+      "region_reference": "whole_image_and_applicable_registered_regions",
+      "qualification_status": "LOCAL_REVIEW_ONLY"
+    }
+  ],
+  "stage_dispositions": [
+    {
+      "stage_identifier": "scope_establishment",
+      "execution_status": "COMPLETED"
+    },
+    {
+      "stage_identifier": "source_acquisition",
+      "execution_status": "COMPLETED"
+    },
+    {
+      "stage_identifier": "source_registration",
+      "execution_status": "COMPLETED"
+    },
+    {
+      "stage_identifier": "representation_creation",
+      "execution_status": "COMPLETED_WITH_LIMITATIONS"
+    },
+    {
+      "stage_identifier": "complete_survey",
+      "execution_status": "COMPLETED"
+    },
+    {
+      "stage_identifier": "regional_decomposition",
+      "execution_status": "COMPLETED_WITH_LIMITATIONS"
+    },
+    {
+      "stage_identifier": "parallel_examination",
+      "execution_status": "COMPLETED_WITH_LIMITATIONS"
+    },
+    {
+      "stage_identifier": "evidence_assembly",
+      "execution_status": "COMPLETED"
+    },
+    {
+      "stage_identifier": "contradiction_review",
+      "execution_status": "COMPLETED_WITH_LIMITATIONS"
+    },
+    {
+      "stage_identifier": "reference_comparison",
+      "execution_status": "NOT_APPLICABLE"
+    },
+    {
+      "stage_identifier": "fingerprint_assembly",
+      "execution_status": "COMPLETED_WITH_LIMITATIONS",
+      "disclosure_status": "WITHHELD"
+    },
+    {
+      "stage_identifier": "preservation_properties",
+      "execution_status": "COMPLETED"
+    },
+    {
+      "stage_identifier": "preservation_packaging",
+      "execution_status": "COMPLETED"
+    },
+    {
+      "stage_identifier": "controlled_reconstruction",
+      "execution_status": "NOT_APPLICABLE"
+    },
+    {
+      "stage_identifier": "fidelity_examination",
+      "execution_status": "NOT_APPLICABLE"
+    },
+    {
+      "stage_identifier": "independent_qualification",
+      "execution_status": "BLOCKED"
+    },
+    {
+      "stage_identifier": "final_delivery",
+      "execution_status": "COMPLETED_WITH_LIMITATIONS"
+    }
+  ],
+  "acceptance_status": "BLOCKED",
+  "independent_review": "NOT_PERFORMED",
+  "limitations": [
+    "Single view; hidden anatomy and physical dimensions unknown.",
+    "Manual/model-assisted regions and points are approximate, not independently qualified anatomical masks.",
+    "Encoded color values are not calibrated physical measurements.",
+    "No comparison corpus selected for this study; no attribution or stylistic specificity claim.",
+    "No generated reconstruction is included or qualified within this study revision; generated renditions in the conversation are separate interpretations.",
+    "No independent acceptance or production qualification."
+  ],
+  "publication_status": "WITHHELD",
+  "revision_history": [
+    {
+      "revision_identifier": "armor_classification_correction_001",
+      "evidence_class": "USER_SUPPLIED_DESIGN_CORRECTION",
+      "source_statement": "that is not hair but nubby armor redux",
+      "affected_regions": [
+        "shoulder_left",
+        "shoulder_right",
+        "arm_left",
+        "arm_right"
+      ],
+      "corrected_classification": "black nubby armor",
+      "excluded_classifications": [
+        "hair covering",
+        "fur covering",
+        "feather-like covering"
+      ],
+      "visible_evidence": "Near-black shoulder and arm masses with short blunt rounded perimeter protrusions; interior detail is poorly resolved.",
+      "physical_material": "UNKNOWN",
+      "internal_construction": "UNKNOWN",
+      "reconstruction_constraints": [
+        "Preserve the massive rounded shoulder armor silhouette and arm coverage.",
+        "Preserve the repeated short blunt nubs and dark tonal mass.",
+        "Do not substitute hair, fur, feathers or long pointed spikes for the blunt armor nubs.",
+        "Treat specific material, attachment mechanisms and concealed surface construction as unresolved or separately labeled proposals."
+      ],
+      "previous_study_archive_sha256": "8b8c1ca59023eebedccb426b98f80227e485131e913266b13c47c363733c6a9f",
+      "previous_study_record_sha256": "3d35b5ec90edf7926601e618276d05c9eedf985c607a267879439813962ce51f",
+      "previous_report_sha256": "7040e4eec35e1ed673dfe148dd54751c1b7d7c3f26c49e16be772ee68189ec7e",
+      "measurement_disposition": "UNCHANGED",
+      "source_disposition": "UNCHANGED",
+      "generated_derivative_disposition": "NOT_INCLUDED",
+      "independent_review": "NOT_PERFORMED"
+    },
+    {
+      "revision_identifier": "publication_projection_001",
+      "evidence_class": "USER_REQUESTED_SCOPE",
+      "omitted_content": "Individual fingerprint record and report section",
+      "measurement_disposition": "UNCHANGED",
+      "source_disposition": "UNCHANGED",
+      "generated_derivative_disposition": "NOT_INCLUDED",
+      "publication_status": "WITHHELD"
+    }
+  ],
+  "publication_projection": {
+    "record_status": "DRAFT",
+    "omitted_content": "Individual descriptive fingerprint withheld from this projection. Original private study remains unchanged.",
+    "destination_reference": "dastardlyrat/workflows/image",
+    "publication_authority": "USER_ACTION_REQUIRED",
+    "fingerprint_disclosure": "WITHHELD"
+  }
+}

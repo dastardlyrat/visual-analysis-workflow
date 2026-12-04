@@ -1,0 +1,22 @@
+[
+  {
+    "filename": "bounded_recovery.py",
+    "identifier_count": 62,
+    "short_identifiers": []
+  },
+  {
+    "filename": "test_bounded_recovery.py",
+    "identifier_count": 63,
+    "short_identifiers": []
+  },
+  {
+    "filename": "verify_corpus.py",
+    "identifier_count": 37,
+    "short_identifiers": []
+  },
+  {
+    "filename": "verify_mutations.py",
+    "identifier_count": 20,
+    "short_identifiers": []
+  }
+]

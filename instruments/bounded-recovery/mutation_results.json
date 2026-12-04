@@ -1,0 +1,56 @@
+{
+  "mutation_count": 10,
+  "detected_count": 10,
+  "results": [
+    {
+      "mutation_name": "ignore_expected_archive_identity",
+      "test_name": "test_false_archive_declaration",
+      "detected_by_assertion": true
+    },
+    {
+      "mutation_name": "ignore_recovered_digest",
+      "test_name": "test_altered_payload",
+      "detected_by_assertion": true
+    },
+    {
+      "mutation_name": "accept_duplicate_property",
+      "test_name": "test_duplicate_property",
+      "detected_by_assertion": true
+    },
+    {
+      "mutation_name": "accept_native_null",
+      "test_name": "test_native_null",
+      "detected_by_assertion": true
+    },
+    {
+      "mutation_name": "ignore_payload_budget",
+      "test_name": "test_length_budget",
+      "detected_by_assertion": true
+    },
+    {
+      "mutation_name": "unbounded_decompress_call",
+      "test_name": "test_decompression_call_bound",
+      "detected_by_assertion": true
+    },
+    {
+      "mutation_name": "accept_trailing_data",
+      "test_name": "test_trailing_compressed",
+      "detected_by_assertion": true
+    },
+    {
+      "mutation_name": "accept_noncanonical_base64",
+      "test_name": "test_noncanonical_base64",
+      "detected_by_assertion": true
+    },
+    {
+      "mutation_name": "overwrite_destination",
+      "test_name": "test_exclusive_destination",
+      "detected_by_assertion": true
+    },
+    {
+      "mutation_name": "hide_sync_failure_state",
+      "test_name": "test_sync_failure",
+      "detected_by_assertion": true
+    }
+  ]
+}

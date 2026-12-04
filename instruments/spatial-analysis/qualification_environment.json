@@ -1,0 +1,49 @@
+{
+  "runtime_version": "3.13.5",
+  "pillow_version": "12.3.0",
+  "littlecms_version": "2.19",
+  "naming_records": [
+    {
+      "module_name": "color_representation.py",
+      "inspected_identifiers": 19,
+      "short_identifiers": []
+    },
+    {
+      "module_name": "coordinate_registry.py",
+      "inspected_identifiers": 76,
+      "short_identifiers": []
+    },
+    {
+      "module_name": "mask_geometry.py",
+      "inspected_identifiers": 36,
+      "short_identifiers": []
+    },
+    {
+      "module_name": "raster_measurements.py",
+      "inspected_identifiers": 55,
+      "short_identifiers": []
+    },
+    {
+      "module_name": "test_color_mask.py",
+      "inspected_identifiers": 28,
+      "short_identifiers": []
+    },
+    {
+      "module_name": "test_spatial_instruments.py",
+      "inspected_identifiers": 57,
+      "short_identifiers": []
+    },
+    {
+      "module_name": "verify_corpus.py",
+      "inspected_identifiers": 61,
+      "short_identifiers": []
+    },
+    {
+      "module_name": "verify_mutations.py",
+      "inspected_identifiers": 16,
+      "short_identifiers": []
+    }
+  ],
+  "total_distinct_per_module": 348,
+  "descriptive_review": "NOT_EVALUATED"
+}

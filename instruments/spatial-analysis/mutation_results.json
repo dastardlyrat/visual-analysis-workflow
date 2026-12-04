@@ -1,0 +1,65 @@
+[
+  {
+    "mutation_name": "POINT_MAXIMUM_INCLUSIVE",
+    "test_name": "test_spatial_instruments.SpatialTests.test_point_bounds",
+    "detected": true,
+    "return_code": 1,
+    "test_output": "F\n======================================================================\nFAIL: test_point_bounds (test_spatial_instruments.SpatialTests.test_point_bounds)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/tmp3_ocq1aq/test_spatial_instruments.py\", line 23, in test_point_bounds\n    with test_instance.assertRaises(SpatialFailure): validate_point(invalid_point,[3,2])\n         ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\nAssertionError: SpatialFailure not raised\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "mutation_name": "BOX_EXCLUSIVE_MAXIMUM_OMITTED",
+    "test_name": "test_spatial_instruments.SpatialTests.test_orientation_boxes",
+    "detected": true,
+    "return_code": 1,
+    "test_output": "F\n======================================================================\nFAIL: test_orientation_boxes (test_spatial_instruments.SpatialTests.test_orientation_boxes)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/tmpyhs5rk6k/test_spatial_instruments.py\", line 48, in test_orientation_boxes\n    test_instance.assertEqual(transformed_points,{(horizontal_position,vertical_position) for horizontal_position in range(left_edge,right_edge) for vertical_position in range(top_edge,bottom_edge)})\n    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Items in the first set but not the second:\n(2, 0)\n(2, 1)\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "mutation_name": "RASTER_IDENTITY_IGNORED",
+    "test_name": "test_spatial_instruments.SpatialTests.test_geometry_identity",
+    "detected": true,
+    "return_code": 1,
+    "test_output": "F\n======================================================================\nFAIL: test_geometry_identity (test_spatial_instruments.SpatialTests.test_geometry_identity)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/tmp_bswa40h/test_spatial_instruments.py\", line 69, in test_geometry_identity\n    with test_instance.assertRaises(SpatialFailure): verify_raster(pixel_payload,raster_descriptor,expected_digest)\n         ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\nAssertionError: SpatialFailure not raised\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "mutation_name": "DUPLICATE_LANDMARK_ALLOWED",
+    "test_name": "test_spatial_instruments.SpatialTests.test_landmarks",
+    "detected": true,
+    "return_code": 1,
+    "test_output": "F\n======================================================================\nFAIL: test_landmarks (test_spatial_instruments.SpatialTests.test_landmarks)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/tmpvbzygxax/test_spatial_instruments.py\", line 79, in test_landmarks\n    with test_instance.assertRaises(SpatialFailure): register_landmarks([landmark_record,landmark_record],(3,2))\n         ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\nAssertionError: SpatialFailure not raised\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "mutation_name": "REGION_BUDGET_IGNORED",
+    "test_name": "test_spatial_instruments.SpatialTests.test_region_budget",
+    "detected": true,
+    "return_code": 1,
+    "test_output": "F\n======================================================================\nFAIL: test_region_budget (test_spatial_instruments.SpatialTests.test_region_budget)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/tmpbwi3xqda/test_spatial_instruments.py\", line 90, in test_region_budget\n    with test_instance.assertRaises(SpatialFailure): measure_regions(*fixture_raster(),[[0,0,3,2]])\n         ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\nAssertionError: SpatialFailure not raised\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "mutation_name": "DUPLICATE_JSON_ALLOWED",
+    "test_name": "test_spatial_instruments.SpatialTests.test_controller_failure",
+    "detected": true,
+    "return_code": 1,
+    "test_output": "F\n======================================================================\nFAIL: test_controller_failure (test_spatial_instruments.SpatialTests.test_controller_failure)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/tmp4p3j2wow/test_spatial_instruments.py\", line 107, in test_controller_failure\n    test_instance.assertEqual(result_record['outcome_state'],'BLOCKED')\n    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'MEASURED' != 'BLOCKED'\n- MEASURED\n+ BLOCKED\n\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "mutation_name": "COLOR_PROFILE_IDENTITY_IGNORED",
+    "test_name": "test_color_mask.ColorMaskTests.test_wrong_profile_digest",
+    "detected": true,
+    "return_code": 1,
+    "test_output": "F\n======================================================================\nFAIL: test_wrong_profile_digest (test_color_mask.ColorMaskTests.test_wrong_profile_digest)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/tmpqttsoofv/test_color_mask.py\", line 33, in test_wrong_profile_digest\n    with test_instance.assertRaises(SpatialFailure): convert_registered_color(*fixture_raster(),profile_payload,'0'*64,profile_payload,digest_payload(profile_payload))\n         ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\nAssertionError: SpatialFailure not raised\n\n----------------------------------------------------------------------\nRan 1 test in 0.006s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "mutation_name": "DIAGONAL_CONNECTIVITY_IGNORED",
+    "test_name": "test_color_mask.ColorMaskTests.test_mask_connectivity",
+    "detected": true,
+    "return_code": 1,
+    "test_output": "F\n======================================================================\nFAIL: test_mask_connectivity (test_color_mask.ColorMaskTests.test_mask_connectivity)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/tmpcbliwt8k/test_color_mask.py\", line 37, in test_mask_connectivity\n    test_instance.assertEqual(measure_mask(mask_payload,(2,2),fixture_mask_digest(mask_payload,(2,2)),8)['component_sizes'],[2])\n    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Lists differ: [1, 1] != [2]\n\nFirst differing element 0:\n1\n2\n\nFirst list contains 1 additional elements.\nFirst extra element 1:\n1\n\n- [1, 1]\n+ [2]\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "mutation_name": "MASK_IDENTITY_IGNORED",
+    "test_name": "test_color_mask.ColorMaskTests.test_mask_digest",
+    "detected": true,
+    "return_code": 1,
+    "test_output": "F\n======================================================================\nFAIL: test_mask_digest (test_color_mask.ColorMaskTests.test_mask_digest)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/tmp/tmplzsgqgbe/test_color_mask.py\", line 47, in test_mask_digest\n    with test_instance.assertRaises(SpatialFailure): measure_mask(bytes([1,0]),(2,1),'0'*64,4)\n         ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\nAssertionError: SpatialFailure not raised\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+  }
+]
