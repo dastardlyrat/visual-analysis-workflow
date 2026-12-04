@@ -1,0 +1,627 @@
+{
+  "document_identifier": "visual_workflow_operational_specification",
+  "document_version": "0.1.0-draft",
+  "development_tranche": 15,
+  "document_status": "RESEARCH_DRAFT",
+  "execution_authority": "NOT_GRANTED",
+  "publication_authority": "NOT_GRANTED",
+  "implementation_status": "SPECIFICATION_ONLY",
+  "source_document": {
+    "filename": "VISUAL_WORKFLOW.md",
+    "sha256_digest": "c581a669721c75f6664204e79397e5367891062f00b6b8b22d4281389919e6bb",
+    "source_basis": "Immediately preceding tranche 15 specification; editorial consolidation"
+  },
+  "workflow_purpose": "Human-assisted visual examination, forensic analysis, artistic fingerprinting, preservation and controlled reconstruction.",
+  "workflow_policy": {
+    "human_assisted_examination_permitted": true,
+    "automatic_recognition_required": false,
+    "original_source_mutation_permitted": false,
+    "independent_acceptance_required_when_declared": true,
+    "native_json_null_permitted": false,
+    "minimum_authored_identifier_length": 5,
+    "descriptive_identifiers_required": true,
+    "profile_binding_state": "PENDING_DEFINITION",
+    "resource_contract_state": "PENDING_DEFINITION",
+    "sentinel_encoding_state": "PENDING_DEFINITION",
+    "required_survivor_state": "PENDING_DEFINITION"
+  },
+  "stage_registry": [
+    {
+      "stage_identifier": "scope_establishment",
+      "responsibility": "Establish purpose and examination scope",
+      "principal_output": "Examination profile and obligations"
+    },
+    {
+      "stage_identifier": "source_acquisition",
+      "responsibility": "Acquire and preserve source material",
+      "principal_output": "Acquisition record and preserved source"
+    },
+    {
+      "stage_identifier": "source_registration",
+      "responsibility": "Register identity and technical properties",
+      "principal_output": "Source registration record"
+    },
+    {
+      "stage_identifier": "representation_creation",
+      "responsibility": "Establish analytical representations",
+      "principal_output": "Registered derivative representations"
+    },
+    {
+      "stage_identifier": "complete_survey",
+      "responsibility": "Survey the complete visual work",
+      "principal_output": "Initial observations"
+    },
+    {
+      "stage_identifier": "regional_decomposition",
+      "responsibility": "Decompose into analytical regions",
+      "principal_output": "Region and granularity records"
+    },
+    {
+      "stage_identifier": "parallel_examination",
+      "responsibility": "Conduct applicable visual examinations",
+      "principal_output": "Evidence-linked observations"
+    },
+    {
+      "stage_identifier": "evidence_assembly",
+      "responsibility": "Assemble observations and relationships",
+      "principal_output": "Integrated evidence structure"
+    },
+    {
+      "stage_identifier": "contradiction_review",
+      "responsibility": "Examine contradictions and uncertainty",
+      "principal_output": "Conflict and limitation records"
+    },
+    {
+      "stage_identifier": "reference_comparison",
+      "responsibility": "Compare against relevant reference works",
+      "principal_output": "Scoped comparative findings"
+    },
+    {
+      "stage_identifier": "fingerprint_assembly",
+      "responsibility": "Construct multidimensional fingerprint",
+      "principal_output": "Appropriate fingerprint products"
+    },
+    {
+      "stage_identifier": "preservation_properties",
+      "responsibility": "Establish significant preservation properties",
+      "principal_output": "Preservation requirements"
+    },
+    {
+      "stage_identifier": "preservation_packaging",
+      "responsibility": "Construct preservation package",
+      "principal_output": "Source, evidence, manifest and lineage"
+    },
+    {
+      "stage_identifier": "controlled_reconstruction",
+      "responsibility": "Optionally produce constrained derivative",
+      "principal_output": "Separately identified derivative"
+    },
+    {
+      "stage_identifier": "fidelity_examination",
+      "responsibility": "Examine derivative against applicable constraints",
+      "principal_output": "Fidelity findings"
+    },
+    {
+      "stage_identifier": "independent_qualification",
+      "responsibility": "Independently assess required results",
+      "principal_output": "Qualification and acceptance dispositions"
+    },
+    {
+      "stage_identifier": "final_delivery",
+      "responsibility": "Deliver findings, limitations and unresolved work",
+      "principal_output": "Dossier and handoff"
+    }
+  ],
+  "stage_order_semantics": "Editorial sequence of responsibilities, not a mandatory linear execution plan. No executable dependency predicates are established.",
+  "examination_profiles": [
+    {
+      "profile_identifier": "descriptive",
+      "primary_objective": "Comprehensive visual description"
+    },
+    {
+      "profile_identifier": "structural",
+      "primary_objective": "Construction of represented forms"
+    },
+    {
+      "profile_identifier": "anatomical",
+      "primary_objective": "Body frame, build and articulation"
+    },
+    {
+      "profile_identifier": "compositional",
+      "primary_objective": "Organization of visual elements"
+    },
+    {
+      "profile_identifier": "stylistic",
+      "primary_objective": "Recurring artistic characteristics"
+    },
+    {
+      "profile_identifier": "comparative",
+      "primary_objective": "Similarities and differences"
+    },
+    {
+      "profile_identifier": "forensic",
+      "primary_objective": "Evidence-supported findings"
+    },
+    {
+      "profile_identifier": "preservation",
+      "primary_objective": "Retention of source and significant properties"
+    },
+    {
+      "profile_identifier": "reconstruction",
+      "primary_objective": "Authorized reproduction or development of a construction"
+    },
+    {
+      "profile_identifier": "comprehensive",
+      "primary_objective": "All applicable examinations"
+    }
+  ],
+  "granularity_registry": [
+    {
+      "granularity_name": "Collection",
+      "analytical_target": "Relationships between works"
+    },
+    {
+      "granularity_name": "Complete artwork",
+      "analytical_target": "Overall artistic expression"
+    },
+    {
+      "granularity_name": "Composition",
+      "analytical_target": "Major visual arrangements"
+    },
+    {
+      "granularity_name": "Subjects",
+      "analytical_target": "Represented entities and objects"
+    },
+    {
+      "granularity_name": "Structural assemblies",
+      "analytical_target": "Anatomy, clothing and equipment"
+    },
+    {
+      "granularity_name": "Local components",
+      "analytical_target": "Individual forms and relationships"
+    },
+    {
+      "granularity_name": "Surface construction",
+      "analytical_target": "Texture, material depiction and shading"
+    },
+    {
+      "granularity_name": "Visual marks",
+      "analytical_target": "Lines, strokes, points and edges"
+    },
+    {
+      "granularity_name": "Raster samples",
+      "analytical_target": "Pixels and encoded measurements"
+    }
+  ],
+  "examination_registry": [
+    {
+      "examination_identifier": "visual_lexical_analysis",
+      "principal_output": "Descriptor compendium"
+    },
+    {
+      "examination_identifier": "visual_grammar",
+      "principal_output": "Relationships and constructions"
+    },
+    {
+      "examination_identifier": "composition_analysis",
+      "principal_output": "Spatial hierarchy and organization"
+    },
+    {
+      "examination_identifier": "anatomy_analysis",
+      "principal_output": "Framework, proportions and articulation"
+    },
+    {
+      "examination_identifier": "morphology_analysis",
+      "principal_output": "Generalized forms and assemblies"
+    },
+    {
+      "examination_identifier": "gesture_analysis",
+      "principal_output": "Directional movement and posture"
+    },
+    {
+      "examination_identifier": "chromatic_analysis",
+      "principal_output": "Color distributions and relationships"
+    },
+    {
+      "examination_identifier": "tonal_analysis",
+      "principal_output": "Values, contrast and modeling"
+    },
+    {
+      "examination_identifier": "surface_analysis",
+      "principal_output": "Texture and material depiction"
+    },
+    {
+      "examination_identifier": "execution_analysis",
+      "principal_output": "Visible marks and rendering characteristics"
+    },
+    {
+      "examination_identifier": "rhythm_analysis",
+      "principal_output": "Repetition and variation"
+    },
+    {
+      "examination_identifier": "cadence_analysis",
+      "principal_output": "Progression of visual emphasis"
+    },
+    {
+      "examination_identifier": "meter_analysis",
+      "principal_output": "Recurring spatial intervals"
+    },
+    {
+      "examination_identifier": "perspective_analysis",
+      "principal_output": "Projective organization"
+    },
+    {
+      "examination_identifier": "negative_space_analysis",
+      "principal_output": "Unoccupied spatial relationships"
+    },
+    {
+      "examination_identifier": "iconographic_analysis",
+      "principal_output": "Represented subjects and motifs"
+    },
+    {
+      "examination_identifier": "narrative_analysis",
+      "principal_output": "Relationships between depicted events"
+    },
+    {
+      "examination_identifier": "technical_forensics",
+      "principal_output": "Encoded and processing evidence"
+    },
+    {
+      "examination_identifier": "mathematical_analysis",
+      "principal_output": "Repeatable measurements"
+    },
+    {
+      "examination_identifier": "preservation_analysis",
+      "principal_output": "Significant properties and vulnerabilities"
+    }
+  ],
+  "capability_registry": [
+    {
+      "capability_name": "Deterministic program",
+      "permitted_role": "Repeatable calculations and transformations"
+    },
+    {
+      "capability_name": "Formal reasoning engine",
+      "permitted_role": "Relationships and logical constraints"
+    },
+    {
+      "capability_name": "Expert system",
+      "permitted_role": "Established recognition and decision contracts"
+    },
+    {
+      "capability_name": "Language model",
+      "permitted_role": "Descriptive synthesis and interpretive assistance"
+    },
+    {
+      "capability_name": "Visual model",
+      "permitted_role": "Candidate visual observations and annotations"
+    },
+    {
+      "capability_name": "Human analyst",
+      "permitted_role": "Examination, interpretation and correction"
+    },
+    {
+      "capability_name": "Independent reviewer",
+      "permitted_role": "Evidence and acceptance assessment"
+    }
+  ],
+  "compendium_field_registry": [
+    {
+      "field_identifier": "concept_identifier",
+      "responsibility": "Recognized visual concept"
+    },
+    {
+      "field_identifier": "preferred_descriptor",
+      "responsibility": "Human-readable terminology"
+    },
+    {
+      "field_identifier": "source_reference",
+      "responsibility": "Source artifact identity"
+    },
+    {
+      "field_identifier": "region_reference",
+      "responsibility": "Applicable image region"
+    },
+    {
+      "field_identifier": "observation_method",
+      "responsibility": "Examination method"
+    },
+    {
+      "field_identifier": "recognition_state",
+      "responsibility": "Evidentiary disposition"
+    },
+    {
+      "field_identifier": "descriptive_properties",
+      "responsibility": "Applicable visual characteristics"
+    },
+    {
+      "field_identifier": "measured_properties",
+      "responsibility": "Qualified numerical observations"
+    },
+    {
+      "field_identifier": "related_constructions",
+      "responsibility": "Structural and perceptual relations"
+    },
+    {
+      "field_identifier": "evidence_references",
+      "responsibility": "Supporting material"
+    },
+    {
+      "field_identifier": "contradictory_evidence",
+      "responsibility": "Conflicting observations"
+    },
+    {
+      "field_identifier": "interpretive_limits",
+      "responsibility": "Constraints on the finding"
+    }
+  ],
+  "comparison_registry": [
+    {
+      "comparison_purpose": "Exact duplication",
+      "required_distinctions": "Byte and raster identity"
+    },
+    {
+      "comparison_purpose": "Same-view fidelity",
+      "required_distinctions": "Framing, geometry and significant details"
+    },
+    {
+      "comparison_purpose": "Multiview correspondence",
+      "required_distinctions": "Viewpoint and shared design"
+    },
+    {
+      "comparison_purpose": "Anatomical comparison",
+      "required_distinctions": "Corresponding body structures"
+    },
+    {
+      "comparison_purpose": "Compositional comparison",
+      "required_distinctions": "Spatial arrangements"
+    },
+    {
+      "comparison_purpose": "Stylistic comparison",
+      "required_distinctions": "Recurrence beyond subject identity"
+    },
+    {
+      "comparison_purpose": "Forensic comparison",
+      "required_distinctions": "Evidence quality and suitable controls"
+    }
+  ],
+  "fingerprint_registry": [
+    {
+      "fingerprint_product": "Individual fingerprint",
+      "fingerprint_scope": "One visual artifact"
+    },
+    {
+      "fingerprint_product": "Design fingerprint",
+      "fingerprint_scope": "Recurring subject or design construction"
+    },
+    {
+      "fingerprint_product": "Collection fingerprint",
+      "fingerprint_scope": "Shared characteristics across a collection"
+    },
+    {
+      "fingerprint_product": "Stylistic fingerprint",
+      "fingerprint_scope": "Cross-work consistency and evaluated specificity"
+    }
+  ],
+  "sentinel_registry": [
+    {
+      "sentinel_identifier": "PENDING_DEFINITION",
+      "workflow_meaning": "Required examination definition is missing or unaccepted"
+    },
+    {
+      "sentinel_identifier": "UNKNOWN",
+      "workflow_meaning": "Evidence does not establish a result"
+    },
+    {
+      "sentinel_identifier": "NOT_APPLICABLE",
+      "workflow_meaning": "Examination does not apply in scope"
+    },
+    {
+      "sentinel_identifier": "BLOCKED",
+      "workflow_meaning": "Required capability or authority unavailable"
+    },
+    {
+      "sentinel_identifier": "INTEGRITY_FAILURE",
+      "workflow_meaning": "Integrity failure; quarantine affected work"
+    },
+    {
+      "sentinel_identifier": "OWNERSHIP_AMBIGUOUS",
+      "workflow_meaning": "Withhold affected mutation or transition"
+    },
+    {
+      "sentinel_identifier": "BUDGET_EXHAUSTED",
+      "workflow_meaning": "Stop affected autonomous execution"
+    },
+    {
+      "sentinel_identifier": "TERMINAL_FINISHED",
+      "workflow_meaning": "Declared completion conditions satisfied"
+    },
+    {
+      "sentinel_identifier": "TERMINAL_PROBLEM",
+      "workflow_meaning": "Run cannot safely continue within scope"
+    },
+    {
+      "sentinel_identifier": "__CANNOT_NULL__",
+      "workflow_meaning": "Declared boundary requires resolution or refusal"
+    }
+  ],
+  "sentinel_registry_authority": "CANDIDATE_LOCAL_MAPPING",
+  "wall_routing_registry": [
+    {
+      "encountered_condition": "Automatic recognition unavailable",
+      "workflow_disposition": "Manual or assisted examination"
+    },
+    {
+      "encountered_condition": "Segmentation uncertain",
+      "workflow_disposition": "Retain candidate annotations"
+    },
+    {
+      "encountered_condition": "Missing color profile",
+      "workflow_disposition": "Continue stored-channel analysis; withhold calibrated claim"
+    },
+    {
+      "encountered_condition": "Missing anatomical view",
+      "workflow_disposition": "Retain view-specific observations"
+    },
+    {
+      "encountered_condition": "Missing comparison corpus",
+      "workflow_disposition": "Descriptive fingerprint only"
+    },
+    {
+      "encountered_condition": "Insufficient resolution",
+      "workflow_disposition": "Restrict granularity"
+    },
+    {
+      "encountered_condition": "Instrument unavailable",
+      "workflow_disposition": "Select another applicable method"
+    },
+    {
+      "encountered_condition": "Interpretation unresolved",
+      "workflow_disposition": "Preserve competing explanations"
+    },
+    {
+      "encountered_condition": "Source integrity failure",
+      "workflow_disposition": "Quarantine affected source branch"
+    },
+    {
+      "encountered_condition": "Required authority unavailable",
+      "workflow_disposition": "Withhold affected operation"
+    },
+    {
+      "encountered_condition": "Mandatory acceptance failure",
+      "workflow_disposition": "Withhold acceptance"
+    },
+    {
+      "encountered_condition": "Resource budget exhausted",
+      "workflow_disposition": "Stop affected execution"
+    }
+  ],
+  "examination_microflow": [
+    "receive_examination_request",
+    "establish_target_region",
+    "select_applicable_method",
+    "check_prerequisites",
+    "route_available_or_alternative_method",
+    "record_observations_or_limitations",
+    "associate_evidence",
+    "examine_contradictions",
+    "qualify_supported_findings",
+    "return_result_and_outstanding_obligations"
+  ],
+  "completion_obligations": [
+    "examination_scope_accounted_for",
+    "source_identities_retained",
+    "required_preservation_completed",
+    "applicable_examinations_accounted_for",
+    "observations_linked_to_evidence",
+    "contradictions_retained",
+    "limitations_disclosed",
+    "required_qualification_satisfied",
+    "deliverables_registered",
+    "outstanding_obligations_identified"
+  ],
+  "completion_policy": "Mandatory blocked obligations prevent acceptance. Unresolved research findings may be delivered when resolution is not mandatory. Execution outcome and acceptance are distinct.",
+  "next_development_target": "Master Examination Contract Registry and Workflow Controller",
+  "section_records": [
+    {
+      "section_number": 1,
+      "section_title": "Governing architecture",
+      "section_markdown": "The product is a workflow, not an autonomous visual recognition engine. Instruments serve the workflow; an unavailable instrument does not necessarily prevent an examination using another qualified method. A human-assisted workflow is valid. Automatic recognition must not be confused with a prerequisite for all visual analysis.\n\n```text\n                     VISUAL WORKFLOW\n                            |\n                   workflow controller\n                            |\n        +-------------------+-------------------+\n        |                   |                   |\n  human examination    expert reasoning    instrumentation\n        |                   |                   |\n        +-------------------+-------------------+\n                            |\n                     evidence assembly\n                            |\n                    independent review\n                            |\n                     visual deliverables\n```\n\nPrefer deterministic programs for repeatable measurements, formal reasoning for relationships, qualified interpretive assistance for candidate observations, and human examination where appropriate. Preserve distinctions between observation, calculation, interpretation, proposal, verification and acceptance."
+    },
+    {
+      "section_number": 2,
+      "section_title": "Master operational flow",
+      "section_markdown": "Stages identify responsibilities, not a compulsory linear execution order. Profiles select applicable branches; examination stages can recur, operate in parallel, or be omitted with explicit dispositions.\n\n| Stage identifier | Responsibility | Principal output |\n|---|---|---|\n| scope_establishment | Establish purpose and examination scope | Examination profile and obligations |\n| source_acquisition | Acquire and preserve source material | Acquisition record and preserved source |\n| source_registration | Register identity and technical properties | Source registration record |\n| representation_creation | Establish analytical representations | Registered derivative representations |\n| complete_survey | Survey the complete visual work | Initial observations |\n| regional_decomposition | Decompose into analytical regions | Region and granularity records |\n| parallel_examination | Conduct applicable visual examinations | Evidence-linked observations |\n| evidence_assembly | Assemble observations and relationships | Integrated evidence structure |\n| contradiction_review | Examine contradictions and uncertainty | Conflict and limitation records |\n| reference_comparison | Compare against relevant reference works | Scoped comparative findings |\n| fingerprint_assembly | Construct multidimensional fingerprint | Appropriate fingerprint products |\n| preservation_properties | Establish significant preservation properties | Preservation requirements |\n| preservation_packaging | Construct preservation package | Source, evidence, manifest and lineage |\n| controlled_reconstruction | Optionally produce constrained derivative | Separately identified derivative |\n| fidelity_examination | Examine derivative against applicable constraints | Fidelity findings |\n| independent_qualification | Independently assess required results | Qualification and acceptance dispositions |\n| final_delivery | Deliver findings, limitations and unresolved work | Dossier and handoff |\n\n```text\nscope -> acquisition -> registration -> representations\n   -> survey -> decomposition -> parallel examinations\n   -> evidence assembly <-> contradiction review\n   -> comparison (when applicable) -> fingerprint (when applicable)\n   -> significant properties -> preservation package\n   -> optional reconstruction -> fidelity examination\n   -> independent qualification -> delivery\n```\n\nPreservation begins at acquisition, not at the final packaging stage. Independent qualification applies throughout; the named stage consolidates the required review. Reconstruction and its fidelity examination are not mandatory for a preservation-only profile."
+    },
+    {
+      "section_number": 3,
+      "section_title": "Examination ingress and profiles",
+      "section_markdown": "Establish intended result, authority, source boundary, output destination, permitted effects, required examinations and acceptance obligations before consequential work. Select a profile according to purpose rather than available technology.\n\n| Profile | Primary objective |\n|---|---|\n| descriptive | Comprehensive visual description |\n| structural | Construction of represented forms |\n| anatomical | Body frame, build and articulation |\n| compositional | Organization of visual elements |\n| stylistic | Recurring artistic characteristics |\n| comparative | Similarities and differences |\n| forensic | Evidence-supported findings |\n| preservation | Retention of source and significant properties |\n| reconstruction | Authorized reproduction or development of a construction |\n| comprehensive | All applicable examinations |\n\nThe exact required/optional examination set must be selected under the receiving project contract. No profile grants authority by itself."
+    },
+    {
+      "section_number": 4,
+      "section_title": "Acquisition and preservation",
+      "section_markdown": "Use existing Data Acquisition methodology and candidate adapters for the source-registration and bounded-recovery prototypes. Register original encoded bytes, accompanying documentation, attribution, reference material and prior analytical records. Preserve original source identity and create independent working representations. Establish a safe fallback before copying where the selected copy contract requires it.\n\nDistinguish original artwork, physical manifestation, photographic or digital reproduction, derivative, generated interpretation and analytical representation. A recovered derivative is not necessarily recovery of the original artwork. Hash correspondence does not establish authorship or permission."
+    },
+    {
+      "section_number": 5,
+      "section_title": "Analytical representation factory",
+      "section_markdown": "Candidate representations include native raster, display-oriented raster, color-managed raster, grayscale, quantized tone, edge response, traced contour, binary or semantic mask, landmark overlay, directional field, fixed/adaptive spatial grid and localized magnification. Record source identity, coordinate frame, transformation, method, parameters and limitations for each. A derivative does not supersede the source. A filter response is not an independently recognized contour; an inferred mask is not an observed anatomical boundary."
+    },
+    {
+      "section_number": 6,
+      "section_title": "Granularity and decomposition",
+      "section_markdown": "| Resolution | Analytical target |\n|---|---|\n| Collection | Relationships between works |\n| Complete artwork | Overall artistic expression |\n| Composition | Major visual arrangements |\n| Subjects | Represented entities and objects |\n| Structural assemblies | Anatomy, clothing and equipment |\n| Local components | Individual forms and relationships |\n| Surface construction | Texture, material depiction and shading |\n| Visual marks | Lines, strokes, points and edges |\n| Raster samples | Pixels and encoded measurements |\n\nDecompose downward; examine constituents; establish relationships; construct descriptive assemblies; synthesize upward. Permit overlapping decompositions and alternative interpretations. Do not impose a single exclusive segmentation tree."
+    },
+    {
+      "section_number": 7,
+      "section_title": "Parallel examination matrix",
+      "section_markdown": "| Examination identifier | Principal output |\n|---|---|\n| visual_lexical_analysis | Descriptor compendium |\n| visual_grammar | Relationships and constructions |\n| composition_analysis | Spatial hierarchy and organization |\n| anatomy_analysis | Framework, proportions and articulation |\n| morphology_analysis | Generalized forms and assemblies |\n| gesture_analysis | Directional movement and posture |\n| chromatic_analysis | Color distributions and relationships |\n| tonal_analysis | Values, contrast and modeling |\n| surface_analysis | Texture and material depiction |\n| execution_analysis | Visible marks and rendering characteristics |\n| rhythm_analysis | Repetition and variation |\n| cadence_analysis | Progression of visual emphasis |\n| meter_analysis | Recurring spatial intervals |\n| perspective_analysis | Projective organization |\n| negative_space_analysis | Unoccupied spatial relationships |\n| iconographic_analysis | Represented subjects and motifs |\n| narrative_analysis | Relationships between depicted events |\n| technical_forensics | Encoded and processing evidence |\n| mathematical_analysis | Repeatable measurements |\n| preservation_analysis | Significant properties and vulnerabilities |"
+    },
+    {
+      "section_number": 8,
+      "section_title": "Examination microflow and capability routing",
+      "section_markdown": "```text\nreceive examination request\n  -> establish target region\n  -> select applicable method\n  -> check prerequisites\n       |-- available: perform examination\n       |-- unavailable: consider valid alternative\n       |       |-- available: perform alternative\n       |       +-- unavailable: record unresolved limitation\n       +-- integrity/authority violation: withhold affected operation\n  -> record observations\n  -> associate evidence\n  -> examine contradictions\n  -> qualify supported findings\n  -> return result and outstanding obligations\n```\n\n| Capability | Role |\n|---|---|\n| Deterministic program | Repeatable calculations and transformations |\n| Formal reasoning engine | Relationships and logical constraints |\n| Expert system | Established recognition and decision contracts |\n| Language model | Descriptive synthesis and interpretive assistance |\n| Visual model | Candidate visual observations and annotations |\n| Human analyst | Examination, interpretation and correction |\n| Independent reviewer | Evidence and acceptance assessment |\n\nAn alternative must satisfy the actual claim requirements. Manual tracing may substitute for automatic contour extraction in a descriptive study, but must be recorded as manual tracing. Model interpretations cannot be reported as deterministic measurements."
+    },
+    {
+      "section_number": 9,
+      "section_title": "Recursive examination",
+      "section_markdown": "Observations may generate follow-up requests. An apparently asymmetric shoulder silhouette can trigger examination of underlying body frame, equipment, viewpoint and occlusion, followed by comparison with corresponding views. Record competing supported explanations or unresolved state rather than selecting a cause without evidence.\n\nEvery recursive request requires its parent, purpose, applicable method, resource allowance and stopping condition. Account for lifetime creation, active occupancy, depth, retries, waiting, retained resources and cleanup under the selected budget contract. No unlimited recursion or automatic authority escalation."
+    },
+    {
+      "section_number": 10,
+      "section_title": "Visual expression compendium",
+      "section_markdown": "| Field | Responsibility |\n|---|---|\n| concept_identifier | Recognized visual concept |\n| preferred_descriptor | Human-readable terminology |\n| source_reference | Source artifact identity |\n| region_reference | Applicable image region |\n| observation_method | Examination method |\n| recognition_state | Evidentiary disposition |\n| descriptive_properties | Applicable visual characteristics |\n| measured_properties | Qualified numerical observations |\n| related_constructions | Structural and perceptual relations |\n| evidence_references | Supporting material |\n| contradictory_evidence | Conflicting observations |\n| interpretive_limits | Constraints on the finding |\n\nInclude ordinary, exceptional, recurring and ambiguous characteristics. Do not discard features merely because their stylistic significance has not been established. Separate recognition of appearance from verified production technique."
+    },
+    {
+      "section_number": 11,
+      "section_title": "Comparative examination",
+      "section_markdown": "Compare within a region, between regions, subjects, views, related designs, individual artworks, collections and artistic traditions as applicable. Select the comparison method by purpose.\n\n| Purpose | Required distinctions |\n|---|---|\n| Exact duplication | Byte and raster identity |\n| Same-view fidelity | Framing, geometry and significant details |\n| Multiview correspondence | Viewpoint and shared design |\n| Anatomical comparison | Corresponding body structures |\n| Compositional comparison | Spatial arrangements |\n| Stylistic comparison | Recurrence beyond subject identity |\n| Forensic comparison | Evidence quality and suitable controls |\n\nKondar and African Grey studies are candidate precedents for distinct comparison branches. Related design variants must not inflate independent evidence. A missing comparison population limits distinctiveness claims, not the construction of descriptive records."
+    },
+    {
+      "section_number": 12,
+      "section_title": "Fingerprint assembly",
+      "section_markdown": "The fingerprint is an accumulated knowledge product, not a single instrument output. Preserve evidence and separate lexical characteristics, grammar, composition, anatomy, morphology, color and tone, line and contour, material depiction, texture and execution, rhythm and cadence, and comparative evidence.\n\n| Product | Scope |\n|---|---|\n| Individual fingerprint | One visual artifact |\n| Design fingerprint | Recurring subject or design construction |\n| Collection fingerprint | Shared characteristics across a collection |\n| Stylistic fingerprint | Cross-work consistency and evaluated specificity |\n\nFor P.L.S.SYN.01, descriptive individual and collection fingerprints can proceed without a discriminative stylistic fingerprint. Do not claim authorship or specificity from prevalence alone. Preserve the existing fingerprint and record any subsequent version separately."
+    },
+    {
+      "section_number": 13,
+      "section_title": "Preservation and controlled reconstruction",
+      "section_markdown": "```text\nqualified observations -> significant properties\n                               |\n                 +-------------+-------------+\n                 |                           |\n             preservation                reconstruction\n             exact source                declared intent\n             evidence                    locked properties\n             lineage                     permitted changes\n             recovery                    separate derivative\n                 |                           |\n                 |                      fidelity review\n                 +-------------+-------------+\n                               |\n                      independent review\n```\n\nPreservation retains original material and knowledge about it. Reconstruction consumes selected knowledge under explicit constraints. Compare at corresponding levels of granularity and use noncompensatory criteria for mandatory locked features. A high aggregate similarity cannot override an unauthorized alteration. Recovery does not confer permission to reinstate, replace or publish."
+    },
+    {
+      "section_number": 14,
+      "section_title": "Workflow state and sentinel handling",
+      "section_markdown": "The following markers are drawn from the previously examined Mill Factory working registry; they are candidate local mappings, not newly canonized universal doctrine.\n\n| Marker | Workflow meaning |\n|---|---|\n| `PENDING_DEFINITION` | Required examination definition is missing or unaccepted |\n| `UNKNOWN` | Evidence does not establish a result |\n| `NOT_APPLICABLE` | Examination does not apply in scope |\n| `BLOCKED` | Required capability or authority unavailable |\n| `INTEGRITY_FAILURE` | Integrity failure; quarantine affected work |\n| `OWNERSHIP_AMBIGUOUS` | Withhold affected mutation or transition |\n| `BUDGET_EXHAUSTED` | Stop affected autonomous execution |\n| `TERMINAL_FINISHED` | Declared completion conditions satisfied |\n| `TERMINAL_PROBLEM` | Run cannot safely continue within scope |\n| `__CANNOT_NULL__` | Declared boundary requires resolution or refusal |\n\nInternal JSON in this draft uses no native null. Preserve legitimate zero, false, empty strings, empty collections and omissions where field contracts permit. Do not silently coerce sentinel values or invent unknown values. Historical doctrine markers `__NULL_BY_PROXY__`, `__NULL_LIKE__`, `__ZERO_NON_NULL__`, `__MUST_NULL__`, and `__CANNOT_NULL__` retain their original profile-dependent semantics; the native-null endpoint qualification of `__MUST_NULL__` is not erased. No such endpoint is authorized by this specification.\n\nThe actual field encoding, collisions, boundary transitions and required JSON survivor must be selected before dependent implementation. The surrounding system owns exception handling. Assess survivor availability, catch occurrence and response compliance separately. No automatic rollback or continuation is implied."
+    },
+    {
+      "section_number": 15,
+      "section_title": "Softwall and hardwall routing",
+      "section_markdown": "| Encountered condition | Disposition |\n|---|---|\n| Automatic recognition unavailable | Manual or assisted examination |\n| Segmentation uncertain | Retain candidate annotations |\n| Missing color profile | Continue stored-channel analysis; withhold calibrated claim |\n| Missing anatomical view | Retain view-specific observations |\n| Missing comparison corpus | Descriptive fingerprint only |\n| Insufficient resolution | Restrict granularity |\n| Instrument unavailable | Select another applicable method |\n| Interpretation unresolved | Preserve competing explanations |\n| Source integrity failure | Quarantine affected source branch |\n| Required authority unavailable | Withhold affected operation |\n| Mandatory acceptance failure | Withhold acceptance |\n| Resource budget exhausted | Stop affected execution |\n\nA softwall changes available methods; a hardwall prohibits dependent operations or claims. Continue independent branches only when their prerequisites remain valid. Manual intervention does not waive a hardwall."
+    },
+    {
+      "section_number": 16,
+      "section_title": "Deliverable organization",
+      "section_markdown": "```text\nvisual-study/\n|-- examination-scope/\n|-- acquisition-records/\n|-- preserved-sources/\n|-- technical-registration/\n|-- analytical-representations/\n|-- raster-atlas/\n|-- visual-compendium/\n|-- structural-decomposition/\n|-- anatomical-examination/\n|-- morphological-examination/\n|-- compositional-examination/\n|-- chromatic-examination/\n|-- execution-examination/\n|-- relational-graphs/\n|-- mathematical-measurements/\n|-- comparative-examination/\n|-- forensic-findings/\n|-- visual-fingerprints/\n|-- preservation-properties/\n|-- reconstruction-constraints/\n|-- reconstruction-derivatives/\n|-- fidelity-examination/\n|-- uncertainty-register/\n|-- qualification-records/\n|-- workflow-history/\n+-- final-report/\n```\n\nCreate applicable deliverables; account explicitly for omitted and blocked branches. This is an illustrative organization, not a requirement to create empty directories."
+    },
+    {
+      "section_number": 17,
+      "section_title": "Controller responsibilities",
+      "section_markdown": "Scope selection; dependency resolution; capability selection; bounded dispatch; state preservation; evidence registration; recursive examination; softwall routing; hardwall enforcement; result integration; completion assessment; handoff. The controller needs to understand how to request, execute, record and qualify examinations, not every discipline's substantive semantics."
+    },
+    {
+      "section_number": 18,
+      "section_title": "Completion contract",
+      "section_markdown": "Completion requires accounting for the examination scope, retaining source identities, completing required preservation, accounting for applicable examinations, linking observations to evidence, retaining contradictions, disclosing limitations, satisfying required qualification, registering deliverables and identifying outstanding obligations. Unresolved questions may be acceptable research results when resolution is not a mandatory condition. A mandatory blocked obligation prevents acceptance. Report execution outcome and acceptance separately."
+    },
+    {
+      "section_number": 19,
+      "section_title": "Current development status",
+      "section_markdown": "Foundational research and operational flow are specified. Source registration, bounded recovery and spatial instruments were previously reported locally qualified in tranches 12–14; no runtime requalification is performed by this artifact. Color-managed analysis remains restricted to supported profiled material; semantic segmentation remains unqualified, but manual examination is available as a workflow route. Controller implementation, integrated workflow qualification, independent acceptance and actual profile bindings remain pending."
+    },
+    {
+      "section_number": 20,
+      "section_title": "Development sequence and handoff",
+      "section_markdown": "```text\nworkflow specification\n    -> examination contracts\n    -> capability registry\n    -> dependency graph\n    -> workflow controller\n    -> manual examination adapter\n    -> instrument adapters\n    -> evidence assembly\n    -> report and dossier generation\n    -> end-to-end qualification\n```\n\nNext target: Master Examination Contract Registry and Workflow Controller. Do not halt the entire workflow for missing automated recognition. Replace manual operations progressively only when the replacement is qualified against the corresponding contract.\n\n### Governing programming constraints\n\nAll newly authored identifiers and contractions must be descriptive and at least five characters. Retain mandated external identifiers at compatibility boundaries. Initialize variables to known states; bound iterations; preserve originals and separate working copies; establish safe fallback before copying where required. Use field-specific sentinel contracts, safe fall-through, explicit authority, and independent verification. Keep proposed design, actual implementation, observed outcome and acceptance distinct. No posting or publication on the user's behalf.\n\n### Source and status notes\n\nThis artifact consolidates the preceding tranche 15 operational specification into portable Markdown. The machine companion is a newly structured, inert representation of that specification, not an executable workflow or a validated controller schema. Stage identifiers and output labels are editorial additions; profile bindings, resource limits, field-level sentinel encoding and detailed dependency predicates remain unselected. No external research or runtime qualification was performed for this packaging step.\n\nPreviously inspected reference revisions (not re-fetched in this packaging step):\n\n- [Programming doctrine, human edition](https://github.com/alia-june/ethical-and-intellectual-theory/blob/7cdbca9815e6823e47012203435b202e657cd855/programming-doctrine/HUMAN_DOCTRINE.md)\n- [Programming doctrine, machine edition](https://github.com/alia-june/ethical-and-intellectual-theory/blob/7cdbca9815e6823e47012203435b202e657cd855/programming-doctrine/DOCTRINE.json)\n- [Programming Verification Invariants](https://github.com/alia-june/ethical-and-intellectual-theory/blob/7cdbca9815e6823e47012203435b202e657cd855/blue-prints/gates/gate-0/PROGRAMMING_INVARIANTS.md)\n- [Mill Factory working sentinel registry](https://github.com/alia-june/xOSG-prototype/blob/0e76a71299c488998e2caead90da0a1f51c5cca5/mill-factory/templates/SENTINEL_REGISTRY.json)\n- [Dastardlyrat Workflows](https://github.com/dastardlyrat/workflows/tree/6296d94a1b9550eea64c4d3ca4135ec75bad6511)\n\nNo repository or source artwork has been modified. This draft grants no execution, release or production authority."
+    }
+  ]
+}
