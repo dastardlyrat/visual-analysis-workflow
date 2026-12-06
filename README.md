@@ -56,6 +56,8 @@ Actual artistic fingerprints and restricted source corpora remain withheld unles
 
 ## License and permitted use
 
-**All rights reserved — private use, redistribution permitted.** See [LICENSE.md](LICENSE.md). Artwork and study material are for private use. Visual fingerprints are for private fidelity testing of synthetic derivative works, not original works. Redistribution of expressly released materials is permitted under the accompanying notice; unpublished sources and proprietary fingerprint records are not automatically admitted.
+**Procedures and tools: MIT. Creative materials and proprietary fingerprints: all rights reserved.**
+
+General analytical methods, original instruments and blank generic templates are permissively licensed for independent use, modification and redistribution, including commercial use. Artwork and source-specific studies remain private-use materials; visual fingerprints are limited to private testing of synthetic derivatives, not original works. Embedded profile notices are retained separately. Redistribution of expressly released protected materials is permitted on the restricted license's terms. See [license scope](LICENSE.md), [MIT](licenses/MIT.txt), [restricted materials](licenses/RESTRICTED-MATERIALS.md) and [rights filter](licenses/RIGHTS_FILTER.json).
 
 The [Graphic Media collection](https://github.com/dastardlyrat/workflows/tree/6296d94a1b9550eea64c4d3ca4135ec75bad6511/graphic-media) remains a separate resource; reuse through qualified adapters.
