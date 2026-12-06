@@ -1,30 +1,23 @@
-# Private Use and Redistribution License
+# Mixed licensing — procedure and protected materials
 
-Copyright (c) 2026 the respective rights holders.
+Effective owner direction: 2026-12-06.
 
-All rights reserved, except for the limited permissions expressly stated below.
+## Permissive procedure grant
 
-## Scope
+The rights holders grant the MIT license for their owner-controlled general analytical procedures, implementations, instructional documentation and generic, unpopulated templates identified as MIT_PROCEDURE in [the explicit rights filter](licenses/RIGHTS_FILTER.json), including the licensing reconciliation of the reader-facing README. See the full [MIT license](licenses/MIT.txt). The procedure may be used privately or commercially, modified, redistributed, sublicensed and incorporated into independent systems under MIT's notice conditions.
 
-These terms apply to repository materials expressly released by their rights holders under this notice. Public availability is not a grant of unrestricted use. Third-party material remains subject to its own rights and terms; this notice does not grant rights that the releasing party does not hold.
+The MIT grant does not include original creative works, reproductions, source-specific measurements, populated fingerprints, private source corpora, private manuscripts, protected excerpts, or third-party material. The procedure license does not impose restrictions on independent users' own data, fingerprints, works or results; it grants no rights over materials whose rights the licensor does not hold.
 
-## Private use
+## Protected materials
 
-Recipients may possess, copy and use the released materials for private study, examination and the limited fidelity-testing purpose stated below. This permission does not authorize public exploitation or publication of source works, derivative works, fingerprint records or test results.
+[Restricted materials license](licenses/RESTRICTED-MATERIALS.md): all rights reserved, private use only with the expressly stated redistribution permission. Visual artistic fingerprints may be used privately to test synthetic derivative works, not original works. The owner confirms ownership of the artwork originals and reproduction rights. Artwork, its reproductions and source-specific study material remain outside MIT. An empty generic fingerprint template is procedure material; entering protected fingerprint data does not make that data MIT-licensed. Public repository visibility alone is not a grant of rights to unreleased material.
 
-## Redistribution
+## Embedded and third-party materials
 
-Redistribution of lawfully released materials is permitted, provided that the materials are redistributed without alteration, with this notice, applicable attribution and any separate rights notices intact. Recipients receive the same limited permissions and restrictions. This redistribution permission does not extend to unreleased materials or independently generated derivatives or test records.
+See [third-party notices and embedded-artifact filter](licenses/THIRD-PARTY-NOTICES.md). Embedded color profiles retain their respective notices and terms. The nested specification ZIP's verified procedure members receive the same grant as the standalone specification; its manifest is evidence.
 
+## Scope and provenance
 
-## Visual fidelity-testing purpose
+The rights filter distinguishes the reviewed baseline paths by rights disposition; unclassified files and newly introduced content do not inherit a permissive grant by inference. The current license index supersedes the earlier blanket restricted-use notice for the explicitly identified procedure materials. Historical qualification records describe their own pinned revisions and are not retroactively rewritten. A separate decision admits material to a public distribution; a license does not certify technical correctness.
 
-Artwork and visual study materials are for private use. Visual artistic fingerprints, when expressly made available, may be used privately to test synthetic derivative works for visual fidelity. This is not permission to use a fingerprint to authenticate, attribute or test an original work as an original-work specimen. It does not grant permission to create or publish derivatives of protected artwork without the applicable rights.
-
-The fingerprint-testing scope is synthetic derivative works, not original works. Actual proprietary fingerprint records and restricted source material are not admitted to a public distribution merely by this notice.
-
-## Reservation of rights
-
-No other rights are granted. In particular, no permission is granted to claim authorship, transfer ownership, sublicense broader rights, or publish or distribute derivative works merely because they have been examined using this kit. Private testing does not establish authenticity, authorship or permission to exploit an underlying work.
-
-The materials are research and study materials, provided as is, without a representation of fitness, accuracy or independent qualification.
+No copyright is waived and no endorsement or trademark rights are granted by implication.
