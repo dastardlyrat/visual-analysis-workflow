@@ -1,0 +1,472 @@
+{
+  "record_kind": "REVIEWED_BASELINE_INVENTORY",
+  "review_date": "2026-12-06",
+  "baseline_commit": "8044c644ea37f03343ff29b81d2606465618b555",
+  "repository_name": "dastardlyrat/visual-analysis-workflow",
+  "record_status": "PRIVATE_PREPARATION",
+  "integrity_method": "Git-reported blob identifiers and lengths at the pinned commit; not independently computed SHA-256 digests.",
+  "self_inclusion": "This record is created after the baseline and is not part of the pinned inventory.",
+  "file_count": 73,
+  "checks": {
+    "nested_archive": {
+      "encoded_bytes": 19120,
+      "central_directory_members": [
+        "VISUAL_WORKFLOW.md",
+        "VISUAL_WORKFLOW.json",
+        "MANIFEST.sha256"
+      ],
+      "encrypted_members": 0,
+      "member_payload_verification": "NOT_PERFORMED"
+    }
+  },
+  "remaining_gates": [
+    "Binary and nested archive payload integrity",
+    "Asset admission and source rights",
+    "Corpus-specific references and compatibility scripts",
+    "Fresh runtime qualification",
+    "Third-party dependency and profile review",
+    "Owner acceptance of release contents",
+    "Public visibility change"
+  ],
+  "release_authority": "WITHHELD",
+  "files": [
+    {
+      "file_path": "LICENSE.md",
+      "git_blob_identifier": "2c73d9628e0860d19b12f36c58aec2977e4b8906",
+      "byte_length": 2406,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "PROJECT_STATUS.md",
+      "git_blob_identifier": "2f7f60b5f0c66db078ffe017d221dc8d654b9e7d",
+      "byte_length": 2227,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "README.md",
+      "git_blob_identifier": "834536cdb6da902a53053946d4ecd13634ecaabe",
+      "byte_length": 3717,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "TRANSFER_MANIFEST.sha256",
+      "git_blob_identifier": "cc701c4e5d40e586f14d0abd007ea509741f7f54",
+      "byte_length": 7524,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "documentation/PUBLICATION_PREPARATION.md",
+      "git_blob_identifier": "8f7ce761b30aa73c029d7cce344e6aa09a2a64b6",
+      "byte_length": 3653,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "documentation/TRANSFER_NOTES.md",
+      "git_blob_identifier": "2b911dc91f29252e676021387b3136e0544911b1",
+      "byte_length": 1317,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "governance/PROGRAMMING_PROFILE.md",
+      "git_blob_identifier": "0ed0a5271e2caed91c78d2af478b2268ade5c269",
+      "byte_length": 2005,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/bounded-recovery/MANIFEST.sha256",
+      "git_blob_identifier": "0efe8fdb0583f63f52fdab9c1f25b094400f90ec",
+      "byte_length": 682,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/bounded-recovery/README.md",
+      "git_blob_identifier": "cfa609f5d96692da59b7402690bc078f89c9f050",
+      "byte_length": 6226,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/bounded-recovery/bounded_recovery.py",
+      "git_blob_identifier": "54a3724c90a3211bd7da80a6624d63661d5a0642",
+      "byte_length": 9155,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/bounded-recovery/mutation_results.json",
+      "git_blob_identifier": "a9b2a2d086ceff8f42c691cb391a263b65a60fc5",
+      "byte_length": 1521,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/bounded-recovery/naming_results.json",
+      "git_blob_identifier": "6392a58488bb3562d50135590f6aaaba42605489",
+      "byte_length": 421,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/bounded-recovery/runtime_version.txt",
+      "git_blob_identifier": "251fe856b4eae82e30cbe059b48fd706c391dea9",
+      "byte_length": 14,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/bounded-recovery/test_bounded_recovery.py",
+      "git_blob_identifier": "87a3d0f588e3771c2c862e93afc96aafdd83dfab",
+      "byte_length": 11887,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/bounded-recovery/verify_corpus.py",
+      "git_blob_identifier": "e82f5c96ff61889a40892a912e0ec95a8bf0808a",
+      "byte_length": 3981,
+      "release_disposition": "REVIEW_CORPUS_COMPATIBILITY"
+    },
+    {
+      "file_path": "instruments/bounded-recovery/verify_mutations.py",
+      "git_blob_identifier": "5e2a6cf2fd95f7473f51dc5d66517d8d5a66ed9b",
+      "byte_length": 3245,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/source-registration/MANIFEST.sha256",
+      "git_blob_identifier": "fffebab2520a497883e43e0e9797783b63f08a5c",
+      "byte_length": 516,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/source-registration/README.md",
+      "git_blob_identifier": "6ab9b13d7aad6b41f2613feb8892544de6cb7729",
+      "byte_length": 4694,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/source-registration/mutation_results.json",
+      "git_blob_identifier": "eed9e9ca6b5c311773d6bdaddb313711b9a1988e",
+      "byte_length": 1014,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/source-registration/requirements.txt",
+      "git_blob_identifier": "e7cc6c178b542946a555ad07fa55b5dde3fca566",
+      "byte_length": 15,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/source-registration/source_registration.py",
+      "git_blob_identifier": "f61f6d20e7e9370caeb2a7f4052b7700b8ec940c",
+      "byte_length": 8613,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/source-registration/test_source_registration.py",
+      "git_blob_identifier": "ccd9a1eba95cf5528fb6debceffbe60bafcfa45f",
+      "byte_length": 7417,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/source-registration/verify_mutations.py",
+      "git_blob_identifier": "6c483deed15abff2c4bdfdc21da632fd1e5ab381",
+      "byte_length": 3098,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/spatial-analysis/MANIFEST.sha256",
+      "git_blob_identifier": "ec03aebaa8b1369acaea5da3d9c4b2f3f56f2b0f",
+      "byte_length": 1322,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/spatial-analysis/README.md",
+      "git_blob_identifier": "683af0ef6e61741d065b0140347f9d1640ba0edf",
+      "byte_length": 6800,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/spatial-analysis/color_representation.py",
+      "git_blob_identifier": "3bd0c497f5d2942827285bbd888ecfa44c9e3b3c",
+      "byte_length": 2573,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/spatial-analysis/coordinate_registry.py",
+      "git_blob_identifier": "3d94f9b76b45376f2e64462a1c10f4ce4ae655ef",
+      "byte_length": 9565,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/spatial-analysis/mask_geometry.py",
+      "git_blob_identifier": "99886d4ec61a7a78438d0e48c84c784967251463",
+      "byte_length": 4425,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/spatial-analysis/mutation_results.json",
+      "git_blob_identifier": "90214a0445c602ccaa7336771947c85f08f07714",
+      "byte_length": 8490,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/spatial-analysis/qualification_environment.json",
+      "git_blob_identifier": "87d5060b9cf9c74f2eb4575d31a459f1883ce186",
+      "byte_length": 1184,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/spatial-analysis/qualification_optimized.txt",
+      "git_blob_identifier": "bb5b0161ff80e604f12d2deb190e9377aa74256b",
+      "byte_length": 131,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/spatial-analysis/qualification_ordinary.txt",
+      "git_blob_identifier": "654a4fa599acbde5abaf4090fae0b9f1c0e7e03c",
+      "byte_length": 131,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/spatial-analysis/raster_measurements.py",
+      "git_blob_identifier": "920af22ecf80f097a2d0eb2724c5b2bf16843b53",
+      "byte_length": 6485,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/spatial-analysis/requirements.txt",
+      "git_blob_identifier": "e7cc6c178b542946a555ad07fa55b5dde3fca566",
+      "byte_length": 15,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/spatial-analysis/research-srgb-profile.icc",
+      "git_blob_identifier": "212b4aca2b5ed2c5beb19887a14796ec732f22a1",
+      "byte_length": 588,
+      "release_disposition": "REVIEW_THIRD_PARTY_PROFILE"
+    },
+    {
+      "file_path": "instruments/spatial-analysis/test_color_mask.py",
+      "git_blob_identifier": "0d4accb409792c967c2fc012e27b8c7df582f29e",
+      "byte_length": 3746,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/spatial-analysis/test_spatial_instruments.py",
+      "git_blob_identifier": "a0894f327fa2b2b9ce5b35e680c28168f46216dc",
+      "byte_length": 8585,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "instruments/spatial-analysis/verify_corpus.py",
+      "git_blob_identifier": "dcdc7e7cd7450f110deda3dd6ff80f4a553059d0",
+      "byte_length": 9730,
+      "release_disposition": "REVIEW_CORPUS_COMPATIBILITY"
+    },
+    {
+      "file_path": "instruments/spatial-analysis/verify_mutations.py",
+      "git_blob_identifier": "b47ea505fe6fedf70352443a6b66063efba5f721",
+      "byte_length": 3395,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "research/RESEARCH_TRANCHE_01.md",
+      "git_blob_identifier": "2dd5da5f72bfd2d9f73bec8ac7bf1fadda889530",
+      "byte_length": 23788,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "specifications/MANIFEST.sha256",
+      "git_blob_identifier": "6033f440cdfc8326582584782debac1f57026465",
+      "byte_length": 172,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "specifications/VISUAL_WORKFLOW.json",
+      "git_blob_identifier": "5e29433f4a0df93a2e4f7bf81a6f61d2d8d42a7d",
+      "byte_length": 42069,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "specifications/VISUAL_WORKFLOW.md",
+      "git_blob_identifier": "d705a7db95ed8defed5e32841adac250289fd6d3",
+      "byte_length": 22775,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "studies/IMG-6539/ATLAS.png",
+      "git_blob_identifier": "3c4ada19606110da40136408a690c191e00ce270",
+      "byte_length": 785950,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/MANIFEST.sha256",
+      "git_blob_identifier": "d27556b050af0abacd1d3f707026764aa1a0e561",
+      "byte_length": 2722,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/REGIONS.png",
+      "git_blob_identifier": "4cd31e3556f2368e4bc35c51ec3bb56b1daa6575",
+      "byte_length": 883119,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/VISUAL_STUDY.json",
+      "git_blob_identifier": "9f2caf5e9112593a6b37c7d3627722bad5878243",
+      "byte_length": 106828,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/VISUAL_STUDY.md",
+      "git_blob_identifier": "fc1ff1e5f02edcee07a0a00447631f31f6e4eab9",
+      "byte_length": 13812,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/evidence/embedded-color-profile.icc",
+      "git_blob_identifier": "789c05fcc28f032b5af5b57ae0003007c871f1a6",
+      "byte_length": 456,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/preserved-sources/IMG_6539.JPG",
+      "git_blob_identifier": "04eaf4f3f62bcc5fd7300f8cc308e41e4ec516be",
+      "byte_length": 413226,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/raster-atlas/annotation-overlay.png",
+      "git_blob_identifier": "847cf00d2cd22b4bbd7a4ea9729e5ee361e0d9d6",
+      "byte_length": 1318844,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/raster-atlas/dark-value-mask.png",
+      "git_blob_identifier": "3610e1a8fcdeb7c1656c26dc1d6ed7ac2f4b68ba",
+      "byte_length": 81889,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/raster-atlas/edge-response.png",
+      "git_blob_identifier": "c7e3b9702edbd3eb7082598c809a4496ff5fadab",
+      "byte_length": 488842,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/raster-atlas/eight-tone.png",
+      "git_blob_identifier": "86b5263565058a3bcf44df0ed6538c22ea69eeb8",
+      "byte_length": 162918,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/raster-atlas/grayscale.png",
+      "git_blob_identifier": "1ff0bada8d10b0269ae4b0c869681ef7ecd04d90",
+      "byte_length": 546584,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/raster-atlas/grid-03.png",
+      "git_blob_identifier": "f612addc3cbb108a3d19a6a65bf02345cc73c6d4",
+      "byte_length": 1313185,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/raster-atlas/grid-05.png",
+      "git_blob_identifier": "2ba0cfdc9cfdcdee8cff95bd4e56e4a2ed3236fb",
+      "byte_length": 1303316,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/raster-atlas/grid-08.png",
+      "git_blob_identifier": "fae4301367b0ab557d78f0f7c01217e4b7cc0e21",
+      "byte_length": 1293173,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/raster-atlas/native-raster.png",
+      "git_blob_identifier": "2635adaf61a9c1cf17fcae4fbfc625e44596acef",
+      "byte_length": 1319711,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/raster-atlas/nonwhite-proxy.png",
+      "git_blob_identifier": "2bc8dbb636bdfa8032afaf5141c88c0a5aa06805",
+      "byte_length": 40488,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/raster-atlas/region-01.png",
+      "git_blob_identifier": "3f2956308963caa08feb91a941ac1d6f9a49c540",
+      "byte_length": 180686,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/raster-atlas/region-02.png",
+      "git_blob_identifier": "7ef4b9ebe9cd43e6d5d666378186f6cc27c9fe4e",
+      "byte_length": 51557,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/raster-atlas/region-03.png",
+      "git_blob_identifier": "82fa17eabe2b8ce485b4828723257a344a51323d",
+      "byte_length": 88516,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/raster-atlas/region-04.png",
+      "git_blob_identifier": "4d93a188dc81477fbf9d43f6e5306b4cc41aa25b",
+      "byte_length": 181441,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/raster-atlas/region-05.png",
+      "git_blob_identifier": "a40b16422719fbf821353456217dd8d1a9125954",
+      "byte_length": 46317,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/raster-atlas/region-06.png",
+      "git_blob_identifier": "5f68f84142576f68278cd70364186d8fe60be592",
+      "byte_length": 98015,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/raster-atlas/region-07.png",
+      "git_blob_identifier": "918b64e38ee790e9535025d5a256584b4d4e3b4c",
+      "byte_length": 74982,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/raster-atlas/region-08.png",
+      "git_blob_identifier": "a613c43acdb5fbed4a7116612aee81b57f01ded7",
+      "byte_length": 191687,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/raster-atlas/region-09.png",
+      "git_blob_identifier": "a56a3fafffcaa80eb74214024bd1eabe9bb651ce",
+      "byte_length": 277850,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/raster-atlas/region-10.png",
+      "git_blob_identifier": "325fda92def2e6cb4d42a3856775a34cfe1d0ac2",
+      "byte_length": 216597,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/raster-atlas/region-11.png",
+      "git_blob_identifier": "213d0505aef514a3ebdff2c0f2330b94c02f41ed",
+      "byte_length": 115580,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/raster-atlas/region-12.png",
+      "git_blob_identifier": "db06c941a362fb01198b751ca96649a0e5c8533c",
+      "byte_length": 151891,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    },
+    {
+      "file_path": "studies/IMG-6539/workflow-reference/visual-workflow-operational-specification(1).zip",
+      "git_blob_identifier": "e992c3f04fe935e864532e69850c9de2a41a93a3",
+      "byte_length": 19120,
+      "release_disposition": "WITHHELD_PENDING_ASSET_ADMISSION"
+    }
+  ]
+}
