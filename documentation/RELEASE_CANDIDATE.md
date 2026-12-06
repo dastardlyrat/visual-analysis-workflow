@@ -17,3 +17,7 @@ No actual proprietary fingerprint or restricted source corpus is admitted automa
 The three independent instrument groups report historical local results of 81 tests per ordinary and optimized Python mode. Fresh execution of the selected release candidate, mutation checks and external dependency compatibility remain outstanding. The examination controller and independent acceptance are not claimed.
 
 Before changing visibility, select the release path, resolve asset admission and rights, and record the exact approved revision and qualification limits.
+
+## Subsequent owner rights disposition — 2026-12-06
+
+The owner confirms ownership of the original artwork and its reproduction rights, and directs permissive licensing of the general procedure, not the fingerprint. The artwork-ownership blocker in Option A is therefore resolved. The [mixed license](../LICENSE.md) grants MIT only for the procedure scope in [RIGHTS_FILTER.json](../licenses/RIGHTS_FILTER.json). The artwork, source-specific study and proprietary fingerprint remain restricted. The [third-party notices](../licenses/THIRD-PARTY-NOTICES.md) record the embedded color-profile examination and upstream license evidence; the exact Google profile generation provenance is not independently established. The original bytes are retained. Owner confirmation of reproduction rights does not relicense third-party profiles. Fresh runtime qualification and final admission/visibility remain outstanding.
