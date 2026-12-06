@@ -52,6 +52,10 @@ Historical local qualification reported 81 tests per Python mode across the thre
 
 See [publication preparation](documentation/PUBLICATION_PREPARATION.md) for the current release boundary and blockers. The [original project status](PROJECT_STATUS.md), [transfer notes](documentation/TRANSFER_NOTES.md) and transfer manifest remain preserved as historical evidence.
 
-Actual artistic fingerprints and restricted source corpora remain withheld. Worked-study redistribution, license selection and public visibility are separate release gates.
+Actual artistic fingerprints and restricted source corpora remain withheld unless expressly released. Worked-study asset admission and public visibility remain separate release gates.
+
+## License and permitted use
+
+**All rights reserved — private use, redistribution permitted.** See [LICENSE.md](LICENSE.md). Artwork and study material are for private use. Visual fingerprints are for private fidelity testing of synthetic derivative works, not original works. Redistribution of expressly released materials is permitted under the accompanying notice; unpublished sources and proprietary fingerprint records are not automatically admitted.
 
 The [Graphic Media collection](https://github.com/dastardlyrat/workflows/tree/6296d94a1b9550eea64c4d3ca4135ec75bad6511/graphic-media) remains a separate resource; reuse through qualified adapters.
