@@ -35,3 +35,7 @@ Historical reported ordinary/optimized test counts: source registration 23/23, b
 - Verify final revision and obtain release acceptance before public visibility.
 
 This document records a preparation step, not an independent acceptance receipt.
+
+## Subsequent licensing disposition — 2026-12-06
+
+Owner direction recorded: private use only, all rights reserved, redistribution permitted for expressly released materials. Visual fingerprints are for private testing of synthetic derivative works, not original works. See [LICENSE.md](../LICENSE.md). The license category is resolved; asset-specific redistribution admission, third-party rights, attribution, binary inspection and fresh qualification remain outstanding. No private fingerprint or unreleased source material is admitted solely by the licensing decision.
