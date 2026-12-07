@@ -58,6 +58,11 @@ The research is organized into twenty examination disciplines, from visual vocab
 - [Examination Profile Registry](specifications/EXAMINATION_PROFILE_REGISTRY.md) and [machine-readable profile matrix](specifications/EXAMINATION_PROFILE_REGISTRY.json): ten original research purposes, twenty examination disciplines and 200 proposed default obligation bindings.
 - Study-specific applicability, explicit scope exclusions, mandatory promotion and blocked-obligation retention are required. Profile choice grants no execution, publication or acceptance authority.
 
+## Dependency resolution
+
+- [Dependency Resolution](specifications/DEPENDENCY_RESOLUTION.md) and [machine-readable prerequisite contract](specifications/DEPENDENCY_RESOLUTION.json): 40 planning nodes, 45 scoped fact kinds and explicit all-of/any-of prerequisite groups. Blocked branches retain their obligations without automatically blocking unrelated examinations.
+- [Synthetic planning scenarios](fixtures/dependency-resolution/README.md): 10 cases and 15 construction-time truth-table checks. No callable dispatch, receipt resolution or acceptance authority is implemented.
+
 ## Begin examining
 
 - [Operational specification](specifications/VISUAL_WORKFLOW.md) and [structured representation](specifications/VISUAL_WORKFLOW.json)

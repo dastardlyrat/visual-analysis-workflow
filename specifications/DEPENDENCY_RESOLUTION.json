@@ -1,0 +1,2617 @@
+{
+  "schema_identifier": "visual-dependency-resolution/0.1",
+  "registry_status": "PROVISIONAL_CANDIDATE",
+  "authority_effect": "NO_AUTHORITY_GRANTED",
+  "dispatch_state": "DISPATCH_DISABLED",
+  "source_revision": "2fdd5a78a2aacb8fbdbb35038efa40cb7ff5c3aa",
+  "source_registries": [
+    "VISUAL_WORKFLOW.json",
+    "EXAMINATION_PROFILE_REGISTRY.json",
+    "CAPABILITY_REGISTRY.json",
+    "EVIDENCE_CONTRACT.json"
+  ],
+  "fact_definitions": [
+    {
+      "fact_identifier": "scope_recorded",
+      "meaning": "Declared source, purpose, boundaries and study generation are fixed."
+    },
+    {
+      "fact_identifier": "scope_approved",
+      "meaning": "Scope has applicable externally established approval; no authority inferred from a profile."
+    },
+    {
+      "fact_identifier": "source_access_authorized",
+      "meaning": "Access to this particular source and purpose is permitted."
+    },
+    {
+      "fact_identifier": "source_preserved",
+      "meaning": "Exact original bytes are retained with custody evidence."
+    },
+    {
+      "fact_identifier": "source_integrity_verified",
+      "meaning": "Encoded source identity and custody correspondence have been checked."
+    },
+    {
+      "fact_identifier": "registration_receipt_verified",
+      "meaning": "Applicable registration receipt resolves to the same source generation."
+    },
+    {
+      "fact_identifier": "stored_raster_verified",
+      "meaning": "Exact stored raster payload, descriptor and both digest domains verified."
+    },
+    {
+      "fact_identifier": "view_representation_admitted",
+      "meaning": "An applicable source or derived representation is admitted for the specified claim."
+    },
+    {
+      "fact_identifier": "coordinate_frame_verified",
+      "meaning": "Coordinate convention and representation correspondence established."
+    },
+    {
+      "fact_identifier": "regions_accounted",
+      "meaning": "Selected regions and exclusions documented at declared granularity."
+    },
+    {
+      "fact_identifier": "landmarks_admitted",
+      "meaning": "Supplied landmarks have attributable annotations and provenance."
+    },
+    {
+      "fact_identifier": "mask_payload_admitted",
+      "meaning": "Explicit binary mask, identity and interpretation provenance admitted; no semantic recognition inferred."
+    },
+    {
+      "fact_identifier": "mask_pair_correspondence",
+      "meaning": "Independent evidence establishes correspondence of two supplied masks."
+    },
+    {
+      "fact_identifier": "source_color_profile_bound",
+      "meaning": "Exact source ICC profile is available and bound to the source representation."
+    },
+    {
+      "fact_identifier": "target_color_profile_bound",
+      "meaning": "Explicit target profile and identity established."
+    },
+    {
+      "fact_identifier": "rgb_applicability_established",
+      "meaning": "RGB conversion applicability established; no implicit profile assignment."
+    },
+    {
+      "fact_identifier": "recovery_identity_bound",
+      "meaning": "Separately supplied expected payload identity, length and kind established."
+    },
+    {
+      "fact_identifier": "recovery_archive_admitted",
+      "meaning": "Recovery envelope admitted under the bounded memory-only profile."
+    },
+    {
+      "fact_identifier": "method_binding_qualified",
+      "meaning": "The exact selected method, version and input/output binding are qualified for this operation."
+    },
+    {
+      "fact_identifier": "resource_budget_admitted",
+      "meaning": "A scoped resource budget and actual execution environment are admitted."
+    },
+    {
+      "fact_identifier": "operation_effect_authorized",
+      "meaning": "The precise operation and its effects are authorized; not inferred from input facts."
+    },
+    {
+      "fact_identifier": "manual_method_applicable",
+      "meaning": "An attributable manual method supports the exact requested claim."
+    },
+    {
+      "fact_identifier": "model_method_applicable",
+      "meaning": "An admitted model method supports only the declared candidate contribution."
+    },
+    {
+      "fact_identifier": "relation_definition_admitted",
+      "meaning": "Typed relation definitions and supporting observations are admitted."
+    },
+    {
+      "fact_identifier": "expert_contract_admitted",
+      "meaning": "The applicable expert recognition or decision contract is established."
+    },
+    {
+      "fact_identifier": "survey_accounted",
+      "meaning": "Whole-work survey results, limitations and unresolved obligations retained."
+    },
+    {
+      "fact_identifier": "examination_ledger_present",
+      "meaning": "Applicable examination outcomes and blocked/deferred records retained; not necessarily complete."
+    },
+    {
+      "fact_identifier": "evidence_bundle_accounted",
+      "meaning": "Evidence, conflicts, missing records and references accounted for; not necessarily accepted."
+    },
+    {
+      "fact_identifier": "contradictions_accounted",
+      "meaning": "Counterevidence, unresolved conflicts and limitations recorded."
+    },
+    {
+      "fact_identifier": "comparison_population_admitted",
+      "meaning": "Reference population, selection and correspondence established for the stated comparison."
+    },
+    {
+      "fact_identifier": "comparison_method_applicable",
+      "meaning": "Comparable properties, methods and controls established."
+    },
+    {
+      "fact_identifier": "fingerprint_scope_declared",
+      "meaning": "Fingerprint type, evidence limits and declared deliverable fixed."
+    },
+    {
+      "fact_identifier": "significant_properties_declared",
+      "meaning": "Preservation or locked derivative properties and their verification conditions declared."
+    },
+    {
+      "fact_identifier": "preservation_package_verified",
+      "meaning": "Package identity and required preservation/recovery checks verified."
+    },
+    {
+      "fact_identifier": "derivative_constraints_declared",
+      "meaning": "Separate derivative intent, permitted changes and locked properties specified."
+    },
+    {
+      "fact_identifier": "derivative_creation_authorized",
+      "meaning": "Explicit authority for the declared derivative and its effects."
+    },
+    {
+      "fact_identifier": "derivative_identity_verified",
+      "meaning": "Separate derivative identity and lineage verified."
+    },
+    {
+      "fact_identifier": "fidelity_method_applicable",
+      "meaning": "Required property-specific comparison and tolerance contract established."
+    },
+    {
+      "fact_identifier": "locked_properties_verified",
+      "meaning": "Every required locked property individually verified; no compensation."
+    },
+    {
+      "fact_identifier": "reviewer_independence_established",
+      "meaning": "Externally grounded reviewer independence and scope established."
+    },
+    {
+      "fact_identifier": "mandatory_obligations_satisfied",
+      "meaning": "All required obligations independently accounted for and satisfied, not merely present."
+    },
+    {
+      "fact_identifier": "required_reviews_satisfied",
+      "meaning": "Required independent reviews resolve and support applicable findings."
+    },
+    {
+      "fact_identifier": "acceptance_authority_established",
+      "meaning": "External acceptance authority for the exact scope and generation established."
+    },
+    {
+      "fact_identifier": "delivery_authorized",
+      "meaning": "Delivery to declared recipient/destination is authorized; public release is a separate effect."
+    },
+    {
+      "fact_identifier": "dossier_accounted",
+      "meaning": "Available findings, limitations, obligations and disposition assembled without silent omissions."
+    }
+  ],
+  "fact_states": [
+    "ESTABLISHED_WITHIN_SCOPE",
+    "UNRESOLVED_REQUIREMENT",
+    "BLOCKED_REQUIREMENT",
+    "CONTRADICTED_REQUIREMENT"
+  ],
+  "planning_states": [
+    "PREREQUISITES_ESTABLISHED",
+    "PENDING_PREREQUISITES",
+    "BLOCKED_PREREQUISITES"
+  ],
+  "node_records": [
+    {
+      "node_identifier": "stage_scope_establishment",
+      "reference_kind": "WORKFLOW_STAGE",
+      "reference_identifier": "scope_establishment",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_recorded"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [
+        "scope_approved"
+      ],
+      "boundary": "Scope approval is external; planning may record unresolved scope, never infer approval."
+    },
+    {
+      "node_identifier": "stage_source_acquisition",
+      "reference_kind": "WORKFLOW_STAGE",
+      "reference_identifier": "source_acquisition",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [
+        "source_preserved"
+      ],
+      "boundary": "Original preservation is distinct from permission to publish."
+    },
+    {
+      "node_identifier": "stage_source_registration",
+      "reference_kind": "WORKFLOW_STAGE",
+      "reference_identifier": "source_registration",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_preserved"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [
+        "registration_receipt_verified"
+      ],
+      "boundary": "Do not treat metadata as decoded pixel bytes."
+    },
+    {
+      "node_identifier": "stage_representation_creation",
+      "reference_kind": "WORKFLOW_STAGE",
+      "reference_identifier": "representation_creation",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "registration_receipt_verified"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [
+        "view_representation_admitted",
+        "stored_raster_verified"
+      ],
+      "boundary": "Output candidates depend on the actual qualified method; stored, display and managed domains are distinct."
+    },
+    {
+      "node_identifier": "stage_complete_survey",
+      "reference_kind": "WORKFLOW_STAGE",
+      "reference_identifier": "complete_survey",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "view_representation_admitted"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [
+        "survey_accounted"
+      ],
+      "boundary": "Manual survey remains possible without automatic recognition."
+    },
+    {
+      "node_identifier": "stage_regional_decomposition",
+      "reference_kind": "WORKFLOW_STAGE",
+      "reference_identifier": "regional_decomposition",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "view_representation_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "coordinate_frame_verified"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [
+        "regions_accounted"
+      ],
+      "boundary": "A grid or rectangle is not semantic segmentation."
+    },
+    {
+      "node_identifier": "stage_parallel_examination",
+      "reference_kind": "WORKFLOW_STAGE",
+      "reference_identifier": "parallel_examination",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "view_representation_admitted"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [
+        "examination_ledger_present"
+      ],
+      "boundary": "Instantiate each applicable examination separately; require region facts only for region-bound claims."
+    },
+    {
+      "node_identifier": "stage_evidence_assembly",
+      "reference_kind": "WORKFLOW_STAGE",
+      "reference_identifier": "evidence_assembly",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_recorded"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "examination_ledger_present"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [
+        "evidence_bundle_accounted"
+      ],
+      "boundary": "Planning/accounting can record blocked or absent evidence. No analytical dispatch or source access inferred."
+    },
+    {
+      "node_identifier": "stage_contradiction_review",
+      "reference_kind": "WORKFLOW_STAGE",
+      "reference_identifier": "contradiction_review",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_recorded"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "evidence_bundle_accounted"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [
+        "contradictions_accounted"
+      ],
+      "boundary": "Accounting for contradictions is not resolving them; independent review separately qualified."
+    },
+    {
+      "node_identifier": "stage_reference_comparison",
+      "reference_kind": "WORKFLOW_STAGE",
+      "reference_identifier": "reference_comparison",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "comparison_population_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "comparison_method_applicable"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "evidence_bundle_accounted"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "A blocked comparative claim does not invalidate unrelated descriptive evidence."
+    },
+    {
+      "node_identifier": "stage_fingerprint_assembly",
+      "reference_kind": "WORKFLOW_STAGE",
+      "reference_identifier": "fingerprint_assembly",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_recorded"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "evidence_bundle_accounted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "contradictions_accounted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "fingerprint_scope_declared"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "For a discriminative or comparative fingerprint also require an admitted comparison population and method; no proprietary release."
+    },
+    {
+      "node_identifier": "stage_preservation_properties",
+      "reference_kind": "WORKFLOW_STAGE",
+      "reference_identifier": "preservation_properties",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_recorded"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [
+        "significant_properties_declared"
+      ],
+      "boundary": "Record candidate properties and their verification conditions; unknown properties remain unresolved."
+    },
+    {
+      "node_identifier": "stage_preservation_packaging",
+      "reference_kind": "WORKFLOW_STAGE",
+      "reference_identifier": "preservation_packaging",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_preserved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "significant_properties_declared"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [
+        "preservation_package_verified"
+      ],
+      "boundary": "Verification must be independently evidenced; a package or digest alone is not recovery."
+    },
+    {
+      "node_identifier": "stage_controlled_reconstruction",
+      "reference_kind": "WORKFLOW_STAGE",
+      "reference_identifier": "controlled_reconstruction",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "significant_properties_declared"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "derivative_constraints_declared"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "derivative_creation_authorized"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [
+        "derivative_identity_verified"
+      ],
+      "boundary": "Separate derivative; original mutation forbidden. Do not execute without explicit authority."
+    },
+    {
+      "node_identifier": "stage_fidelity_examination",
+      "reference_kind": "WORKFLOW_STAGE",
+      "reference_identifier": "fidelity_examination",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "derivative_identity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "significant_properties_declared"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "fidelity_method_applicable"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [
+        "locked_properties_verified"
+      ],
+      "boundary": "Each mandatory property verified separately; failures and unresolved results retained."
+    },
+    {
+      "node_identifier": "stage_independent_qualification",
+      "reference_kind": "WORKFLOW_STAGE",
+      "reference_identifier": "independent_qualification",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_recorded"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "evidence_bundle_accounted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "reviewer_independence_established"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [
+        "required_reviews_satisfied"
+      ],
+      "boundary": "Review can conclude blocked, contradicted or inconclusive; output candidate is not automatically established."
+    },
+    {
+      "node_identifier": "stage_final_delivery",
+      "reference_kind": "WORKFLOW_STAGE",
+      "reference_identifier": "final_delivery",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_recorded"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "dossier_accounted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "delivery_authorized"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "Deliver a truthful research dossier including blocked work; no acceptance or public-release inference."
+    },
+    {
+      "node_identifier": "capability_source_registration",
+      "reference_kind": "CAPABILITY",
+      "reference_identifier": "source_registration",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_preserved"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [
+        "registration_receipt_verified"
+      ],
+      "boundary": "Encoded PNG/JPEG registration, not materialization."
+    },
+    {
+      "node_identifier": "capability_bounded_payload_recovery",
+      "reference_kind": "CAPABILITY",
+      "reference_identifier": "bounded_payload_recovery",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "recovery_identity_bound"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "recovery_archive_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "Memory-only candidate; no destination write or reinstatement."
+    },
+    {
+      "node_identifier": "capability_coordinate_geometry",
+      "reference_kind": "CAPABILITY",
+      "reference_identifier": "coordinate_geometry",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "coordinate_frame_verified"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "Pure geometry; no semantic recognition."
+    },
+    {
+      "node_identifier": "capability_landmark_registration",
+      "reference_kind": "CAPABILITY",
+      "reference_identifier": "landmark_registration",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "coordinate_frame_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "landmarks_admitted"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "Supplied annotations only."
+    },
+    {
+      "node_identifier": "capability_raster_object_verification",
+      "reference_kind": "CAPABILITY",
+      "reference_identifier": "raster_object_verification",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "registration_receipt_verified"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "Requires exact supplied payload, descriptor and expected digest; successful verification can establish stored_raster_verified, but that fact is not required as input."
+    },
+    {
+      "node_identifier": "capability_regional_raster_measurement",
+      "reference_kind": "CAPABILITY",
+      "reference_identifier": "regional_raster_measurement",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "stored_raster_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "coordinate_frame_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "regions_accounted"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "Stored-channel statistics only."
+    },
+    {
+      "node_identifier": "capability_point_raster_measurement",
+      "reference_kind": "CAPABILITY",
+      "reference_identifier": "point_raster_measurement",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "stored_raster_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "coordinate_frame_verified"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "Explicit points and exact geometry additionally required at callable boundary."
+    },
+    {
+      "node_identifier": "capability_color_profile_inspection",
+      "reference_kind": "CAPABILITY",
+      "reference_identifier": "color_profile_inspection",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_color_profile_bound"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "Inspection is not color conversion or calibration."
+    },
+    {
+      "node_identifier": "capability_color_representation_conversion",
+      "reference_kind": "CAPABILITY",
+      "reference_identifier": "color_representation_conversion",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "stored_raster_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_color_profile_bound"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "target_color_profile_bound"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "rgb_applicability_established"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "Derivative payload requires separate identity; no substitution into stored-raster profile."
+    },
+    {
+      "node_identifier": "capability_supplied_mask_measurement",
+      "reference_kind": "CAPABILITY",
+      "reference_identifier": "supplied_mask_measurement",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "coordinate_frame_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "mask_payload_admitted"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "Supplied binary mask geometry, not recognition."
+    },
+    {
+      "node_identifier": "capability_supplied_mask_comparison",
+      "reference_kind": "CAPABILITY",
+      "reference_identifier": "supplied_mask_comparison",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "coordinate_frame_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "mask_payload_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "mask_pair_correspondence"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "Both mask identities and correspondence must resolve."
+    },
+    {
+      "node_identifier": "capability_registered_raster_materialization",
+      "reference_kind": "CAPABILITY",
+      "reference_identifier": "registered_raster_materialization",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_preserved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "registration_receipt_verified"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [
+        "stored_raster_verified"
+      ],
+      "boundary": "Missing adapter; method binding must be qualified before any operational readiness."
+    },
+    {
+      "node_identifier": "capability_human_examination",
+      "reference_kind": "CAPABILITY",
+      "reference_identifier": "human_examination",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "view_representation_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "manual_method_applicable"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "Attributable examination, not automatic independent review."
+    },
+    {
+      "node_identifier": "capability_formal_relationship_reasoning",
+      "reference_kind": "CAPABILITY",
+      "reference_identifier": "formal_relationship_reasoning",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "view_representation_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "relation_definition_admitted"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "Evidence-bound relations only."
+    },
+    {
+      "node_identifier": "capability_expert_method_application",
+      "reference_kind": "CAPABILITY",
+      "reference_identifier": "expert_method_application",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "view_representation_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "expert_contract_admitted"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "Declared expert method, not automatic authority."
+    },
+    {
+      "node_identifier": "capability_language_model_assistance",
+      "reference_kind": "CAPABILITY",
+      "reference_identifier": "language_model_assistance",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "view_representation_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "model_method_applicable"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "Candidate synthesis only; separate provider authorization."
+    },
+    {
+      "node_identifier": "capability_visual_model_assistance",
+      "reference_kind": "CAPABILITY",
+      "reference_identifier": "visual_model_assistance",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "view_representation_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "model_method_applicable"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "Candidate annotations only; no qualification of segmentation."
+    },
+    {
+      "node_identifier": "capability_independent_evidence_review",
+      "reference_kind": "CAPABILITY",
+      "reference_identifier": "independent_evidence_review",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_recorded"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "evidence_bundle_accounted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "reviewer_independence_established"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "Review independence and actual inspected evidence externally established."
+    },
+    {
+      "node_identifier": "gate_external_acceptance",
+      "reference_kind": "EXTERNAL_GATE",
+      "reference_identifier": "external_acceptance",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "mandatory_obligations_satisfied"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "required_reviews_satisfied"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "acceptance_authority_established"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "Readiness permits an external decision only; never constitutes acceptance."
+    },
+    {
+      "node_identifier": "route_descriptive_observation",
+      "reference_kind": "ILLUSTRATIVE_ROUTE",
+      "reference_identifier": "visual_lexical_analysis",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "view_representation_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "manual_method_applicable"
+            },
+            {
+              "fact_identifier": "model_method_applicable"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "Candidate method alternatives only; each method must be separately qualified. Model output is a candidate, not verified human observation."
+    },
+    {
+      "node_identifier": "route_stored_channel_measurement",
+      "reference_kind": "ILLUSTRATIVE_ROUTE",
+      "reference_identifier": "chromatic_analysis",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "stored_raster_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "coordinate_frame_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "regions_accounted"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "Stored-code contribution, not calibrated color."
+    },
+    {
+      "node_identifier": "route_managed_color_conversion",
+      "reference_kind": "ILLUSTRATIVE_ROUTE",
+      "reference_identifier": "chromatic_analysis",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "stored_raster_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_color_profile_bound"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "target_color_profile_bound"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "rgb_applicability_established"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "Conversion only, not optical calibration."
+    },
+    {
+      "node_identifier": "route_discriminative_style_claim",
+      "reference_kind": "ILLUSTRATIVE_ROUTE",
+      "reference_identifier": "execution_analysis",
+      "prerequisite_groups": [
+        {
+          "any_of": [
+            {
+              "fact_identifier": "scope_approved"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_access_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "source_integrity_verified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "method_binding_qualified"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "resource_budget_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "operation_effect_authorized"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "comparison_population_admitted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "comparison_method_applicable"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "evidence_bundle_accounted"
+            }
+          ]
+        },
+        {
+          "any_of": [
+            {
+              "fact_identifier": "contradictions_accounted"
+            }
+          ]
+        }
+      ],
+      "output_candidates": [],
+      "boundary": "No attribution or discriminative claim on missing comparisons."
+    }
+  ],
+  "semantic_rules": [
+    {
+      "rule_identifier": "fact_scope",
+      "rule_statement": "Facts are bound to an exact study generation, source or representation identity, operation, method revision and scope as applicable. A matching name in another context cannot satisfy a prerequisite."
+    },
+    {
+      "rule_identifier": "fact_state",
+      "rule_statement": "Use ESTABLISHED_WITHIN_SCOPE, UNRESOLVED_REQUIREMENT, BLOCKED_REQUIREMENT or CONTRADICTED_REQUIREMENT. Omitted facts are unresolved. Duplicate or conflicting declarations require refusal or explicit contradiction; never last-write-wins."
+    },
+    {
+      "rule_identifier": "all_any_semantics",
+      "rule_statement": "Every prerequisite group must have at least one established alternative. An established alternative satisfies only that group, not the entire examination. No selected alternative inherits another alternative's authority or qualification."
+    },
+    {
+      "rule_identifier": "route_status",
+      "rule_statement": "All groups established yields PREREQUISITES_ESTABLISHED, not execution or acceptance. A group with no established alternative and at least one unresolved alternative remains PENDING_PREREQUISITES; a group with all alternatives blocked or contradicted is BLOCKED_PREREQUISITES. Any fully blocked group blocks the node. Global source or authority integrity failures override alternatives within the affected scope."
+    },
+    {
+      "rule_identifier": "no_automatic_fact_creation",
+      "rule_statement": "Output candidates are possible results only. Neither readiness, execution, a receipt name nor a dependency edge can automatically establish an output fact; require attributable evidence and applicable verification."
+    },
+    {
+      "rule_identifier": "conditional_overlay",
+      "rule_statement": "Instantiate profile requirements, claim-specific evidence and stage overlays before selection. This registry supplies baseline conditions only; method qualification and resource admission are operation-specific. Conditional overlays and callable input contracts add requirements, never remove them."
+    },
+    {
+      "rule_identifier": "bounded_planning",
+      "rule_statement": "Future resolver must declare finite graph, maximum nodes, edges, candidate routes, passes and resource budget. Reject unresolved references, cyclic producer dependencies without an admitted external starting fact, and unbounded recursive expansion. No automatic retries or traversal of arbitrary runtime paths."
+    },
+    {
+      "rule_identifier": "local_wall_propagation",
+      "rule_statement": "Propagate blocks through actual scoped dependencies, not global method names. Retain unaffected independent routes, prior evidence and obligation identifiers. A shared required prerequisite may legitimately block every dependent route."
+    },
+    {
+      "rule_identifier": "obligation_conservation",
+      "rule_statement": "Record every profile obligation, attempted alternative, unresolved prerequisite, exclusion rationale and superseding scope generation. No block may become NOT_APPLICABLE solely to allow completion."
+    },
+    {
+      "rule_identifier": "acceptance_boundary",
+      "rule_statement": "Delivery of a partial dossier does not require mandatory obligations to be satisfied, but does require truthful accounting and delivery authority. External acceptance requires independently verified mandatory obligations and reviews plus authority. No acceptance flag is emitted by the resolver."
+    }
+  ],
+  "scope_binding_status": "PENDING_DEFINITION",
+  "runtime_resolver_status": "NOT_IMPLEMENTED",
+  "resource_contract_status": "PENDING_DEFINITION",
+  "acceptance_status": "EXTERNAL_NOT_ASSESSED"
+}

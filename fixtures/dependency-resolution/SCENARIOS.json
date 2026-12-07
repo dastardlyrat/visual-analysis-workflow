@@ -1,0 +1,270 @@
+{
+  "schema_identifier": "visual-dependency-fixtures/0.1",
+  "fixture_status": "SYNTHETIC_SIMULATION_FIXTURE",
+  "authority_effect": "NO_AUTHORITY_GRANTED",
+  "evaluation_boundary": "Construction-time abstract truth-table evaluation only. Each fixture treats its facts as scoped to the named hypothetical operation; no evidence resolution, actual qualification, dispatch or acceptance is performed. Fixture_missing_raster assumes a hypothetical qualified adapter only to illustrate prerequisites; the current registry identifies that adapter as missing.",
+  "fixture_records": [
+    {
+      "fixture_identifier": "fixture_missing_profile",
+      "scenario": "Missing ICC profile blocks managed color but not stored codes.",
+      "scope_mode": "SYNTHETIC_SIMULATION_FIXTURE",
+      "fixture_facts": {
+        "scope_approved": "ESTABLISHED_WITHIN_SCOPE",
+        "source_access_authorized": "ESTABLISHED_WITHIN_SCOPE",
+        "source_integrity_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "method_binding_qualified": "ESTABLISHED_WITHIN_SCOPE",
+        "resource_budget_admitted": "ESTABLISHED_WITHIN_SCOPE",
+        "operation_effect_authorized": "ESTABLISHED_WITHIN_SCOPE",
+        "view_representation_admitted": "ESTABLISHED_WITHIN_SCOPE",
+        "stored_raster_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "coordinate_frame_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "regions_accounted": "ESTABLISHED_WITHIN_SCOPE",
+        "source_color_profile_bound": "BLOCKED_REQUIREMENT",
+        "target_color_profile_bound": "ESTABLISHED_WITHIN_SCOPE",
+        "rgb_applicability_established": "ESTABLISHED_WITHIN_SCOPE"
+      },
+      "expected_results": [
+        {
+          "node_identifier": "route_managed_color_conversion",
+          "expected_state": "BLOCKED_PREREQUISITES"
+        },
+        {
+          "node_identifier": "route_stored_channel_measurement",
+          "expected_state": "PREREQUISITES_ESTABLISHED"
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "fixture_manual_alternative",
+      "scenario": "Unavailable model method does not block an admitted manual route.",
+      "scope_mode": "SYNTHETIC_SIMULATION_FIXTURE",
+      "fixture_facts": {
+        "scope_approved": "ESTABLISHED_WITHIN_SCOPE",
+        "source_access_authorized": "ESTABLISHED_WITHIN_SCOPE",
+        "source_integrity_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "method_binding_qualified": "ESTABLISHED_WITHIN_SCOPE",
+        "resource_budget_admitted": "ESTABLISHED_WITHIN_SCOPE",
+        "operation_effect_authorized": "ESTABLISHED_WITHIN_SCOPE",
+        "view_representation_admitted": "ESTABLISHED_WITHIN_SCOPE",
+        "stored_raster_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "coordinate_frame_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "regions_accounted": "ESTABLISHED_WITHIN_SCOPE",
+        "manual_method_applicable": "ESTABLISHED_WITHIN_SCOPE",
+        "model_method_applicable": "BLOCKED_REQUIREMENT"
+      },
+      "expected_results": [
+        {
+          "node_identifier": "route_descriptive_observation",
+          "expected_state": "PREREQUISITES_ESTABLISHED"
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "fixture_all_alternatives_blocked",
+      "scenario": "Neither alternative supports the descriptive route.",
+      "scope_mode": "SYNTHETIC_SIMULATION_FIXTURE",
+      "fixture_facts": {
+        "scope_approved": "ESTABLISHED_WITHIN_SCOPE",
+        "source_access_authorized": "ESTABLISHED_WITHIN_SCOPE",
+        "source_integrity_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "method_binding_qualified": "ESTABLISHED_WITHIN_SCOPE",
+        "resource_budget_admitted": "ESTABLISHED_WITHIN_SCOPE",
+        "operation_effect_authorized": "ESTABLISHED_WITHIN_SCOPE",
+        "view_representation_admitted": "ESTABLISHED_WITHIN_SCOPE",
+        "stored_raster_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "coordinate_frame_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "regions_accounted": "ESTABLISHED_WITHIN_SCOPE",
+        "manual_method_applicable": "BLOCKED_REQUIREMENT",
+        "model_method_applicable": "CONTRADICTED_REQUIREMENT"
+      },
+      "expected_results": [
+        {
+          "node_identifier": "route_descriptive_observation",
+          "expected_state": "BLOCKED_PREREQUISITES"
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "fixture_alternative_unresolved",
+      "scenario": "No established alternative; one remains unresolved.",
+      "scope_mode": "SYNTHETIC_SIMULATION_FIXTURE",
+      "fixture_facts": {
+        "scope_approved": "ESTABLISHED_WITHIN_SCOPE",
+        "source_access_authorized": "ESTABLISHED_WITHIN_SCOPE",
+        "source_integrity_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "method_binding_qualified": "ESTABLISHED_WITHIN_SCOPE",
+        "resource_budget_admitted": "ESTABLISHED_WITHIN_SCOPE",
+        "operation_effect_authorized": "ESTABLISHED_WITHIN_SCOPE",
+        "view_representation_admitted": "ESTABLISHED_WITHIN_SCOPE",
+        "stored_raster_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "coordinate_frame_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "regions_accounted": "ESTABLISHED_WITHIN_SCOPE",
+        "manual_method_applicable": "BLOCKED_REQUIREMENT"
+      },
+      "expected_results": [
+        {
+          "node_identifier": "route_descriptive_observation",
+          "expected_state": "PENDING_PREREQUISITES"
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "fixture_source_integrity_failure",
+      "scenario": "Source integrity contradiction blocks all affected source-bound routes even with available methods.",
+      "scope_mode": "SYNTHETIC_SIMULATION_FIXTURE",
+      "fixture_facts": {
+        "scope_approved": "ESTABLISHED_WITHIN_SCOPE",
+        "source_access_authorized": "ESTABLISHED_WITHIN_SCOPE",
+        "source_integrity_verified": "CONTRADICTED_REQUIREMENT",
+        "method_binding_qualified": "ESTABLISHED_WITHIN_SCOPE",
+        "resource_budget_admitted": "ESTABLISHED_WITHIN_SCOPE",
+        "operation_effect_authorized": "ESTABLISHED_WITHIN_SCOPE",
+        "view_representation_admitted": "ESTABLISHED_WITHIN_SCOPE",
+        "stored_raster_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "coordinate_frame_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "regions_accounted": "ESTABLISHED_WITHIN_SCOPE",
+        "manual_method_applicable": "ESTABLISHED_WITHIN_SCOPE"
+      },
+      "expected_results": [
+        {
+          "node_identifier": "route_descriptive_observation",
+          "expected_state": "BLOCKED_PREREQUISITES"
+        },
+        {
+          "node_identifier": "route_stored_channel_measurement",
+          "expected_state": "BLOCKED_PREREQUISITES"
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "fixture_missing_raster",
+      "scenario": "Registration receipt is not a pixel payload; existing spatial measurement remains pending.",
+      "scope_mode": "SYNTHETIC_SIMULATION_FIXTURE",
+      "fixture_facts": {
+        "scope_approved": "ESTABLISHED_WITHIN_SCOPE",
+        "source_access_authorized": "ESTABLISHED_WITHIN_SCOPE",
+        "source_integrity_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "method_binding_qualified": "ESTABLISHED_WITHIN_SCOPE",
+        "resource_budget_admitted": "ESTABLISHED_WITHIN_SCOPE",
+        "operation_effect_authorized": "ESTABLISHED_WITHIN_SCOPE",
+        "source_preserved": "ESTABLISHED_WITHIN_SCOPE",
+        "registration_receipt_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "coordinate_frame_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "regions_accounted": "ESTABLISHED_WITHIN_SCOPE"
+      },
+      "expected_results": [
+        {
+          "node_identifier": "capability_regional_raster_measurement",
+          "expected_state": "PENDING_PREREQUISITES"
+        },
+        {
+          "node_identifier": "capability_registered_raster_materialization",
+          "expected_state": "PREREQUISITES_ESTABLISHED"
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "fixture_missing_adapter_qualification",
+      "scenario": "No admitted adapter method binding; cannot declare ready for the missing materializer.",
+      "scope_mode": "SYNTHETIC_SIMULATION_FIXTURE",
+      "fixture_facts": {
+        "scope_approved": "ESTABLISHED_WITHIN_SCOPE",
+        "source_access_authorized": "ESTABLISHED_WITHIN_SCOPE",
+        "source_integrity_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "resource_budget_admitted": "ESTABLISHED_WITHIN_SCOPE",
+        "operation_effect_authorized": "ESTABLISHED_WITHIN_SCOPE",
+        "source_preserved": "ESTABLISHED_WITHIN_SCOPE",
+        "registration_receipt_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "method_binding_qualified": "BLOCKED_REQUIREMENT"
+      },
+      "expected_results": [
+        {
+          "node_identifier": "capability_registered_raster_materialization",
+          "expected_state": "BLOCKED_PREREQUISITES"
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "fixture_partial_delivery",
+      "scenario": "Dossier can be delivered with authorization even while mandatory acceptance is blocked.",
+      "scope_mode": "SYNTHETIC_SIMULATION_FIXTURE",
+      "fixture_facts": {
+        "scope_recorded": "ESTABLISHED_WITHIN_SCOPE",
+        "scope_approved": "ESTABLISHED_WITHIN_SCOPE",
+        "dossier_accounted": "ESTABLISHED_WITHIN_SCOPE",
+        "delivery_authorized": "ESTABLISHED_WITHIN_SCOPE",
+        "acceptance_authority_established": "ESTABLISHED_WITHIN_SCOPE",
+        "mandatory_obligations_satisfied": "BLOCKED_REQUIREMENT",
+        "required_reviews_satisfied": "BLOCKED_REQUIREMENT"
+      },
+      "expected_results": [
+        {
+          "node_identifier": "stage_final_delivery",
+          "expected_state": "PREREQUISITES_ESTABLISHED"
+        },
+        {
+          "node_identifier": "gate_external_acceptance",
+          "expected_state": "BLOCKED_PREREQUISITES"
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "fixture_unauthorized_derivative",
+      "scenario": "A reconstruction request does not confer derivative authority.",
+      "scope_mode": "SYNTHETIC_SIMULATION_FIXTURE",
+      "fixture_facts": {
+        "scope_approved": "ESTABLISHED_WITHIN_SCOPE",
+        "source_access_authorized": "ESTABLISHED_WITHIN_SCOPE",
+        "source_integrity_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "method_binding_qualified": "ESTABLISHED_WITHIN_SCOPE",
+        "resource_budget_admitted": "ESTABLISHED_WITHIN_SCOPE",
+        "operation_effect_authorized": "ESTABLISHED_WITHIN_SCOPE",
+        "view_representation_admitted": "ESTABLISHED_WITHIN_SCOPE",
+        "stored_raster_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "coordinate_frame_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "regions_accounted": "ESTABLISHED_WITHIN_SCOPE",
+        "significant_properties_declared": "ESTABLISHED_WITHIN_SCOPE",
+        "derivative_constraints_declared": "ESTABLISHED_WITHIN_SCOPE",
+        "derivative_creation_authorized": "BLOCKED_REQUIREMENT"
+      },
+      "expected_results": [
+        {
+          "node_identifier": "stage_controlled_reconstruction",
+          "expected_state": "BLOCKED_PREREQUISITES"
+        }
+      ]
+    },
+    {
+      "fixture_identifier": "fixture_missing_comparison",
+      "scenario": "No comparison population: discriminative claim blocked, descriptive contribution still eligible.",
+      "scope_mode": "SYNTHETIC_SIMULATION_FIXTURE",
+      "fixture_facts": {
+        "scope_approved": "ESTABLISHED_WITHIN_SCOPE",
+        "source_access_authorized": "ESTABLISHED_WITHIN_SCOPE",
+        "source_integrity_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "method_binding_qualified": "ESTABLISHED_WITHIN_SCOPE",
+        "resource_budget_admitted": "ESTABLISHED_WITHIN_SCOPE",
+        "operation_effect_authorized": "ESTABLISHED_WITHIN_SCOPE",
+        "view_representation_admitted": "ESTABLISHED_WITHIN_SCOPE",
+        "stored_raster_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "coordinate_frame_verified": "ESTABLISHED_WITHIN_SCOPE",
+        "regions_accounted": "ESTABLISHED_WITHIN_SCOPE",
+        "manual_method_applicable": "ESTABLISHED_WITHIN_SCOPE",
+        "comparison_method_applicable": "ESTABLISHED_WITHIN_SCOPE",
+        "evidence_bundle_accounted": "ESTABLISHED_WITHIN_SCOPE",
+        "contradictions_accounted": "ESTABLISHED_WITHIN_SCOPE",
+        "comparison_population_admitted": "BLOCKED_REQUIREMENT"
+      },
+      "expected_results": [
+        {
+          "node_identifier": "route_discriminative_style_claim",
+          "expected_state": "BLOCKED_PREREQUISITES"
+        },
+        {
+          "node_identifier": "route_descriptive_observation",
+          "expected_state": "PREREQUISITES_ESTABLISHED"
+        }
+      ]
+    }
+  ]
+}
