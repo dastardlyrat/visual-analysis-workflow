@@ -383,25 +383,37 @@
       "capability_identifier": "registered_raster_materialization",
       "capability_title": "Registration-to-spatial payload adapter",
       "capability_role": "DETERMINISTIC_PROGRAM",
-      "availability_state": "REQUIRED_ADAPTER_MISSING",
+      "availability_state": "IMPLEMENTATION_OBSERVED",
       "binding_state": "BINDING_NOT_QUALIFIED",
       "implementation_reference": {
-        "state_marker": "PENDING_DEFINITION",
-        "reason_text": "No executable binding or provider established in this registry."
+        "module_path": "instruments/raster-materialization/raster_materialization.py",
+        "source_revision": "CURRENT_GENERATION_SEE_QUALIFICATION_RECORD",
+        "entrypoints": [
+          "execute_materialization"
+        ],
+        "sha256": "616ff24cc1add658e1940c2eebb824cf12c40c97fe7529941718c9118d5182c4"
       },
       "required_inputs": [
-        "Preserved encoded bytes",
-        "Registration receipt",
-        "Exact decoder version and decoding policy"
+        "Exact immutable source, original registration request and serialized registration receipt",
+        "Externally supplied expected source and receipt digests",
+        "Pillow 12.3.0 and trusted pinned dependency modules"
       ],
-      "contribution": "Provide exact stored RGBA8 bytes whose plain and geometry-bound digests independently match the receipt.",
+      "contribution": "Reproduce stored RGBA8 bytes, re-register source, compare receipt, verify plain pixel and geometry-bound object identity.",
       "resource_limits": [
-        "PENDING_DEFINITION"
+        "32 MiB encoded source",
+        "16 KiB request",
+        "64 KiB receipt",
+        "10000 pixels per dimension",
+        "16000000 total pixels",
+        "No enforced OS memory/time isolation"
       ],
-      "effect_boundary": "No dispatch or external effect permitted by this registry.",
-      "claim_boundary": "Do not treat registration metadata as payload bytes or silently substitute display/managed color; adapter not implemented.",
+      "effect_boundary": "Memory-only operation; no source mutation or filesystem writes; original immutable inputs returned.",
+      "claim_boundary": "Local synthetic unit and composition qualification passed; no independent digest custody, authenticity, trusted runtime or qualified controller binding established.",
       "qualification_reference": {
-        "state_marker": "NOT_EXAMINED"
+        "state_marker": "LOCAL_SYNTHETIC_TESTS_PASSED",
+        "record_path": "instruments/raster-materialization/QUALIFICATION.json",
+        "ordinary_test_count": 27,
+        "optimized_test_count": 27
       }
     },
     {
@@ -828,7 +840,8 @@
     {
       "blocker_identifier": "registration_payload_gap",
       "blocked_capability_reference": "registered_raster_materialization",
-      "reason_text": "execute_registration returns receipt and original request/source bytes, not raster bytes; spatial APIs need exact RGBA8 payload plus descriptor and expected object digest."
+      "reason_text": "Materialization adapter implemented; local synthetic composition passed. Operational adapter admission and scoped callable qualification still required.",
+      "resolution_state": "LOCAL_IMPLEMENTATION_TESTED_BINDING_PENDING"
     },
     {
       "blocker_identifier": "derivative_identity_gap",

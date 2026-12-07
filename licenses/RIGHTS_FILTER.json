@@ -595,6 +595,36 @@
       "baseline_git_blob": "GENERATED_AFTER_BASELINE",
       "rights_disposition": "MIT_PROCEDURE",
       "basis": "Generic non-executable research planning contracts and synthetic fixtures; no proprietary source or fingerprint."
+    },
+    {
+      "file_path": "instruments/raster-materialization/raster_materialization.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "New generic adapter, synthetic tests and associated qualification documentation; no proprietary source or fingerprint included."
+    },
+    {
+      "file_path": "instruments/raster-materialization/test_materialization.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "New generic adapter, synthetic tests and associated qualification documentation; no proprietary source or fingerprint included."
+    },
+    {
+      "file_path": "instruments/raster-materialization/test_composition.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "New generic adapter, synthetic tests and associated qualification documentation; no proprietary source or fingerprint included."
+    },
+    {
+      "file_path": "instruments/raster-materialization/README.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "New generic adapter, synthetic tests and associated qualification documentation; no proprietary source or fingerprint included."
+    },
+    {
+      "file_path": "instruments/raster-materialization/QUALIFICATION.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "New generic adapter, synthetic tests and associated qualification documentation; no proprietary source or fingerprint included."
     }
   ],
   "previous_baseline_commit": "6696654abdc3738d15765073b5d9227ef2069987"

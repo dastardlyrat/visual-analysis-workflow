@@ -50,8 +50,8 @@ The research is organized into twenty examination disciplines, from visual vocab
 
 ## Capability architecture
 
-- [Capability Registry](specifications/CAPABILITY_REGISTRY.md) and [machine-readable routing map](specifications/CAPABILITY_REGISTRY.json): 11 inspected deterministic capability groups, 6 declared analytical method classes, one missing materialization adapter, and candidate routes for all twenty examination disciplines.
-- Existing source registration returns identity metadata, not the pixel payload required by spatial instruments. Composition and qualified bindings remain outstanding; no automatic dispatch is enabled.
+- [Capability Registry](specifications/CAPABILITY_REGISTRY.md) and [machine-readable routing map](specifications/CAPABILITY_REGISTRY.json): 12 deterministic capability groups, including the new raster materialization adapter, and 6 declared analytical method classes, and candidate routes for all twenty examination disciplines.
+- The [raster materialization adapter](instruments/raster-materialization/README.md) now bridges registration metadata to verified pixel payloads. Fresh local synthetic testing: 22 adapter and 5 composition tests passed per Python mode. Scoped controller bindings and independent acceptance remain outstanding; automatic dispatch is disabled.
 
 ## Examination profiles
 

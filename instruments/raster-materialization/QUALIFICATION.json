@@ -1,0 +1,78 @@
+{
+  "schema_identifier": "visual-raster-materialization-qualification/0.1",
+  "qualification_state": "LOCAL_SYNTHETIC_TESTS_PASSED",
+  "authority_effect": "NO_AUTHORITY_GRANTED",
+  "baseline_commit": "069453caba96df121966c3aaa09b1ed9d0160903",
+  "environment": {
+    "python_version": "3.13.5",
+    "pillow_version": "12.3.0",
+    "network_checkout": "UNAVAILABLE",
+    "source_acquisition": "PINNED_REMOTE_TEXT_TRANSCRIPTION_VERIFIED_AGAINST_GIT_BLOBS"
+  },
+  "dependency_records": [
+    {
+      "path": "instruments/source-registration/source_registration.py",
+      "git_blob": "f61f6d20e7e9370caeb2a7f4052b7700b8ec940c",
+      "sha256": "a4ac953562da25b5635f5bd2b6d1494cb5fc421af694a0d4504f49c695c1faaa"
+    },
+    {
+      "path": "instruments/spatial-analysis/coordinate_registry.py",
+      "git_blob": "3d94f9b76b45376f2e64462a1c10f4ce4ae655ef",
+      "sha256": "2f647cb5bad01bc9432ca09840324da3b943b89c3b58dc8f18c0bf2c9009a73c"
+    },
+    {
+      "path": "instruments/spatial-analysis/raster_measurements.py",
+      "git_blob": "920af22ecf80f097a2d0eb2724c5b2bf16843b53",
+      "sha256": "9e4d53c325030ffee303771b32ba2d9a5ebe0b03d9796455b1053d853a162388"
+    }
+  ],
+  "tested_files": [
+    {
+      "filename": "raster_materialization.py",
+      "sha256": "616ff24cc1add658e1940c2eebb824cf12c40c97fe7529941718c9118d5182c4",
+      "git_blob": "5b28fcd4957ba3b8b236966c222c87b4a63b2be3",
+      "inspected_identifier_count": 53,
+      "short_identifier_count": 0
+    },
+    {
+      "filename": "test_materialization.py",
+      "sha256": "cc9946810688d2e41ae1a4a63f6a06080775cb5a27d13028637414338bf57b1d",
+      "git_blob": "1dfa4fc110671b63cfc23deb8218d5c960c9f389",
+      "inspected_identifier_count": 61,
+      "short_identifier_count": 0
+    },
+    {
+      "filename": "test_composition.py",
+      "sha256": "c27d9fe60015d1bcb0d43dfe323a88be0c3a52daf258f04870ae5567dcc50143",
+      "git_blob": "fede78b9052f6101cf48132135ec130e873d2f96",
+      "inspected_identifier_count": 20,
+      "short_identifier_count": 0
+    }
+  ],
+  "test_groups": [
+    {
+      "test_group": "adapter_unit_tests",
+      "ordinary_passed": 22,
+      "optimized_passed": 22
+    },
+    {
+      "test_group": "actual_instrument_composition_tests",
+      "ordinary_passed": 5,
+      "optimized_passed": 5
+    }
+  ],
+  "total_tests_per_mode": 27,
+  "ordinary_result": "PASSED",
+  "optimized_result": "PASSED",
+  "scope": "New synthetic image fixtures; actual byte-matched registration, coordinate and measurement modules; no protected corpus, no runtime controller or independent acceptance.",
+  "limitations": [
+    "Expected digests are caller-provided and do not establish independent provenance or authorization.",
+    "Synthetic fixture results are local and not a qualified controller binding.",
+    "Library version pin does not pin native codec build or eliminate decoder vulnerabilities.",
+    "Memory and time isolation, deep hostile inputs, malformed-image coverage and mutation-harness qualification are incomplete.",
+    "The naming scan covers authored function/class names, arguments and stored-name AST nodes only; external APIs and other identifier classes were not comprehensively inspected.",
+    "Existing instrument suites were not rerun."
+  ],
+  "dispatch_state": "DISPATCH_DISABLED",
+  "acceptance_state": "NOT_EVALUATED"
+}

@@ -114,3 +114,7 @@ A capability may be unavailable while an examination proceeds through a valid al
 The examination profile registry must assign mandatory, optional or inapplicable responsibilities under a declared purpose. Profile selection does not grant authority. Then build dependency resolution, exact adapters and separate runtime qualification. The evidence contract remains inert; no controller or receipt resolver is implemented here.
 
 References: [operational workflow](VISUAL_WORKFLOW.md), [programming profile](../governance/PROGRAMMING_PROFILE.md), [evidence contracts](EVIDENCE_CONTRACT.md).
+
+## Materialization adapter — subsequent development
+
+The historical gap described above now has a [separate implementation](../instruments/raster-materialization/README.md). Fresh local synthetic testing passed 22 adapter tests and five actual instrument-composition tests in ordinary and optimized Python. The JSON registry now records the implementation; its controller binding is still not qualified. The preceding inventory and diagrams describe their earlier pinned source-inspection baseline. Existing instruments remain unchanged.
