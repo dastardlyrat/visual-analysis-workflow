@@ -48,6 +48,11 @@ The research is organized into twenty examination disciplines, from visual vocab
 - [Machine-readable evidence contract](specifications/EVIDENCE_CONTRACT.json) and [draft structural schema](specifications/EVIDENCE_RECORD_SCHEMA.json): proposed data contracts, not a runtime validator.
 - [Synthetic evidence example](fixtures/evidence-contract/README.md): exact source bytes, a declared two-pixel region and a deliberately unaccepted finding.
 
+## Capability architecture
+
+- [Capability Registry](specifications/CAPABILITY_REGISTRY.md) and [machine-readable routing map](specifications/CAPABILITY_REGISTRY.json): 11 inspected deterministic capability groups, 6 declared analytical method classes, one missing materialization adapter, and candidate routes for all twenty examination disciplines.
+- Existing source registration returns identity metadata, not the pixel payload required by spatial instruments. Composition and qualified bindings remain outstanding; no automatic dispatch is enabled.
+
 ## Begin examining
 
 - [Operational specification](specifications/VISUAL_WORKFLOW.md) and [structured representation](specifications/VISUAL_WORKFLOW.json)

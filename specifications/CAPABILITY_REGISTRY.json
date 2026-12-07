@@ -1,0 +1,859 @@
+{
+  "schema_identifier": "visual-capability-registry/0.1",
+  "registry_status": "PROVISIONAL_CANDIDATE",
+  "authority_effect": "NO_AUTHORITY_GRANTED",
+  "dispatch_state": "DISPATCH_DISABLED",
+  "source_revision": "1a317ab1c07f20d53337b4ddfaec16cc6f1963c8",
+  "source_registry": "EXAMINATION_CONTRACT_REGISTRY.json",
+  "evidence_contract": "EVIDENCE_CONTRACT.json",
+  "role_basis": [
+    {
+      "role_name": "Deterministic program",
+      "permitted_role": "Repeatable calculations and transformations"
+    },
+    {
+      "role_name": "Formal reasoning engine",
+      "permitted_role": "Relationships and logical constraints"
+    },
+    {
+      "role_name": "Expert system",
+      "permitted_role": "Established recognition and decision contracts"
+    },
+    {
+      "role_name": "Language model",
+      "permitted_role": "Descriptive synthesis and interpretive assistance"
+    },
+    {
+      "role_name": "Visual model",
+      "permitted_role": "Candidate visual observations and annotations"
+    },
+    {
+      "role_name": "Human analyst",
+      "permitted_role": "Examination, interpretation and correction"
+    },
+    {
+      "role_name": "Independent reviewer",
+      "permitted_role": "Evidence and acceptance assessment"
+    }
+  ],
+  "capability_records": [
+    {
+      "capability_identifier": "source_registration",
+      "capability_title": "Encoded and raster identity registration",
+      "capability_role": "DETERMINISTIC_PROGRAM",
+      "availability_state": "IMPLEMENTATION_OBSERVED",
+      "binding_state": "BINDING_NOT_QUALIFIED",
+      "implementation_reference": {
+        "module_path": "instruments/source-registration/source_registration.py",
+        "source_revision": "1a317ab1c07f20d53337b4ddfaec16cc6f1963c8",
+        "entrypoints": [
+          "execute_registration"
+        ]
+      },
+      "required_inputs": [
+        "Immutable encoded source bytes",
+        "Bounded JSON request; expected source digest or field-specific UNKNOWN"
+      ],
+      "contribution": "Registration receipt with encoded identity, raster descriptor, pixel digest, geometry-bound raster object digest, orientation and profile observations; exact original input objects.",
+      "resource_limits": [
+        "Request 16384 bytes",
+        "Encoded source 32 MiB",
+        "Dimensions at most 10000",
+        "At most 16000000 pixels",
+        "Decoded RGBA8 payload at most 64000000 bytes"
+      ],
+      "effect_boundary": "No filesystem writes in the observed entrypoint; caller retains original objects.",
+      "claim_boundary": "Single-frame PNG/JPEG; stored-order RGBA8 without ICC or EXIF transformation. Decoded raster bytes are not returned. No authenticity, independent attestation or durable custody.",
+      "qualification_reference": {
+        "state_marker": "HISTORICAL_GROUP_RESULTS_ONLY",
+        "group_identifier": "source_registration_23_tests"
+      }
+    },
+    {
+      "capability_identifier": "bounded_payload_recovery",
+      "capability_title": "Bounded payload identity recovery",
+      "capability_role": "DETERMINISTIC_PROGRAM",
+      "availability_state": "IMPLEMENTATION_OBSERVED",
+      "binding_state": "BINDING_NOT_QUALIFIED",
+      "implementation_reference": {
+        "module_path": "instruments/bounded-recovery/bounded_recovery.py",
+        "source_revision": "1a317ab1c07f20d53337b4ddfaec16cc6f1963c8",
+        "entrypoints": [
+          "execute_recovery"
+        ]
+      },
+      "required_inputs": [
+        "Immutable archive and request bytes",
+        "Independently supplied expected payload digest, positive length and declared kind",
+        "NO_DESTINATION for default memory-only route"
+      ],
+      "contribution": "Receipt, original request/archive objects and verified payload bytes or explicit BLOCKED state.",
+      "resource_limits": [
+        "Request 16384 bytes",
+        "Archive 48 MiB",
+        "Compressed and recovered payload limits 32 MiB"
+      ],
+      "effect_boundary": "Candidate binding is memory-only; observed API also permits exclusive file creation with a pathlib.Path. That write mode is not admitted by this registry.",
+      "claim_boundary": "Expected identity is not independently authenticated by the function. No reinstatement, crash durability, independent readback or general archive ingestion.",
+      "qualification_reference": {
+        "state_marker": "HISTORICAL_GROUP_RESULTS_ONLY",
+        "group_identifier": "bounded_recovery_26_tests"
+      }
+    },
+    {
+      "capability_identifier": "coordinate_geometry",
+      "capability_title": "Coordinate frames and geometry",
+      "capability_role": "DETERMINISTIC_PROGRAM",
+      "availability_state": "IMPLEMENTATION_OBSERVED",
+      "binding_state": "BINDING_NOT_QUALIFIED",
+      "implementation_reference": {
+        "module_path": "instruments/spatial-analysis/coordinate_registry.py",
+        "source_revision": "1a317ab1c07f20d53337b4ddfaec16cc6f1963c8",
+        "entrypoints": [
+          "validate_dimensions",
+          "validate_point",
+          "validate_box",
+          "display_dimensions",
+          "transform_point",
+          "inverse_point",
+          "transform_box",
+          "regular_grid",
+          "landmark_angle"
+        ]
+      },
+      "required_inputs": [
+        "Validated image dimensions",
+        "Points, half-open boxes, grid division counts or explicit orientation",
+        "Independent evidence relating supplied coordinates to source"
+      ],
+      "contribution": "Validated coordinate geometry, orthogonal orientation mappings, regular regions and angle calculations.",
+      "resource_limits": [
+        "Dimensions at most 10000",
+        "At most 16000000 pixels",
+        "Grid subdivisions at most 64 per axis and no more than corresponding dimension"
+      ],
+      "effect_boundary": "Pure coordinate operations; surrounding caller handles exceptions.",
+      "claim_boundary": "Geometry does not establish semantic recognition, source identity, view registration or artist intention; angle is unsigned geometric angle between supplied vectors.",
+      "qualification_reference": {
+        "state_marker": "HISTORICAL_GROUP_RESULTS_ONLY",
+        "group_identifier": "spatial_instruments_32_tests"
+      }
+    },
+    {
+      "capability_identifier": "landmark_registration",
+      "capability_title": "Analyst-supplied landmark registration",
+      "capability_role": "DETERMINISTIC_PROGRAM",
+      "availability_state": "IMPLEMENTATION_OBSERVED",
+      "binding_state": "BINDING_NOT_QUALIFIED",
+      "implementation_reference": {
+        "module_path": "instruments/spatial-analysis/coordinate_registry.py",
+        "source_revision": "1a317ab1c07f20d53337b4ddfaec16cc6f1963c8",
+        "entrypoints": [
+          "register_landmarks"
+        ]
+      },
+      "required_inputs": [
+        "Supplied landmark records with identifier, point and region",
+        "Image dimensions",
+        "Externally established annotation provenance"
+      ],
+      "contribution": "Validated and uniquely identified landmark records with point within declared region; recognition remains NOT_EVALUATED.",
+      "resource_limits": [
+        "At most 4096 records",
+        "Landmark identifiers 5 to 256 characters",
+        "Coordinate geometry limits apply"
+      ],
+      "effect_boundary": "No source mutation; returns records, raises on invalid input.",
+      "claim_boundary": "No landmark detection, anatomy verification or automatic labeling.",
+      "qualification_reference": {
+        "state_marker": "HISTORICAL_GROUP_RESULTS_ONLY",
+        "group_identifier": "spatial_instruments_32_tests"
+      }
+    },
+    {
+      "capability_identifier": "raster_object_verification",
+      "capability_title": "Geometry-bound raster verification",
+      "capability_role": "DETERMINISTIC_PROGRAM",
+      "availability_state": "IMPLEMENTATION_OBSERVED",
+      "binding_state": "BINDING_NOT_QUALIFIED",
+      "implementation_reference": {
+        "module_path": "instruments/spatial-analysis/coordinate_registry.py",
+        "source_revision": "1a317ab1c07f20d53337b4ddfaec16cc6f1963c8",
+        "entrypoints": [
+          "verify_raster"
+        ]
+      },
+      "required_inputs": [
+        "Exact immutable RGBA8 pixel payload",
+        "Exact seven-field raster descriptor",
+        "Separately supplied expected raster object digest"
+      ],
+      "contribution": "Validated dimensions after descriptor, payload length and domain-separated object digest comparison.",
+      "resource_limits": [
+        "Dimensions at most 10000",
+        "At most 16000000 pixels",
+        "Decoder version at most 128 characters"
+      ],
+      "effect_boundary": "Read-only comparison; raises on contract failure.",
+      "claim_boundary": "Does not decode source or independently establish expected identity. Plain pixel digest cannot replace geometry-bound object digest.",
+      "qualification_reference": {
+        "state_marker": "HISTORICAL_GROUP_RESULTS_ONLY",
+        "group_identifier": "spatial_instruments_32_tests"
+      }
+    },
+    {
+      "capability_identifier": "regional_raster_measurement",
+      "capability_title": "Stored-channel regional and grid measurement",
+      "capability_role": "DETERMINISTIC_PROGRAM",
+      "availability_state": "IMPLEMENTATION_OBSERVED",
+      "binding_state": "BINDING_NOT_QUALIFIED",
+      "implementation_reference": {
+        "module_path": "instruments/spatial-analysis/raster_measurements.py",
+        "source_revision": "1a317ab1c07f20d53337b4ddfaec16cc6f1963c8",
+        "entrypoints": [
+          "execute_measurement",
+          "measure_regions"
+        ]
+      },
+      "required_inputs": [
+        "Verified stored RGBA8 payload, descriptor and object digest",
+        "Bounded grid request for execute_measurement, or validated region list for measure_regions"
+      ],
+      "contribution": "Pixel count, channel sums, means and extrema for each rectangle; stored codes uncomposited.",
+      "resource_limits": [
+        "At most 4096 regions",
+        "Total region pixel visits at most 64000000",
+        "Grid request at most 65536 bytes"
+      ],
+      "effect_boundary": "Grid entrypoint catches ordinary exceptions and returns immutable request and pixel objects; direct measure_regions raises exceptions.",
+      "claim_boundary": "No calibrated color, semantic recognition, physical area, global resource isolation or durable survival.",
+      "qualification_reference": {
+        "state_marker": "HISTORICAL_GROUP_RESULTS_ONLY",
+        "group_identifier": "spatial_instruments_32_tests"
+      }
+    },
+    {
+      "capability_identifier": "point_raster_measurement",
+      "capability_title": "Stored-channel point sampling",
+      "capability_role": "DETERMINISTIC_PROGRAM",
+      "availability_state": "IMPLEMENTATION_OBSERVED",
+      "binding_state": "BINDING_NOT_QUALIFIED",
+      "implementation_reference": {
+        "module_path": "instruments/spatial-analysis/raster_measurements.py",
+        "source_revision": "1a317ab1c07f20d53337b4ddfaec16cc6f1963c8",
+        "entrypoints": [
+          "measure_points"
+        ]
+      },
+      "required_inputs": [
+        "Verified stored RGBA8 payload, descriptor and object digest",
+        "Explicit point coordinates"
+      ],
+      "contribution": "Exact four-channel sample values at validated points.",
+      "resource_limits": [
+        "At most 4096 points",
+        "Raster verification limits apply"
+      ],
+      "effect_boundary": "Read-only direct function; caller owns exception response.",
+      "claim_boundary": "Samples are stored codes, not calibrated optical or perceptual values.",
+      "qualification_reference": {
+        "state_marker": "HISTORICAL_GROUP_RESULTS_ONLY",
+        "group_identifier": "spatial_instruments_32_tests"
+      }
+    },
+    {
+      "capability_identifier": "color_profile_inspection",
+      "capability_title": "Explicit ICC profile inspection",
+      "capability_role": "DETERMINISTIC_PROGRAM",
+      "availability_state": "IMPLEMENTATION_OBSERVED",
+      "binding_state": "BINDING_NOT_QUALIFIED",
+      "implementation_reference": {
+        "module_path": "instruments/spatial-analysis/raster_measurements.py",
+        "source_revision": "1a317ab1c07f20d53337b4ddfaec16cc6f1963c8",
+        "entrypoints": [
+          "color_profile_probe"
+        ]
+      },
+      "required_inputs": [
+        "Supplied immutable ICC bytes and expected digest, or paired field-specific UNKNOWN"
+      ],
+      "contribution": "Profile parsing receipt and profile name, or explicit blocked result.",
+      "resource_limits": [
+        "At most 1048576 profile bytes"
+      ],
+      "effect_boundary": "Read-only profile parsing; caller owns exception response.",
+      "claim_boundary": "Parsing and name extraction do not establish profile validity for a source, calibration accuracy or hostile-parser isolation.",
+      "qualification_reference": {
+        "state_marker": "HISTORICAL_GROUP_RESULTS_ONLY",
+        "group_identifier": "spatial_instruments_32_tests"
+      }
+    },
+    {
+      "capability_identifier": "color_representation_conversion",
+      "capability_title": "Explicit managed-color derivative",
+      "capability_role": "DETERMINISTIC_PROGRAM",
+      "availability_state": "IMPLEMENTATION_OBSERVED",
+      "binding_state": "BINDING_NOT_QUALIFIED",
+      "implementation_reference": {
+        "module_path": "instruments/spatial-analysis/color_representation.py",
+        "source_revision": "1a317ab1c07f20d53337b4ddfaec16cc6f1963c8",
+        "entrypoints": [
+          "convert_registered_color"
+        ]
+      },
+      "required_inputs": [
+        "Verified stored RGBA8 payload, descriptor and object digest",
+        "Bound source and target ICC payloads and digests",
+        "Evidence of RGB source applicability"
+      ],
+      "contribution": "Separate converted RGBA8 payload and conversion receipt, relative colorimetric intent, flags zero, preserved alpha.",
+      "resource_limits": [
+        "Raster verification limits apply",
+        "Profile-specific bounded checks apply"
+      ],
+      "effect_boundary": "Creates in-memory derivative, not source mutation; direct function can raise.",
+      "claim_boundary": "Missing source profile blocks operation; no implicit assignment, calibrated display or optical validation. Returned pixel digest is not a registered derivative object identity.",
+      "qualification_reference": {
+        "state_marker": "HISTORICAL_GROUP_RESULTS_ONLY",
+        "group_identifier": "spatial_instruments_32_tests"
+      }
+    },
+    {
+      "capability_identifier": "supplied_mask_measurement",
+      "capability_title": "Supplied binary mask geometry",
+      "capability_role": "DETERMINISTIC_PROGRAM",
+      "availability_state": "IMPLEMENTATION_OBSERVED",
+      "binding_state": "BINDING_NOT_QUALIFIED",
+      "implementation_reference": {
+        "module_path": "instruments/spatial-analysis/mask_geometry.py",
+        "source_revision": "1a317ab1c07f20d53337b4ddfaec16cc6f1963c8",
+        "entrypoints": [
+          "verify_mask",
+          "measure_mask"
+        ]
+      },
+      "required_inputs": [
+        "Explicit immutable binary mask payload",
+        "Image dimensions and expected geometry-bound mask digest",
+        "Connectivity 4 or 8",
+        "Separately established mask provenance"
+      ],
+      "contribution": "Foreground area in pixels, four-neighbor boundary pixel count, component sizes/count and recognition state NOT_EVALUATED.",
+      "resource_limits": [
+        "At most 1000000 mask pixels",
+        "Connectivity 4 or 8"
+      ],
+      "effect_boundary": "Read-only inputs; local traversal working copy; caller handles exceptions.",
+      "claim_boundary": "Not contour length or semantic segmentation; mask meaning is externally established.",
+      "qualification_reference": {
+        "state_marker": "HISTORICAL_GROUP_RESULTS_ONLY",
+        "group_identifier": "spatial_instruments_32_tests"
+      }
+    },
+    {
+      "capability_identifier": "supplied_mask_comparison",
+      "capability_title": "Registered supplied-mask comparison",
+      "capability_role": "DETERMINISTIC_PROGRAM",
+      "availability_state": "IMPLEMENTATION_OBSERVED",
+      "binding_state": "BINDING_NOT_QUALIFIED",
+      "implementation_reference": {
+        "module_path": "instruments/spatial-analysis/mask_geometry.py",
+        "source_revision": "1a317ab1c07f20d53337b4ddfaec16cc6f1963c8",
+        "entrypoints": [
+          "compare_masks"
+        ]
+      },
+      "required_inputs": [
+        "Two explicit binary masks",
+        "Shared declared geometry, individual expected mask digests",
+        "Independent evidence of correspondence"
+      ],
+      "contribution": "Intersection and union counts; intersection-over-union or NOT_APPLICABLE for empty union.",
+      "resource_limits": [
+        "Mask verification limits apply"
+      ],
+      "effect_boundary": "Read-only comparison; caller handles exceptions.",
+      "claim_boundary": "Equal dimensions do not establish coordinate registration; overlap is not semantic or stylistic fidelity.",
+      "qualification_reference": {
+        "state_marker": "HISTORICAL_GROUP_RESULTS_ONLY",
+        "group_identifier": "spatial_instruments_32_tests"
+      }
+    },
+    {
+      "capability_identifier": "registered_raster_materialization",
+      "capability_title": "Registration-to-spatial payload adapter",
+      "capability_role": "DETERMINISTIC_PROGRAM",
+      "availability_state": "REQUIRED_ADAPTER_MISSING",
+      "binding_state": "BINDING_NOT_QUALIFIED",
+      "implementation_reference": {
+        "state_marker": "PENDING_DEFINITION",
+        "reason_text": "No executable binding or provider established in this registry."
+      },
+      "required_inputs": [
+        "Preserved encoded bytes",
+        "Registration receipt",
+        "Exact decoder version and decoding policy"
+      ],
+      "contribution": "Provide exact stored RGBA8 bytes whose plain and geometry-bound digests independently match the receipt.",
+      "resource_limits": [
+        "PENDING_DEFINITION"
+      ],
+      "effect_boundary": "No dispatch or external effect permitted by this registry.",
+      "claim_boundary": "Do not treat registration metadata as payload bytes or silently substitute display/managed color; adapter not implemented.",
+      "qualification_reference": {
+        "state_marker": "NOT_EXAMINED"
+      }
+    },
+    {
+      "capability_identifier": "human_examination",
+      "capability_title": "Human analytical examination",
+      "capability_role": "HUMAN_ANALYST",
+      "availability_state": "METHOD_CLASS_DECLARED",
+      "binding_state": "BINDING_NOT_QUALIFIED",
+      "implementation_reference": {
+        "state_marker": "PENDING_DEFINITION",
+        "reason_text": "No executable binding or provider established in this registry."
+      },
+      "required_inputs": [
+        "Authorized source and representation",
+        "Scoped examination contract",
+        "Declared analyst and observation method"
+      ],
+      "contribution": "Attributable observation, annotation, competing interpretation and correction.",
+      "resource_limits": [
+        "PENDING_DEFINITION"
+      ],
+      "effect_boundary": "No dispatch or external effect permitted by this registry.",
+      "claim_boundary": "Human judgment is not automatically independent or correct; numeric calculations require applicable measurement evidence.",
+      "qualification_reference": {
+        "state_marker": "NOT_EXAMINED"
+      }
+    },
+    {
+      "capability_identifier": "formal_relationship_reasoning",
+      "capability_title": "Formal relationship reasoning",
+      "capability_role": "FORMAL_REASONING_ENGINE",
+      "availability_state": "METHOD_CLASS_DECLARED",
+      "binding_state": "BINDING_NOT_QUALIFIED",
+      "implementation_reference": {
+        "state_marker": "PENDING_DEFINITION",
+        "reason_text": "No executable binding or provider established in this registry."
+      },
+      "required_inputs": [
+        "Evidence-bound features and explicit relation definitions",
+        "Applicable reasoning contract"
+      ],
+      "contribution": "Candidate or qualified logical relationships under declared assumptions.",
+      "resource_limits": [
+        "PENDING_DEFINITION"
+      ],
+      "effect_boundary": "No dispatch or external effect permitted by this registry.",
+      "claim_boundary": "No actual reasoner or valid relation ontology bound; inference cannot manufacture observations.",
+      "qualification_reference": {
+        "state_marker": "NOT_EXAMINED"
+      }
+    },
+    {
+      "capability_identifier": "expert_method_application",
+      "capability_title": "Expert method application",
+      "capability_role": "EXPERT_SYSTEM",
+      "availability_state": "METHOD_CLASS_DECLARED",
+      "binding_state": "BINDING_NOT_QUALIFIED",
+      "implementation_reference": {
+        "state_marker": "PENDING_DEFINITION",
+        "reason_text": "No executable binding or provider established in this registry."
+      },
+      "required_inputs": [
+        "Established recognition/decision contract and versioned evidence",
+        "Applicability and qualification receipts"
+      ],
+      "contribution": "Method-scoped recognition or decision candidates.",
+      "resource_limits": [
+        "PENDING_DEFINITION"
+      ],
+      "effect_boundary": "No dispatch or external effect permitted by this registry.",
+      "claim_boundary": "No expert system, recognition qualification or automatic authority bound.",
+      "qualification_reference": {
+        "state_marker": "NOT_EXAMINED"
+      }
+    },
+    {
+      "capability_identifier": "language_model_assistance",
+      "capability_title": "Language-model interpretive assistance",
+      "capability_role": "LANGUAGE_MODEL",
+      "availability_state": "METHOD_CLASS_DECLARED",
+      "binding_state": "BINDING_NOT_QUALIFIED",
+      "implementation_reference": {
+        "state_marker": "PENDING_DEFINITION",
+        "reason_text": "No executable binding or provider established in this registry."
+      },
+      "required_inputs": [
+        "Authorized evidence and explicit synthesis task",
+        "Provenance and output constraints"
+      ],
+      "contribution": "Candidate descriptions and interpretive synthesis.",
+      "resource_limits": [
+        "PENDING_DEFINITION"
+      ],
+      "effect_boundary": "No dispatch or external effect permitted by this registry.",
+      "claim_boundary": "No deterministic measurement or independent acceptance by model assertion; no external call authorized.",
+      "qualification_reference": {
+        "state_marker": "NOT_EXAMINED"
+      }
+    },
+    {
+      "capability_identifier": "visual_model_assistance",
+      "capability_title": "Visual-model annotation assistance",
+      "capability_role": "VISUAL_MODEL",
+      "availability_state": "METHOD_CLASS_DECLARED",
+      "binding_state": "BINDING_NOT_QUALIFIED",
+      "implementation_reference": {
+        "state_marker": "PENDING_DEFINITION",
+        "reason_text": "No executable binding or provider established in this registry."
+      },
+      "required_inputs": [
+        "Authorized representation and examination scope",
+        "Attributable model/version and annotation protocol"
+      ],
+      "contribution": "Candidate visual annotations, regions or descriptions.",
+      "resource_limits": [
+        "PENDING_DEFINITION"
+      ],
+      "effect_boundary": "No dispatch or external effect permitted by this registry.",
+      "claim_boundary": "No semantic segmentation, anatomical truth, or independent verification asserted; no external call authorized.",
+      "qualification_reference": {
+        "state_marker": "NOT_EXAMINED"
+      }
+    },
+    {
+      "capability_identifier": "independent_evidence_review",
+      "capability_title": "Independent evidence review",
+      "capability_role": "INDEPENDENT_REVIEWER",
+      "availability_state": "METHOD_CLASS_DECLARED",
+      "binding_state": "BINDING_NOT_QUALIFIED",
+      "implementation_reference": {
+        "state_marker": "PENDING_DEFINITION",
+        "reason_text": "No executable binding or provider established in this registry."
+      },
+      "required_inputs": [
+        "Attributable findings, actual supporting and contradicting evidence",
+        "Externally established reviewer independence",
+        "Applicable acceptance contract"
+      ],
+      "contribution": "Scoped review disposition and unresolved obligations.",
+      "resource_limits": [
+        "PENDING_DEFINITION"
+      ],
+      "effect_boundary": "No dispatch or external effect permitted by this registry.",
+      "claim_boundary": "Different identifiers alone do not establish independence; reviewer role is not an instrument or automatically authorized.",
+      "qualification_reference": {
+        "state_marker": "NOT_EXAMINED"
+      }
+    }
+  ],
+  "examination_routes": [
+    {
+      "examination_identifier": "visual_lexical_analysis",
+      "candidate_capability_references": [
+        "human_examination",
+        "visual_model_assistance",
+        "language_model_assistance"
+      ],
+      "remaining_requirements": [
+        "Controlled descriptor registry and applicable recognition methods"
+      ],
+      "route_state": "CONTRIBUTION_ONLY_NOT_COMPLETE",
+      "independent_review_reference": "independent_evidence_review"
+    },
+    {
+      "examination_identifier": "visual_grammar",
+      "candidate_capability_references": [
+        "human_examination",
+        "formal_relationship_reasoning",
+        "coordinate_geometry"
+      ],
+      "remaining_requirements": [
+        "Typed visual relation ontology and evidence-bound relation methods"
+      ],
+      "route_state": "CONTRIBUTION_ONLY_NOT_COMPLETE",
+      "independent_review_reference": "independent_evidence_review"
+    },
+    {
+      "examination_identifier": "composition_analysis",
+      "candidate_capability_references": [
+        "human_examination",
+        "coordinate_geometry",
+        "landmark_registration",
+        "regional_raster_measurement"
+      ],
+      "remaining_requirements": [
+        "Composition method and evaluation of emphasis/hierarchy"
+      ],
+      "route_state": "CONTRIBUTION_ONLY_NOT_COMPLETE",
+      "independent_review_reference": "independent_evidence_review"
+    },
+    {
+      "examination_identifier": "anatomy_analysis",
+      "candidate_capability_references": [
+        "human_examination",
+        "landmark_registration",
+        "coordinate_geometry",
+        "visual_model_assistance"
+      ],
+      "remaining_requirements": [
+        "View-specific anatomical landmarks, body-frame/occlusion contract and independently reviewed labels"
+      ],
+      "route_state": "CONTRIBUTION_ONLY_NOT_COMPLETE",
+      "independent_review_reference": "independent_evidence_review"
+    },
+    {
+      "examination_identifier": "morphology_analysis",
+      "candidate_capability_references": [
+        "human_examination",
+        "supplied_mask_measurement",
+        "landmark_registration"
+      ],
+      "remaining_requirements": [
+        "Qualified contour/mask semantics and morphology methods"
+      ],
+      "route_state": "CONTRIBUTION_ONLY_NOT_COMPLETE",
+      "independent_review_reference": "independent_evidence_review"
+    },
+    {
+      "examination_identifier": "gesture_analysis",
+      "candidate_capability_references": [
+        "human_examination",
+        "landmark_registration",
+        "coordinate_geometry"
+      ],
+      "remaining_requirements": [
+        "Gesture and support interpretation method; actual motion not inferred"
+      ],
+      "route_state": "CONTRIBUTION_ONLY_NOT_COMPLETE",
+      "independent_review_reference": "independent_evidence_review"
+    },
+    {
+      "examination_identifier": "chromatic_analysis",
+      "candidate_capability_references": [
+        "human_examination",
+        "regional_raster_measurement",
+        "point_raster_measurement",
+        "color_profile_inspection",
+        "color_representation_conversion"
+      ],
+      "remaining_requirements": [
+        "Profile applicability, representation-specific color metrics and optical calibration where required"
+      ],
+      "route_state": "CONTRIBUTION_ONLY_NOT_COMPLETE",
+      "independent_review_reference": "independent_evidence_review"
+    },
+    {
+      "examination_identifier": "tonal_analysis",
+      "candidate_capability_references": [
+        "human_examination",
+        "regional_raster_measurement",
+        "point_raster_measurement"
+      ],
+      "remaining_requirements": [
+        "Explicit tonal conversion and value/contrast method; channel statistics alone insufficient"
+      ],
+      "route_state": "CONTRIBUTION_ONLY_NOT_COMPLETE",
+      "independent_review_reference": "independent_evidence_review"
+    },
+    {
+      "examination_identifier": "surface_analysis",
+      "candidate_capability_references": [
+        "human_examination",
+        "visual_model_assistance",
+        "regional_raster_measurement"
+      ],
+      "remaining_requirements": [
+        "Scale-dependent texture and material-depiction methods"
+      ],
+      "route_state": "CONTRIBUTION_ONLY_NOT_COMPLETE",
+      "independent_review_reference": "independent_evidence_review"
+    },
+    {
+      "examination_identifier": "execution_analysis",
+      "candidate_capability_references": [
+        "human_examination",
+        "visual_model_assistance",
+        "expert_method_application"
+      ],
+      "remaining_requirements": [
+        "Qualified mark/edge/stroke descriptors; execution technique evidence"
+      ],
+      "route_state": "CONTRIBUTION_ONLY_NOT_COMPLETE",
+      "independent_review_reference": "independent_evidence_review"
+    },
+    {
+      "examination_identifier": "rhythm_analysis",
+      "candidate_capability_references": [
+        "human_examination",
+        "coordinate_geometry",
+        "landmark_registration",
+        "formal_relationship_reasoning"
+      ],
+      "remaining_requirements": [
+        "Feature recurrence, grouping and comparative controls"
+      ],
+      "route_state": "CONTRIBUTION_ONLY_NOT_COMPLETE",
+      "independent_review_reference": "independent_evidence_review"
+    },
+    {
+      "examination_identifier": "cadence_analysis",
+      "candidate_capability_references": [
+        "human_examination",
+        "formal_relationship_reasoning",
+        "language_model_assistance"
+      ],
+      "remaining_requirements": [
+        "Declared traversal and emphasis method"
+      ],
+      "route_state": "CONTRIBUTION_ONLY_NOT_COMPLETE",
+      "independent_review_reference": "independent_evidence_review"
+    },
+    {
+      "examination_identifier": "meter_analysis",
+      "candidate_capability_references": [
+        "human_examination",
+        "coordinate_geometry",
+        "landmark_registration"
+      ],
+      "remaining_requirements": [
+        "Interval or periodicity measurement and comparison controls"
+      ],
+      "route_state": "CONTRIBUTION_ONLY_NOT_COMPLETE",
+      "independent_review_reference": "independent_evidence_review"
+    },
+    {
+      "examination_identifier": "perspective_analysis",
+      "candidate_capability_references": [
+        "human_examination",
+        "coordinate_geometry",
+        "landmark_registration"
+      ],
+      "remaining_requirements": [
+        "Projection assumptions and perspective-specific method"
+      ],
+      "route_state": "CONTRIBUTION_ONLY_NOT_COMPLETE",
+      "independent_review_reference": "independent_evidence_review"
+    },
+    {
+      "examination_identifier": "negative_space_analysis",
+      "candidate_capability_references": [
+        "human_examination",
+        "supplied_mask_measurement",
+        "supplied_mask_comparison",
+        "coordinate_geometry"
+      ],
+      "remaining_requirements": [
+        "Qualified subject/background boundary and correspondence"
+      ],
+      "route_state": "CONTRIBUTION_ONLY_NOT_COMPLETE",
+      "independent_review_reference": "independent_evidence_review"
+    },
+    {
+      "examination_identifier": "iconographic_analysis",
+      "candidate_capability_references": [
+        "human_examination",
+        "expert_method_application",
+        "language_model_assistance"
+      ],
+      "remaining_requirements": [
+        "Appropriate contextual sources and motif-recognition method"
+      ],
+      "route_state": "CONTRIBUTION_ONLY_NOT_COMPLETE",
+      "independent_review_reference": "independent_evidence_review"
+    },
+    {
+      "examination_identifier": "narrative_analysis",
+      "candidate_capability_references": [
+        "human_examination",
+        "formal_relationship_reasoning",
+        "language_model_assistance"
+      ],
+      "remaining_requirements": [
+        "Evidence-supported represented-event relationships and contextual sources"
+      ],
+      "route_state": "CONTRIBUTION_ONLY_NOT_COMPLETE",
+      "independent_review_reference": "independent_evidence_review"
+    },
+    {
+      "examination_identifier": "technical_forensics",
+      "candidate_capability_references": [
+        "source_registration",
+        "raster_object_verification",
+        "color_profile_inspection",
+        "human_examination"
+      ],
+      "remaining_requirements": [
+        "Independent evidence custody and applicable forensic claim verification"
+      ],
+      "route_state": "CONTRIBUTION_ONLY_NOT_COMPLETE",
+      "independent_review_reference": "independent_evidence_review"
+    },
+    {
+      "examination_identifier": "mathematical_analysis",
+      "candidate_capability_references": [
+        "coordinate_geometry",
+        "landmark_registration",
+        "regional_raster_measurement",
+        "point_raster_measurement",
+        "supplied_mask_measurement",
+        "supplied_mask_comparison"
+      ],
+      "remaining_requirements": [
+        "Method-specific numerical tolerances, admissibility and controls"
+      ],
+      "route_state": "CONTRIBUTION_ONLY_NOT_COMPLETE",
+      "independent_review_reference": "independent_evidence_review"
+    },
+    {
+      "examination_identifier": "preservation_analysis",
+      "candidate_capability_references": [
+        "source_registration",
+        "bounded_payload_recovery",
+        "raster_object_verification",
+        "human_examination"
+      ],
+      "remaining_requirements": [
+        "Significant-property contracts, external custody and independently verified restoration"
+      ],
+      "route_state": "CONTRIBUTION_ONLY_NOT_COMPLETE",
+      "independent_review_reference": "independent_evidence_review"
+    }
+  ],
+  "composition_blockers": [
+    {
+      "blocker_identifier": "registration_payload_gap",
+      "blocked_capability_reference": "registered_raster_materialization",
+      "reason_text": "execute_registration returns receipt and original request/source bytes, not raster bytes; spatial APIs need exact RGBA8 payload plus descriptor and expected object digest."
+    },
+    {
+      "blocker_identifier": "derivative_identity_gap",
+      "blocked_capability_reference": "color_representation_conversion",
+      "reason_text": "Managed-color conversion returns a derivative payload and plain digest. It requires a separate representation identity/method contract; do not reuse the stored-order decoder descriptor."
+    },
+    {
+      "blocker_identifier": "semantic_mask_gap",
+      "blocked_capability_reference": "supplied_mask_measurement",
+      "reason_text": "Supplied-mask geometry has no qualified semantic mask producer."
+    },
+    {
+      "blocker_identifier": "independence_binding_gap",
+      "blocked_capability_reference": "independent_evidence_review",
+      "reason_text": "Reviewer independence and acceptance requirements remain externally governed."
+    }
+  ],
+  "binding_requirements": [
+    "Pinned source revision and exact callable signature",
+    "Declared input/output and digest-domain mapping",
+    "Evidence and receipt mapping with survivor semantics",
+    "Resource and exception-response ownership",
+    "Admitted effects and caller authorization",
+    "Positive and adversarial qualification at adapter and composition boundaries",
+    "Independent review and non-self-attested acceptance"
+  ],
+  "qualification_status": "NO_BINDINGS_QUALIFIED"
+}
