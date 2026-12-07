@@ -4,7 +4,7 @@
 
 A human-assisted research workflow for the analysis, preservation and controlled reconstruction of visual expression. It brings artistic examination and deterministic image measurement together without treating either as a substitute for the other.
 
-**Status:** Private development — research preview candidate. No public release, production qualification or independent acceptance is claimed.
+**Status:** Public repository under reconstruction (research preview). Public visibility is not technical acceptance, production qualification, or blanket admission of restricted material. Historical release-candidate records retain their original dispositions.
 
 ## What is here
 
@@ -34,6 +34,13 @@ Preserved source
 ```
 
 The diagram is a conceptual orientation, not an executable controller.
+
+## Scope of examination
+
+The research is organized into twenty examination disciplines, from visual vocabulary, grammar and artistic construction to color, tone, anatomy, mathematical measurement, technical forensics and preservation. The workflow supports manual, deterministic and interpretive branches without confusing their evidence.
+
+- [Master Examination Contract Registry](specifications/EXAMINATION_CONTRACT_REGISTRY.md): twenty candidate contracts with evidence and claim boundaries.
+- [Machine-readable contract registry](specifications/EXAMINATION_CONTRACT_REGISTRY.json): inert research data; capability and profile bindings remain outstanding.
 
 ## Begin examining
 

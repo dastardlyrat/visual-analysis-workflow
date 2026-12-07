@@ -1,0 +1,196 @@
+{
+  "schema_identifier": "visual-examination-contract-registry/0.1",
+  "registry_status": "PROPOSED_RESEARCH_CONTRACTS",
+  "authority_effect": "NO_AUTHORITY_GRANTED",
+  "source_specification": "specifications/VISUAL_WORKFLOW.md",
+  "source_revision": "f73d6c155799e62fe78316ff4701f70a366fe8fd",
+  "execution_status": "NON_EXECUTABLE",
+  "contract_defaults": {
+    "method_selection": "QUALIFICATION_REQUIRED",
+    "profile_binding": "PENDING_DEFINITION",
+    "resource_budget": "PENDING_DEFINITION",
+    "independent_acceptance": "NOT_EXAMINED"
+  },
+  "examination_contracts": [
+    {
+      "examination_identifier": "visual_lexical_analysis",
+      "principal_output": "Descriptor compendium",
+      "observation_target": "Visible feature descriptions and their regional references",
+      "required_evidence": "Observation method, descriptor definition, region and alternatives",
+      "claim_boundary": "Do not infer production technique from appearance.",
+      "implementation_status": "REQUIRES_CAPABILITY_BINDING",
+      "contract_status": "PROVISIONAL_CANDIDATE"
+    },
+    {
+      "examination_identifier": "visual_grammar",
+      "principal_output": "Relationships and constructions",
+      "observation_target": "Spatial or structural relationships among identified features",
+      "required_evidence": "Referenced features, relation definition, coordinate frame and supporting observations",
+      "claim_boundary": "A relationship candidate is not automatically an established meaning.",
+      "implementation_status": "REQUIRES_CAPABILITY_BINDING",
+      "contract_status": "PROVISIONAL_CANDIDATE"
+    },
+    {
+      "examination_identifier": "composition_analysis",
+      "principal_output": "Spatial hierarchy and organization",
+      "observation_target": "Arrangement, framing, emphasis and spatial hierarchy",
+      "required_evidence": "Whole-image frame, region mapping and comparison geometry",
+      "claim_boundary": "A preferred compositional grid does not establish intentional use.",
+      "implementation_status": "REQUIRES_CAPABILITY_BINDING",
+      "contract_status": "PROVISIONAL_CANDIDATE"
+    },
+    {
+      "examination_identifier": "anatomy_analysis",
+      "principal_output": "Framework, proportions and articulation",
+      "observation_target": "Body frame, build, visible proportions and articulation",
+      "required_evidence": "Viewpoint, landmarks, occlusion and measurement basis",
+      "claim_boundary": "Do not equate clothing or armor silhouette with underlying body structure.",
+      "implementation_status": "REQUIRES_CAPABILITY_BINDING",
+      "contract_status": "PROVISIONAL_CANDIDATE"
+    },
+    {
+      "examination_identifier": "morphology_analysis",
+      "principal_output": "Generalized forms and assemblies",
+      "observation_target": "Visible shapes, assemblies and structural variation",
+      "required_evidence": "Regions, contours or manually identified component boundaries",
+      "claim_boundary": "Inferred or hidden components remain hypotheses.",
+      "implementation_status": "REQUIRES_CAPABILITY_BINDING",
+      "contract_status": "PROVISIONAL_CANDIDATE"
+    },
+    {
+      "examination_identifier": "gesture_analysis",
+      "principal_output": "Directional movement and posture",
+      "observation_target": "Pose, directional flow and apparent support relationships",
+      "required_evidence": "Visible landmarks and directional reference",
+      "claim_boundary": "Implied motion or weight is interpretation, not directly measured motion.",
+      "implementation_status": "REQUIRES_CAPABILITY_BINDING",
+      "contract_status": "PROVISIONAL_CANDIDATE"
+    },
+    {
+      "examination_identifier": "chromatic_analysis",
+      "principal_output": "Color distributions and relationships",
+      "observation_target": "Color distributions and spatial color relationships",
+      "required_evidence": "Encoded image identity, color profile disposition, region and representation",
+      "claim_boundary": "Stored channel values are not calibrated color without an applicable transform.",
+      "implementation_status": "REQUIRES_CAPABILITY_BINDING",
+      "contract_status": "PROVISIONAL_CANDIDATE"
+    },
+    {
+      "examination_identifier": "tonal_analysis",
+      "principal_output": "Values, contrast and modeling",
+      "observation_target": "Value distributions, contrast and apparent modeling",
+      "required_evidence": "Declared conversion method, region and tonal representation",
+      "claim_boundary": "Image tone does not uniquely identify lighting or material.",
+      "implementation_status": "REQUIRES_CAPABILITY_BINDING",
+      "contract_status": "PROVISIONAL_CANDIDATE"
+    },
+    {
+      "examination_identifier": "surface_analysis",
+      "principal_output": "Texture and material depiction",
+      "observation_target": "Visible textures and apparent material properties",
+      "required_evidence": "Local region, resolution, scale and source representation",
+      "claim_boundary": "Depicted material and physical substrate require separate evidence.",
+      "implementation_status": "REQUIRES_CAPABILITY_BINDING",
+      "contract_status": "PROVISIONAL_CANDIDATE"
+    },
+    {
+      "examination_identifier": "execution_analysis",
+      "principal_output": "Visible marks and rendering characteristics",
+      "observation_target": "Visible marks, line treatment and rendering characteristics",
+      "required_evidence": "Magnification, source resolution, processing lineage and marked regions",
+      "claim_boundary": "Do not claim actual artist tools or stroke order from visual appearance alone.",
+      "implementation_status": "REQUIRES_CAPABILITY_BINDING",
+      "contract_status": "PROVISIONAL_CANDIDATE"
+    },
+    {
+      "examination_identifier": "rhythm_analysis",
+      "principal_output": "Repetition and variation",
+      "observation_target": "Repetition, variation and grouping",
+      "required_evidence": "Comparable features, defined sequence or neighborhood and positions",
+      "claim_boundary": "Repeated subject geometry does not establish a stylistic signature.",
+      "implementation_status": "REQUIRES_CAPABILITY_BINDING",
+      "contract_status": "PROVISIONAL_CANDIDATE"
+    },
+    {
+      "examination_identifier": "cadence_analysis",
+      "principal_output": "Progression of visual emphasis",
+      "observation_target": "Variation in successive spatial emphasis",
+      "required_evidence": "Declared traversal or grouping, feature definitions and uncertainty",
+      "claim_boundary": "No universal viewing order or perceptual effect is assumed.",
+      "implementation_status": "REQUIRES_CAPABILITY_BINDING",
+      "contract_status": "PROVISIONAL_CANDIDATE"
+    },
+    {
+      "examination_identifier": "meter_analysis",
+      "principal_output": "Recurring spatial intervals",
+      "observation_target": "Recurring spatial intervals and proportional patterns",
+      "required_evidence": "Declared axes, units, intervals and comparison controls",
+      "claim_boundary": "Spatial periodicity is not evidence of deliberate mathematical construction.",
+      "implementation_status": "REQUIRES_CAPABILITY_BINDING",
+      "contract_status": "PROVISIONAL_CANDIDATE"
+    },
+    {
+      "examination_identifier": "perspective_analysis",
+      "principal_output": "Projective organization",
+      "observation_target": "Projected relationships and convergence",
+      "required_evidence": "Reference axes, visible correspondences and projection assumptions",
+      "claim_boundary": "A single view does not establish unique three-dimensional geometry.",
+      "implementation_status": "REQUIRES_CAPABILITY_BINDING",
+      "contract_status": "PROVISIONAL_CANDIDATE"
+    },
+    {
+      "examination_identifier": "negative_space_analysis",
+      "principal_output": "Unoccupied spatial relationships",
+      "observation_target": "Unoccupied or contrasting spatial relationships",
+      "required_evidence": "Declared subject or region boundary, mask provenance and frame",
+      "claim_boundary": "A threshold mask is not a qualified semantic segmentation.",
+      "implementation_status": "REQUIRES_CAPABILITY_BINDING",
+      "contract_status": "PROVISIONAL_CANDIDATE"
+    },
+    {
+      "examination_identifier": "iconographic_analysis",
+      "principal_output": "Represented subjects and motifs",
+      "observation_target": "Candidate motifs and represented subjects",
+      "required_evidence": "Visible feature references and appropriate contextual sources",
+      "claim_boundary": "Recognition does not establish cultural or intentional meaning.",
+      "implementation_status": "REQUIRES_CAPABILITY_BINDING",
+      "contract_status": "PROVISIONAL_CANDIDATE"
+    },
+    {
+      "examination_identifier": "narrative_analysis",
+      "principal_output": "Relationships between depicted events",
+      "observation_target": "Relationships among represented events or subjects",
+      "required_evidence": "Visible evidence and separately identified contextual information",
+      "claim_boundary": "Do not manufacture events or assign undocumented intentions.",
+      "implementation_status": "REQUIRES_CAPABILITY_BINDING",
+      "contract_status": "PROVISIONAL_CANDIDATE"
+    },
+    {
+      "examination_identifier": "technical_forensics",
+      "principal_output": "Encoded and processing evidence",
+      "observation_target": "Encoded identity and processing observations",
+      "required_evidence": "Original encoded bytes, registration, metadata and lineage",
+      "claim_boundary": "Hashes do not establish artistic authenticity, authorship or permission.",
+      "implementation_status": "REQUIRES_CAPABILITY_BINDING",
+      "contract_status": "PROVISIONAL_CANDIDATE"
+    },
+    {
+      "examination_identifier": "mathematical_analysis",
+      "principal_output": "Repeatable measurements",
+      "observation_target": "Repeatable geometric or raster measurements",
+      "required_evidence": "Declared algorithm, units, coordinate frame, inputs and parameters",
+      "claim_boundary": "Specify numerical tolerance and controls before drawing comparative conclusions.",
+      "implementation_status": "REQUIRES_CAPABILITY_BINDING",
+      "contract_status": "PROVISIONAL_CANDIDATE"
+    },
+    {
+      "examination_identifier": "preservation_analysis",
+      "principal_output": "Significant properties and vulnerabilities",
+      "observation_target": "Significant properties, preservation requirements and vulnerabilities",
+      "required_evidence": "Source identity, declared preservation objective, manifests and recovery evidence",
+      "claim_boundary": "A retained digest is not proof of recoverability.",
+      "implementation_status": "REQUIRES_CAPABILITY_BINDING",
+      "contract_status": "PROVISIONAL_CANDIDATE"
+    }
+  ]
+}

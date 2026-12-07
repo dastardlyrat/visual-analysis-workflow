@@ -1,6 +1,6 @@
 {
   "record_kind": "EXPLICIT_RIGHTS_FILTER",
-  "record_date": "2026-12-06",
+  "record_date": "2026-12-07",
   "baseline_commit": "26d3df58666ec5e66756f96a9c9f02fd51d70e72",
   "scope": "Explicit file-level rights routing of the listed baseline and identified generated records; the mixed license governs. No unclassified content inherits MIT automatically.",
   "default_disposition": "RIGHTS_UNRESOLVED_WITHHOLD_FROM_PERMISSIVE_GRANT",
@@ -499,6 +499,18 @@
       "baseline_git_blob": "GENERATED_AFTER_BASELINE",
       "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
       "basis": "Generated integrity record for the full candidate, excluding itself."
+    },
+    {
+      "file_path": "specifications/EXAMINATION_CONTRACT_REGISTRY.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-directed restoration of generic methodology and inert candidate contracts; no source-specific evidence or proprietary fingerprint admitted."
+    },
+    {
+      "file_path": "specifications/EXAMINATION_CONTRACT_REGISTRY.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-directed restoration of generic methodology and inert candidate contracts; no source-specific evidence or proprietary fingerprint admitted."
     }
   ],
   "previous_baseline_commit": "6696654abdc3738d15765073b5d9227ef2069987"
