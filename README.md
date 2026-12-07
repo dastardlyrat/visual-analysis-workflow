@@ -1,4 +1,4 @@
-# Visual Analysis Workflow
+# Visual Analysis Workflow - UNDER RECONSTRUCTION WIP
 
 **Preserve the work. Examine its construction. Measure what can be measured. Keep interpretation accountable to evidence.**
 
