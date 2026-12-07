@@ -40,7 +40,7 @@ The diagram is a conceptual orientation, not an executable controller.
 The research is organized into twenty examination disciplines, from visual vocabulary, grammar and artistic construction to color, tone, anatomy, mathematical measurement, technical forensics and preservation. The workflow supports manual, deterministic and interpretive branches without confusing their evidence.
 
 - [Master Examination Contract Registry](specifications/EXAMINATION_CONTRACT_REGISTRY.md): twenty candidate contracts with evidence and claim boundaries.
-- [Machine-readable contract registry](specifications/EXAMINATION_CONTRACT_REGISTRY.json): inert research data; capability and profile bindings remain outstanding.
+- [Machine-readable contract registry](specifications/EXAMINATION_CONTRACT_REGISTRY.json): inert research data; qualified callable and study-specific profile bindings remain outstanding.
 
 ## Evidence and qualification architecture
 
@@ -52,6 +52,11 @@ The research is organized into twenty examination disciplines, from visual vocab
 
 - [Capability Registry](specifications/CAPABILITY_REGISTRY.md) and [machine-readable routing map](specifications/CAPABILITY_REGISTRY.json): 11 inspected deterministic capability groups, 6 declared analytical method classes, one missing materialization adapter, and candidate routes for all twenty examination disciplines.
 - Existing source registration returns identity metadata, not the pixel payload required by spatial instruments. Composition and qualified bindings remain outstanding; no automatic dispatch is enabled.
+
+## Examination profiles
+
+- [Examination Profile Registry](specifications/EXAMINATION_PROFILE_REGISTRY.md) and [machine-readable profile matrix](specifications/EXAMINATION_PROFILE_REGISTRY.json): ten original research purposes, twenty examination disciplines and 200 proposed default obligation bindings.
+- Study-specific applicability, explicit scope exclusions, mandatory promotion and blocked-obligation retention are required. Profile choice grants no execution, publication or acceptance authority.
 
 ## Begin examining
 

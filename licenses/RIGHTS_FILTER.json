@@ -559,6 +559,18 @@
       "baseline_git_blob": "GENERATED_AFTER_BASELINE",
       "rights_disposition": "MIT_PROCEDURE",
       "basis": "Generic capability documentation and inert research registry based on existing public procedures; no proprietary artwork, corpus or fingerprint included."
+    },
+    {
+      "file_path": "specifications/EXAMINATION_PROFILE_REGISTRY.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic research methodology and inert candidate profile matrix; no protected source material or fingerprint."
+    },
+    {
+      "file_path": "specifications/EXAMINATION_PROFILE_REGISTRY.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic research methodology and inert candidate profile matrix; no protected source material or fingerprint."
     }
   ],
   "previous_baseline_commit": "6696654abdc3738d15765073b5d9227ef2069987"

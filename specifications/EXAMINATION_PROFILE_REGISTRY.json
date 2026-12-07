@@ -1,0 +1,1442 @@
+{
+  "schema_identifier": "visual-examination-profile-registry/0.1",
+  "registry_status": "PROVISIONAL_CANDIDATE",
+  "authority_effect": "NO_AUTHORITY_GRANTED",
+  "execution_state": "DISPATCH_DISABLED",
+  "source_revision": "83d7d762bd0c00a221d546f57f664fc8208c6e8b",
+  "source_workflow": "VISUAL_WORKFLOW.json",
+  "examination_registry": "EXAMINATION_CONTRACT_REGISTRY.json",
+  "capability_registry": "CAPABILITY_REGISTRY.json",
+  "evidence_contract": "EVIDENCE_CONTRACT.json",
+  "requirement_levels": [
+    "MANDATORY_REQUIREMENT",
+    "OPTIONAL_REQUIREMENT",
+    "NOT_APPLICABLE"
+  ],
+  "profile_records": [
+    {
+      "profile_identifier": "descriptive",
+      "primary_objective": "Comprehensive visual description",
+      "scope_contract": "A complete visible description within declared granularity; contextual or specialized interpretations are optional. Record visible properties and unknowns without inventing recognition.",
+      "claim_boundary": "No identification or authenticity claim.",
+      "profile_status": "PROVISIONAL_CANDIDATE",
+      "examination_bindings": [
+        {
+          "examination_identifier": "visual_lexical_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "visual_grammar",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "composition_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "anatomy_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "morphology_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "gesture_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "chromatic_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "tonal_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "surface_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "execution_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "rhythm_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "cadence_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "meter_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "perspective_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "negative_space_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "iconographic_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "narrative_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "technical_forensics",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "mathematical_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "preservation_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        }
+      ]
+    },
+    {
+      "profile_identifier": "structural",
+      "primary_objective": "Construction of represented forms",
+      "scope_contract": "Construction, assemblies and relationships of represented forms, with explicit geometry and occlusion limits.",
+      "claim_boundary": "No unique hidden structure inferred from appearance.",
+      "profile_status": "PROVISIONAL_CANDIDATE",
+      "examination_bindings": [
+        {
+          "examination_identifier": "visual_lexical_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "visual_grammar",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "composition_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "anatomy_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "morphology_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "gesture_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "chromatic_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "tonal_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "surface_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "execution_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "rhythm_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "cadence_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "meter_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "perspective_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "negative_space_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "iconographic_analysis",
+          "default_requirement": "NOT_APPLICABLE",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Outside this narrow default purpose only; reassess if the claim, scope or significant properties require it."
+        },
+        {
+          "examination_identifier": "narrative_analysis",
+          "default_requirement": "NOT_APPLICABLE",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Outside this narrow default purpose only; reassess if the claim, scope or significant properties require it."
+        },
+        {
+          "examination_identifier": "technical_forensics",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "mathematical_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "preservation_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        }
+      ]
+    },
+    {
+      "profile_identifier": "anatomical",
+      "primary_objective": "Body frame, build and articulation",
+      "scope_contract": "Visible body frame, build, landmarks, articulation, viewpoint and occlusion. Establish that the target has relevant anatomy before selecting this profile.",
+      "claim_boundary": "No body-frame inference from equipment silhouette; missing views remain limitations.",
+      "profile_status": "PROVISIONAL_CANDIDATE",
+      "examination_bindings": [
+        {
+          "examination_identifier": "visual_lexical_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "visual_grammar",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "composition_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "anatomy_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "morphology_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "gesture_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "chromatic_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "tonal_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "surface_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "execution_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "rhythm_analysis",
+          "default_requirement": "NOT_APPLICABLE",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Outside this narrow default purpose only; reassess if the claim, scope or significant properties require it."
+        },
+        {
+          "examination_identifier": "cadence_analysis",
+          "default_requirement": "NOT_APPLICABLE",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Outside this narrow default purpose only; reassess if the claim, scope or significant properties require it."
+        },
+        {
+          "examination_identifier": "meter_analysis",
+          "default_requirement": "NOT_APPLICABLE",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Outside this narrow default purpose only; reassess if the claim, scope or significant properties require it."
+        },
+        {
+          "examination_identifier": "perspective_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "negative_space_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "iconographic_analysis",
+          "default_requirement": "NOT_APPLICABLE",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Outside this narrow default purpose only; reassess if the claim, scope or significant properties require it."
+        },
+        {
+          "examination_identifier": "narrative_analysis",
+          "default_requirement": "NOT_APPLICABLE",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Outside this narrow default purpose only; reassess if the claim, scope or significant properties require it."
+        },
+        {
+          "examination_identifier": "technical_forensics",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "mathematical_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "preservation_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        }
+      ]
+    },
+    {
+      "profile_identifier": "compositional",
+      "primary_objective": "Organization of visual elements",
+      "scope_contract": "Spatial hierarchy, emphasis, relationships, arrangement and visual intervals within the declared composition.",
+      "claim_boundary": "No intended geometry or viewer response established merely by numerical resemblance.",
+      "profile_status": "PROVISIONAL_CANDIDATE",
+      "examination_bindings": [
+        {
+          "examination_identifier": "visual_lexical_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "visual_grammar",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "composition_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "anatomy_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "morphology_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "gesture_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "chromatic_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "tonal_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "surface_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "execution_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "rhythm_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "cadence_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "meter_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "perspective_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "negative_space_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "iconographic_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "narrative_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "technical_forensics",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "mathematical_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "preservation_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        }
+      ]
+    },
+    {
+      "profile_identifier": "stylistic",
+      "primary_objective": "Recurring artistic characteristics",
+      "scope_contract": "Document recurring features in admitted works; distinguish recurrence, shared subject matter, rendering medium and independently evaluated specificity.",
+      "claim_boundary": "Without a comparison population only descriptive findings are admissible; no discriminative signature or attribution.",
+      "profile_status": "PROVISIONAL_CANDIDATE",
+      "examination_bindings": [
+        {
+          "examination_identifier": "visual_lexical_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "visual_grammar",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "composition_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "anatomy_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "morphology_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "gesture_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "chromatic_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "tonal_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "surface_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "execution_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "rhythm_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "cadence_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "meter_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "perspective_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "negative_space_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "iconographic_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "narrative_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "technical_forensics",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "mathematical_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "preservation_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        }
+      ]
+    },
+    {
+      "profile_identifier": "comparative",
+      "primary_objective": "Similarities and differences",
+      "scope_contract": "Compare declared properties across admitted works, views or derivatives using common definitions and coordinate conventions where relevant. Select at least one property-specific discipline as mandatory at scope establishment.",
+      "claim_boundary": "Do not compare unmatched representations or conflate related variants with independent samples.",
+      "profile_status": "PROVISIONAL_CANDIDATE",
+      "examination_bindings": [
+        {
+          "examination_identifier": "visual_lexical_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "visual_grammar",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "composition_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "anatomy_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "morphology_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "gesture_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "chromatic_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "tonal_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "surface_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "execution_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "rhythm_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "cadence_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "meter_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "perspective_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "negative_space_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "iconographic_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "narrative_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "technical_forensics",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "mathematical_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "preservation_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        }
+      ]
+    },
+    {
+      "profile_identifier": "forensic",
+      "primary_objective": "Evidence-supported findings",
+      "scope_contract": "Answer an explicit evidence question; promote every discipline necessary to support the particular forensic claim to mandatory before examination.",
+      "claim_boundary": "Technical identity, content analysis, authenticity and rights are distinct; no unqualified forensic claim.",
+      "profile_status": "PROVISIONAL_CANDIDATE",
+      "examination_bindings": [
+        {
+          "examination_identifier": "visual_lexical_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "visual_grammar",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "composition_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "anatomy_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "morphology_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "gesture_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "chromatic_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "tonal_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "surface_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "execution_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "rhythm_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "cadence_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "meter_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "perspective_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "negative_space_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "iconographic_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "narrative_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "technical_forensics",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "mathematical_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "preservation_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        }
+      ]
+    },
+    {
+      "profile_identifier": "preservation",
+      "primary_objective": "Retention of source and significant properties",
+      "scope_contract": "Preserve exact encoded source and declared significant properties; promote all disciplines necessary for those properties. Verify recovery when required by the declared preservation contract.",
+      "claim_boundary": "Retention of a hash or a decoded raster is not recovery of the original encoded artifact.",
+      "profile_status": "PROVISIONAL_CANDIDATE",
+      "examination_bindings": [
+        {
+          "examination_identifier": "visual_lexical_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "visual_grammar",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "composition_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "anatomy_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "morphology_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "gesture_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "chromatic_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "tonal_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "surface_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "execution_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "rhythm_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "cadence_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "meter_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "perspective_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "negative_space_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "iconographic_analysis",
+          "default_requirement": "NOT_APPLICABLE",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Outside this narrow default purpose only; reassess if the claim, scope or significant properties require it."
+        },
+        {
+          "examination_identifier": "narrative_analysis",
+          "default_requirement": "NOT_APPLICABLE",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Outside this narrow default purpose only; reassess if the claim, scope or significant properties require it."
+        },
+        {
+          "examination_identifier": "technical_forensics",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "mathematical_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "preservation_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        }
+      ]
+    },
+    {
+      "profile_identifier": "reconstruction",
+      "primary_objective": "Authorized reproduction or development of a construction",
+      "scope_contract": "Construct a separate authorized derivative from declared locked and permitted properties. Promote the disciplines needed for each property and its fidelity examination.",
+      "claim_boundary": "No source replacement or unauthorized generation; aggregate similarity cannot compensate for alteration of a mandatory locked feature.",
+      "profile_status": "PROVISIONAL_CANDIDATE",
+      "examination_bindings": [
+        {
+          "examination_identifier": "visual_lexical_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "visual_grammar",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "composition_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "anatomy_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "morphology_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "gesture_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "chromatic_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "tonal_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "surface_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "execution_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "rhythm_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "cadence_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "meter_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "perspective_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "negative_space_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "iconographic_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "narrative_analysis",
+          "default_requirement": "OPTIONAL_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Additional evidence may be useful; promote if required by the specific claim or significant property."
+        },
+        {
+          "examination_identifier": "technical_forensics",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "mathematical_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "preservation_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        }
+      ]
+    },
+    {
+      "profile_identifier": "comprehensive",
+      "primary_objective": "All applicable examinations",
+      "scope_contract": "Account for every discipline at a relevant granularity. Establish applicability for each; preserve justified exclusions and blocked obligations.",
+      "claim_boundary": "All applicable examinations, not all possible operations; optional derivative creation never becomes authorized by selection.",
+      "profile_status": "PROVISIONAL_CANDIDATE",
+      "examination_bindings": [
+        {
+          "examination_identifier": "visual_lexical_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "visual_grammar",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "composition_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "anatomy_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "morphology_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "gesture_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "chromatic_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "tonal_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "surface_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "execution_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "rhythm_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "cadence_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "meter_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "perspective_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "negative_space_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "iconographic_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "narrative_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "technical_forensics",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "mathematical_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        },
+        {
+          "examination_identifier": "preservation_analysis",
+          "default_requirement": "MANDATORY_REQUIREMENT",
+          "binding_status": "APPLICABILITY_REVIEW_REQUIRED",
+          "default_reason": "Core responsibility for the declared profile objective, subject to explicit applicability review."
+        }
+      ]
+    }
+  ],
+  "global_rules": [
+    {
+      "rule_identifier": "scope_establishment",
+      "rule_statement": "Freeze declared purpose, claim class, source population, authorized effects, granularity, significant properties, and required acceptance before dispatch. Selecting a profile grants no authority."
+    },
+    {
+      "rule_identifier": "applicability_resolution",
+      "rule_statement": "Resolve every one of the twenty disciplines in the study-specific profile instance. A default NOT_APPLICABLE is a proposed scope exclusion, not a finding about a source. Every exclusion requires a source- and purpose-specific reason."
+    },
+    {
+      "rule_identifier": "mandatory_promotion",
+      "rule_statement": "Promote every discipline required by an explicit claim, a locked reconstruction property, a significant preservation property, or an independently imposed obligation. Optional does not mean omittable when a claim depends on the discipline."
+    },
+    {
+      "rule_identifier": "blocked_not_inapplicable",
+      "rule_statement": "Missing capability, view, comparison material, profile, budget or authority is not evidence of inapplicability. Retain the mandatory obligation as blocked or pending; narrow the claim only through an explicitly revised scope."
+    },
+    {
+      "rule_identifier": "scope_revision",
+      "rule_statement": "Keep original profile instance and obligation record. A revised scope is a separate attributable generation with reason and predecessor identity. No silent weakening of required examinations."
+    },
+    {
+      "rule_identifier": "capability_selection",
+      "rule_statement": "Each admitted examination selects a method from an applicable, qualified binding; a candidate route alone is not qualification. Manual alternatives must support the actual claim. Record method, evidence and remaining prerequisites."
+    },
+    {
+      "rule_identifier": "obligation_conservation",
+      "rule_statement": "Every examination has exactly one requirement disposition in a profile instance. Optional examinations retain performed, deferred, blocked or excluded disposition; nonapplicable ones retain a reason. Preserve contradictory findings."
+    },
+    {
+      "rule_identifier": "composition",
+      "rule_statement": "Combine multiple purposes by retaining the strongest applicable obligations, with mandatory taking precedence over optional. Conflicting scope or authority is not resolved by union; withhold the affected action until reviewed."
+    },
+    {
+      "rule_identifier": "acceptance_separation",
+      "rule_statement": "Execution outcome, evidentiary sufficiency, required independent review and externally governed acceptance are distinct. Mandatory blocked obligations prevent acceptance. Research may deliver unresolved findings with disclosed limitations."
+    },
+    {
+      "rule_identifier": "no_implicit_generation",
+      "rule_statement": "Neither comprehensive nor reconstruction profile permits source modification, external provider invocation, publication or derivative production without separately established authority."
+    }
+  ],
+  "stage_obligation_overlays": [
+    {
+      "stage_identifier": "reference_comparison",
+      "profile_rules": [
+        {
+          "profile_identifiers": [
+            "comparative"
+          ],
+          "disposition": "MANDATORY_FOR_DECLARED_COMPARISON"
+        },
+        {
+          "profile_identifiers": [
+            "stylistic"
+          ],
+          "disposition": "MANDATORY_FOR_DISCRIMINATIVE_OR_COMPARATIVE_STYLE_CLAIM"
+        }
+      ],
+      "boundary": "No reference material means comparison is blocked, not successfully omitted. Descriptive style findings may be retained separately."
+    },
+    {
+      "stage_identifier": "fingerprint_assembly",
+      "profile_rules": [
+        {
+          "profile_identifiers": [
+            "stylistic",
+            "comprehensive"
+          ],
+          "disposition": "CONDITIONAL_ON_DECLARED_FINGERPRINT_DELIVERABLE"
+        }
+      ],
+      "boundary": "No profile selects proprietary release. Descriptive fingerprints and discriminative claims require different evidence."
+    },
+    {
+      "stage_identifier": "preservation_packaging",
+      "profile_rules": [
+        {
+          "profile_identifiers": [
+            "preservation"
+          ],
+          "disposition": "MANDATORY_FOR_DECLARED_PRESERVATION_DELIVERABLE"
+        }
+      ],
+      "boundary": "Preserving original source is a cross-profile obligation; a preservation package has additional declared requirements."
+    },
+    {
+      "stage_identifier": "controlled_reconstruction",
+      "profile_rules": [
+        {
+          "profile_identifiers": [
+            "reconstruction"
+          ],
+          "disposition": "MANDATORY_ONLY_FOR_SEPARATELY_AUTHORIZED_DERIVATIVE_DELIVERABLE"
+        }
+      ],
+      "boundary": "Withhold execution without explicit generation authority and constraints; no substitution for source."
+    },
+    {
+      "stage_identifier": "fidelity_examination",
+      "profile_rules": [
+        {
+          "profile_identifiers": [
+            "reconstruction"
+          ],
+          "disposition": "MANDATORY_FOR_PRODUCED_DERIVATIVE"
+        }
+      ],
+      "boundary": "Check locked properties individually; unavailable required evidence prevents acceptance."
+    },
+    {
+      "stage_identifier": "independent_qualification",
+      "profile_rules": [
+        {
+          "profile_identifiers": [
+            "descriptive",
+            "structural",
+            "anatomical",
+            "compositional",
+            "stylistic",
+            "comparative",
+            "forensic",
+            "preservation",
+            "reconstruction",
+            "comprehensive"
+          ],
+          "disposition": "REVIEW_OBLIGATIONS_REQUIRED_FOR_ACCEPTANCE"
+        }
+      ],
+      "boundary": "Independence remains external; this registry grants no acceptance authority."
+    }
+  ],
+  "study_instance_status": "NOT_IMPLEMENTED",
+  "qualification_status": "STATIC_COVERAGE_CHECKS_ONLY"
+}
