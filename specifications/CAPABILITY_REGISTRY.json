@@ -316,6 +316,18 @@
       "qualification_reference": {
         "state_marker": "HISTORICAL_GROUP_RESULTS_ONLY",
         "group_identifier": "spatial_instruments_32_tests"
+      },
+      "managed_identity_adapter": {
+        "module_path": "instruments/managed-color-identity/managed_color_identity.py",
+        "entrypoints": [
+          "execute_managed_color",
+          "verify_managed_raster"
+        ],
+        "sha256": "5e575b33c3ae86fb53d60ef65f93680fccb5f69da3037f1c7ab411a200571296",
+        "qualification_reference": "instruments/managed-color-identity/QUALIFICATION.json",
+        "qualification_state": "LOCAL_SYNTHETIC_TESTS_PASSED",
+        "binding_state": "BINDING_NOT_QUALIFIED",
+        "scope": "Embedded RGB/RGBA ICC source and explicit target; separate managed domain; no general color accuracy qualification."
       }
     },
     {
@@ -846,7 +858,8 @@
     {
       "blocker_identifier": "derivative_identity_gap",
       "blocked_capability_reference": "color_representation_conversion",
-      "reason_text": "Managed-color conversion returns a derivative payload and plain digest. It requires a separate representation identity/method contract; do not reuse the stored-order decoder descriptor."
+      "reason_text": "Separate managed-color identity adapter implemented and locally tested on synthetic sRGB-to-sRGB fixture; independent representation/consumer binding and broader color qualification remain outstanding.",
+      "resolution_state": "LOCAL_IMPLEMENTATION_TESTED_BINDING_PENDING"
     },
     {
       "blocker_identifier": "semantic_mask_gap",

@@ -53,6 +53,8 @@ The research is organized into twenty examination disciplines, from visual vocab
 - [Capability Registry](specifications/CAPABILITY_REGISTRY.md) and [machine-readable routing map](specifications/CAPABILITY_REGISTRY.json): 12 deterministic capability groups, including the new raster materialization adapter, and 6 declared analytical method classes, and candidate routes for all twenty examination disciplines.
 - The [raster materialization adapter](instruments/raster-materialization/README.md) now bridges registration metadata to verified pixel payloads. Fresh local synthetic testing: 22 adapter and 5 composition tests passed per Python mode. Scoped controller bindings and independent acceptance remain outstanding; automatic dispatch is disabled.
 
+- [Managed-color identity adapter](instruments/managed-color-identity/README.md): separate identity domain for explicitly transformed pixels; 12/12 local synthetic tests per Python mode. Stored-raster identity remains distinct.
+
 ## Examination profiles
 
 - [Examination Profile Registry](specifications/EXAMINATION_PROFILE_REGISTRY.md) and [machine-readable profile matrix](specifications/EXAMINATION_PROFILE_REGISTRY.json): ten original research purposes, twenty examination disciplines and 200 proposed default obligation bindings.

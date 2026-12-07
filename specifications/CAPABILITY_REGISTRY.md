@@ -118,3 +118,7 @@ References: [operational workflow](VISUAL_WORKFLOW.md), [programming profile](..
 ## Materialization adapter — subsequent development
 
 The historical gap described above now has a [separate implementation](../instruments/raster-materialization/README.md). Fresh local synthetic testing passed 22 adapter tests and five actual instrument-composition tests in ordinary and optimized Python. The JSON registry now records the implementation; its controller binding is still not qualified. The preceding inventory and diagrams describe their earlier pinned source-inspection baseline. Existing instruments remain unchanged.
+
+## Managed-color identity — subsequent development
+
+The [managed-color identity adapter](../instruments/managed-color-identity/README.md) establishes a separate descriptor-bound identity for transformed pixels. It composes the existing materialization and color converter and refuses cross-domain digest substitution. Local synthetic tests passed 12/12 in both Python modes. Only same-profile sRGB transformation is exercised by the positive fixture. No controller binding or independent acceptance is qualified.

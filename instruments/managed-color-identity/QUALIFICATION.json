@@ -1,0 +1,69 @@
+{
+  "schema_identifier": "visual-managed-color-qualification/0.1",
+  "qualification_state": "LOCAL_SYNTHETIC_TESTS_PASSED",
+  "authority_effect": "NO_AUTHORITY_GRANTED",
+  "baseline_commit": "96834bce226f9e51447876dec4899416ca1ca776",
+  "environment": {
+    "python_version": "3.13.5",
+    "pillow_version": "12.3.0",
+    "littlecms_version": "2.19"
+  },
+  "dependency_records": [
+    {
+      "path": "instruments/spatial-analysis/color_representation.py",
+      "git_blob": "3bd0c497f5d2942827285bbd888ecfa44c9e3b3c",
+      "sha256": "98ba29d19c1d9b2378e1a05618904ab905f91e9d563b965546638aab75a07e32"
+    },
+    {
+      "path": "instruments/spatial-analysis/coordinate_registry.py",
+      "git_blob": "3d94f9b76b45376f2e64462a1c10f4ce4ae655ef",
+      "sha256": "2f647cb5bad01bc9432ca09840324da3b943b89c3b58dc8f18c0bf2c9009a73c"
+    },
+    {
+      "path": "instruments/spatial-analysis/raster_measurements.py",
+      "git_blob": "920af22ecf80f097a2d0eb2724c5b2bf16843b53",
+      "sha256": "9e4d53c325030ffee303771b32ba2d9a5ebe0b03d9796455b1053d853a162388"
+    },
+    {
+      "path": "instruments/source-registration/source_registration.py",
+      "git_blob": "f61f6d20e7e9370caeb2a7f4052b7700b8ec940c",
+      "sha256": "a4ac953562da25b5635f5bd2b6d1494cb5fc421af694a0d4504f49c695c1faaa"
+    },
+    {
+      "path": "instruments/raster-materialization/raster_materialization.py",
+      "git_blob": "5b28fcd4957ba3b8b236966c222c87b4a63b2be3",
+      "sha256": "616ff24cc1add658e1940c2eebb824cf12c40c97fe7529941718c9118d5182c4"
+    }
+  ],
+  "tested_files": [
+    {
+      "filename": "managed_color_identity.py",
+      "sha256": "5e575b33c3ae86fb53d60ef65f93680fccb5f69da3037f1c7ab411a200571296",
+      "git_blob": "0f6c3561bf737b3ce15704d2472738b0956773c4",
+      "inspected_identifier_count": 52,
+      "short_identifier_count": 0
+    },
+    {
+      "filename": "test_managed_color.py",
+      "sha256": "b83c4023b0dd46349b7f9ab84f3a6da5d353e77b31fc09db4975241c51fd593b",
+      "git_blob": "41e9c29b983ffff98c2a945dd266324ed27eeae6",
+      "inspected_identifier_count": 50,
+      "short_identifier_count": 0
+    }
+  ],
+  "ordinary_passed": 12,
+  "optimized_passed": 12,
+  "test_count_per_mode": 12,
+  "scope": "Synthetic PNG with generated sRGB profile and sRGB target; actual pinned registration, materialization and color conversion modules; negative controls use mock injection or altered inputs.",
+  "limitations": [
+    "Same-profile sRGB fixture does not qualify general RGB ICC conversion or numerical color accuracy.",
+    "Expected digests do not establish authorization, custody or authenticity.",
+    "The managed verifier verifies identity against a supplied digest, not actual conversion provenance; trusted adapter execution and external evidence remain required.",
+    "A consumer must retain the identity domain; equal bytes cannot prove which representation produced them.",
+    "Native binary build identity, malicious profile/image parsing, independent resource containment and mutation-harness qualification are outstanding.",
+    "Existing instrument suites were not rerun in this tranche.",
+    "Naming scan covers stored names, arguments and function/class names; semantic readability and other identifier classes require review."
+  ],
+  "dispatch_state": "DISPATCH_DISABLED",
+  "acceptance_state": "NOT_EVALUATED"
+}
