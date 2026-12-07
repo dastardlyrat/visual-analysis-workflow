@@ -77,6 +77,10 @@ The research is organized into twenty examination disciplines, from visual vocab
 - [Obligation conservation adapter](controllers/obligation-conservation/README.md): derive the complete twenty-discipline population from the pinned profile matrix and candidate scope; refuse omissions, duplicates, stale scope and mandatory downgrades. 24/24 local synthetic tests per Python mode.
 - Scope approval, exclusion evidence, predecessor continuity, stage obligations and planning-controller integration remain outstanding. No execution or acceptance authority is granted.
 
+## Scoped receipt-reference resolution
+
+- [Receipt-reference resolver](controllers/receipt-resolution/README.md): exact catalog membership, context binding, receipt and evidence byte verification; 16/16 local synthetic tests in each Python mode. External trust, factual admission and planner integration remain unverified. No dispatch or acceptance.
+
 ## Begin examining
 
 - [Operational specification](specifications/VISUAL_WORKFLOW.md) and [structured representation](specifications/VISUAL_WORKFLOW.json)

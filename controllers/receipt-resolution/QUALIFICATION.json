@@ -1,0 +1,35 @@
+{
+  "schema_identifier": "visual-receipt-resolution-qualification/0.1",
+  "qualification_state": "LOCAL_SYNTHETIC_TESTS_PASSED",
+  "baseline_commit": "7e9a655e34eede79bc9da19b3d4945bcd71d3108",
+  "environment": {
+    "python_version": "3.13.5",
+    "dependencies": "PYTHON_STANDARD_LIBRARY"
+  },
+  "tested_files": [
+    {
+      "filename": "receipt_resolution.py",
+      "sha256": "4a7b01b9f59bd9567f9f4862174c09f1e4d5d1f2b8e4c46f29422a12e6fef846",
+      "git_blob": "eca559eae1cacff5ba39011ed6c6bf883007b255"
+    },
+    {
+      "filename": "test_receipt_resolution.py",
+      "sha256": "13650a4d73737725e32389dda51f17c54ec79822f36fed0c3f0add4fe081b6be",
+      "git_blob": "57994deb3d71b01c247f79585ed61cc5ea8dc474"
+    }
+  ],
+  "ordinary_passed": 16,
+  "optimized_passed": 16,
+  "test_count_per_mode": 16,
+  "scope": "Synthetic scoped receipt catalog and exact evidence payloads; no live evidence admission or independent trust verification.",
+  "limitations": [
+    "Catalog and expected digest supplied by caller; independent trust boundary not implemented.",
+    "Byte correspondence does not establish producer identity, method qualification, evidence truth, freshness or authority.",
+    "No reconciliation across multiple method bindings or completeness against study obligations.",
+    "No integration with existing schema receipt identifiers or planner facts; no dispatch.",
+    "No full regression, comprehensive naming scan, mutation harness or enforced resource containment."
+  ],
+  "authority_effect": "NO_AUTHORITY_GRANTED",
+  "dispatch_state": "DISPATCH_DISABLED",
+  "acceptance_state": "NOT_EVALUATED"
+}

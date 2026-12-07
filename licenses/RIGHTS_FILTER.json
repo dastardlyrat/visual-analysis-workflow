@@ -721,6 +721,30 @@
       "baseline_git_blob": "GENERATED_AFTER_BASELINE",
       "rights_disposition": "MIT_PROCEDURE",
       "basis": "Generic obligation population adapter, synthetic tests and qualification documentation; no proprietary corpus or fingerprint."
+    },
+    {
+      "file_path": "controllers/receipt-resolution/receipt_resolution.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic receipt-reference checker, synthetic tests and qualification documentation; no proprietary material."
+    },
+    {
+      "file_path": "controllers/receipt-resolution/test_receipt_resolution.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic receipt-reference checker, synthetic tests and qualification documentation; no proprietary material."
+    },
+    {
+      "file_path": "controllers/receipt-resolution/README.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic receipt-reference checker, synthetic tests and qualification documentation; no proprietary material."
+    },
+    {
+      "file_path": "controllers/receipt-resolution/QUALIFICATION.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic receipt-reference checker, synthetic tests and qualification documentation; no proprietary material."
     }
   ],
   "previous_baseline_commit": "6696654abdc3738d15765073b5d9227ef2069987"

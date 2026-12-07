@@ -129,3 +129,7 @@ The [synthetic fixture](../fixtures/evidence-contract/synthetic-grid.pgm) is a t
 The schema and example are candidate representations. Required future checks include schema validation with duplicate-key rejection, reference resolution, lineage cycle detection, digest/byte correspondence, region bounds, method admissibility, contradictory evidence, independence, obligation conservation and explicit resource bounds. Structural conformance alone cannot establish these semantics. See the [fixture qualification notes](../fixtures/evidence-contract/README.md) for scoped construction checks and proposed negative cases.
 
 No runtime evidence validator, receipt resolver, instrument adapter, controller or independent acceptance was implemented or exercised by this specification. The next tranche is capability and profile binding, followed by qualification of each executable component and its verification harness.
+
+## Subsequent receipt-reference implementation
+
+The [scoped receipt-reference resolver](../controllers/receipt-resolution/README.md) checks exact catalog membership, scope, operation, method binding, receipt bytes and evidence bytes. Local synthetic tests passed 16/16 in both Python modes. Independent trust, semantic admission, receipt-ID mapping and planner integration remain outstanding; the original evidence JSON contract is unchanged.
