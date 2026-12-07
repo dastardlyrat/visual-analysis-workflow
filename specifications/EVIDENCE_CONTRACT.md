@@ -137,3 +137,7 @@ The [scoped receipt-reference resolver](../controllers/receipt-resolution/README
 ## Subsequent signed-review decision boundary
 
 The [signed-review verifier](../controllers/fact-admission/README.md) checks an exact externally pinned grant, epoch, receipt, evidence and Ed25519 signature. Twenty synthetic tests passed in each Python mode. External custody, independence, receipt-catalog integration and actual fact admission remain separate hardwalls. The evidence JSON contract remains unchanged.
+
+## Subsequent contradiction reconciliation
+
+The [review reconciliation component](../controllers/contradiction-reconciliation/README.md) conserves a digest-pinned review population, re-verifies signed envelopes with the original signed-review verifier, and retains conflicting, withheld, missing and refused decisions. Thirty-one synthetic tests passed per Python mode. It does not establish trust, fact admission or authority; actual independent population custody and cross-method equivalence remain separate hardwalls. The original evidence JSON contract remains unchanged.

@@ -769,6 +769,30 @@
       "baseline_git_blob": "GENERATED_AFTER_BASELINE",
       "rights_disposition": "MIT_PROCEDURE",
       "basis": "Generic signed-review verifier, synthetic tests and documentation; no keys, proprietary source or third-party library bundled."
+    },
+    {
+      "file_path": "controllers/contradiction-reconciliation/contradiction_reconciliation.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic review reconciliation procedure, synthetic tests and qualification documentation; no proprietary evidence, keys or third-party library bundled."
+    },
+    {
+      "file_path": "controllers/contradiction-reconciliation/test_contradiction_reconciliation.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic review reconciliation procedure, synthetic tests and qualification documentation; no proprietary evidence, keys or third-party library bundled."
+    },
+    {
+      "file_path": "controllers/contradiction-reconciliation/README.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic review reconciliation procedure, synthetic tests and qualification documentation; no proprietary evidence, keys or third-party library bundled."
+    },
+    {
+      "file_path": "controllers/contradiction-reconciliation/QUALIFICATION.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic review reconciliation procedure, synthetic tests and qualification documentation; no proprietary evidence, keys or third-party library bundled."
     }
   ],
   "previous_baseline_commit": "6696654abdc3738d15765073b5d9227ef2069987"

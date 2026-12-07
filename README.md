@@ -85,6 +85,10 @@ The research is organized into twenty examination disciplines, from visual vocab
 
 - [Signed-review verification](controllers/fact-admission/README.md): scoped Ed25519 reviewer decisions against an externally pinned grant and epoch. Twenty synthetic tests passed per Python mode. Actual independent grant custody, evidence truth, receipt-catalog integration and fact admission remain outstanding; no dispatch or acceptance.
 
+## Contradiction reconciliation
+
+- [Contradiction reconciliation](controllers/contradiction-reconciliation/README.md): exact review-population accounting, unchanged Ed25519 verifier composition, missing/withheld/contradictory decision retention, and no majority override. 31/31 synthetic tests per Python mode. External trust custody and actual fact admission remain outstanding; dispatch disabled.
+
 ## Begin examining
 
 - [Operational specification](specifications/VISUAL_WORKFLOW.md) and [structured representation](specifications/VISUAL_WORKFLOW.json)

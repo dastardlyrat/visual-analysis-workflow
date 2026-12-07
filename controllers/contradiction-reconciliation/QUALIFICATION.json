@@ -1,0 +1,45 @@
+{
+  "schema_identifier": "visual-contradiction-reconciliation-qualification/0.1",
+  "baseline_commit": "05c3b00b988ecf1d9547f6848585052894517688",
+  "qualification_state": "LOCAL_SYNTHETIC_TESTS_PASSED",
+  "environment": {
+    "python_version": "3.13.5",
+    "cryptography_version": "46.0.4",
+    "dependency_acquisition": "PINNED_REMOTE_SOURCE_TRANSCRIPTION_VERIFIED_BY_SHA256_AND_GIT_BLOB"
+  },
+  "tested_files": [
+    {
+      "filename": "contradiction_reconciliation.py",
+      "sha256": "409c311a9f51bcfb7f68ebbc96b10257091d3820d191aa45a45301b0903880cc",
+      "git_blob": "04367ad4ba62dfa5446d62006da86ba76f55507d",
+      "byte_length": 11824
+    },
+    {
+      "filename": "test_contradiction_reconciliation.py",
+      "sha256": "44564bb5e2f277520aad664579c36ea51f40a4ae944732676ff0c49a9cfae7f4",
+      "git_blob": "6e676e96ad54c8b5e3f13f31cb0e9ee095839700",
+      "byte_length": 12814
+    }
+  ],
+  "dependency_records": [
+    {
+      "path": "controllers/fact-admission/fact_admission.py",
+      "git_blob": "fca8443ce2c5e9383fef0f6dfd2557633721958f",
+      "sha256": "1d39969c6d4aba2102d5326b967323e7f9b09d41f1acbe4065b0933ead986fcd"
+    }
+  ],
+  "ordinary_passed": 31,
+  "optimized_passed": 31,
+  "test_count_per_mode": 31,
+  "scope": "Synthetic population manifests and actual Ed25519-signed review envelopes against the unchanged pinned signed-review verifier; no real trust or admission.",
+  "limitations": [
+    "Manifest and expected epoch/digests are externally supplied; actual population completeness, trust custody, independence and semantic correctness are not established.",
+    "Only same scope, operation, method and technical fact reconciliation is supported; cross-method equivalence requires separate admission.",
+    "Duplicate names or keys are flagged; unique names or keys do not establish independent entities.",
+    "No receipt-catalog integration, durable revocation/epoch/replay persistence, planner fact emission, or authority grant.",
+    "No simultaneous full regression, comprehensive naming scan, enforced resource isolation or independently qualified harness."
+  ],
+  "dispatch_state": "DISPATCH_DISABLED",
+  "authority_effect": "NO_AUTHORITY_GRANTED",
+  "acceptance_state": "NOT_EVALUATED"
+}
