@@ -697,6 +697,30 @@
       "baseline_git_blob": "GENERATED_AFTER_BASELINE",
       "rights_disposition": "MIT_PROCEDURE",
       "basis": "Generic planning-only controller, synthetic tests and qualification notes; no proprietary source or fingerprint."
+    },
+    {
+      "file_path": "controllers/obligation-conservation/obligation_conservation.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic obligation population adapter, synthetic tests and qualification documentation; no proprietary corpus or fingerprint."
+    },
+    {
+      "file_path": "controllers/obligation-conservation/test_obligation_conservation.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic obligation population adapter, synthetic tests and qualification documentation; no proprietary corpus or fingerprint."
+    },
+    {
+      "file_path": "controllers/obligation-conservation/README.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic obligation population adapter, synthetic tests and qualification documentation; no proprietary corpus or fingerprint."
+    },
+    {
+      "file_path": "controllers/obligation-conservation/QUALIFICATION.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic obligation population adapter, synthetic tests and qualification documentation; no proprietary corpus or fingerprint."
     }
   ],
   "previous_baseline_commit": "6696654abdc3738d15765073b5d9227ef2069987"

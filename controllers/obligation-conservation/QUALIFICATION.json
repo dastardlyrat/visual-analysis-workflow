@@ -1,0 +1,44 @@
+{
+  "schema_identifier": "visual-obligation-conservation-qualification/0.1",
+  "qualification_state": "LOCAL_SYNTHETIC_TESTS_PASSED",
+  "authority_effect": "NO_AUTHORITY_GRANTED",
+  "baseline_commit": "f100f6052845e71bdec8a0b2c319cdb7d1736997",
+  "environment": {
+    "python_version": "3.13.5",
+    "dependencies": "PYTHON_STANDARD_LIBRARY"
+  },
+  "tested_files": [
+    {
+      "filename": "obligation_conservation.py",
+      "sha256": "6f3ccf5f972d4313ceda85e798e3355427d5ffe3a7641729a30db2503a854b7a",
+      "git_blob": "dba6d9310d812fc5515f90bbf81292bc5883b753"
+    },
+    {
+      "filename": "test_obligation_conservation.py",
+      "sha256": "3a695789e788c4f5a7feb868d62b82caa26ae713840f823c459896e70991bb6a",
+      "git_blob": "23ef7d87ee1dfd509918d2cc49524c5bb95692e0"
+    }
+  ],
+  "ordinary_passed": 24,
+  "optimized_passed": 24,
+  "test_count_per_mode": 24,
+  "profile_projection": {
+    "profile_count": 10,
+    "discipline_count": 20,
+    "bindings_compared": 200,
+    "baseline_registry_sha256": "b70936a5c39ede628d98323484c13418281c4a63974ffc4db50869a3eb950fd3",
+    "status": "EXACT_BINDING_MATRIX_CORRESPONDENCE",
+    "full_registry_runtime_status": "NOT_EXECUTED"
+  },
+  "limitations": [
+    "The tests execute a reduced projection of all 200 exact binding values, not the full registry document. Initial preservation-row transcription corrected against remote matrix and both suites rerun.",
+    "Expected digests, source population, purpose, predecessor, exclusion evidence and approval references are caller supplied; no authority or evidence resolution.",
+    "Conservation covers exactly twenty discipline obligations for one declared study generation, not stage obligations, region-level expansion or planner-input integration.",
+    "Mandatory exclusion is refused in this conservative profile, even when a source-specific exclusion might be justified under separately reviewed scope revision.",
+    "Default exclusion is retained as optional without explicit exclusion evidence references. Syntactically valid references do not establish applicability.",
+    "Stable identifiers are derived from caller study identity and examination name; actual revision chain, cross-study identity uniqueness and preservation of prior generations are not verified.",
+    "No satisfaction/acceptance admitted; no instrument dispatch. No full naming scan, hostile-input containment, independent harness or full regression."
+  ],
+  "dispatch_state": "DISPATCH_DISABLED",
+  "acceptance_state": "NOT_EVALUATED"
+}

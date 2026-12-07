@@ -72,6 +72,11 @@ The research is organized into twenty examination disciplines, from visual vocab
 - [Planning-only controller](controllers/planning/README.md): bounded, digest-bound evaluation of declared prerequisite groups against operation-scoped caller assertions. 20/20 synthetic tests in ordinary and optimized Python. No receipt resolution, automatic dispatch or acceptance.
 - Submitted obligations are retained; complete study-profile conservation and independently admitted evidence remain outstanding.
 
+## Study-instance obligation conservation
+
+- [Obligation conservation adapter](controllers/obligation-conservation/README.md): derive the complete twenty-discipline population from the pinned profile matrix and candidate scope; refuse omissions, duplicates, stale scope and mandatory downgrades. 24/24 local synthetic tests per Python mode.
+- Scope approval, exclusion evidence, predecessor continuity, stage obligations and planning-controller integration remain outstanding. No execution or acceptance authority is granted.
+
 ## Begin examining
 
 - [Operational specification](specifications/VISUAL_WORKFLOW.md) and [structured representation](specifications/VISUAL_WORKFLOW.json)

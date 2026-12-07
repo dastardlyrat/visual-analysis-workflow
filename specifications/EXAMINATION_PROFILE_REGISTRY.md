@@ -211,3 +211,7 @@ These are illustrative candidate scenarios, not tested workflow executions.
 Construction checked the ten original profile identifiers and twenty original examination identifiers; every profile contains exactly twenty unique bindings and every discipline resolves to an existing capability-route record. All six stage overlays resolve to original stage identifiers. The registry contains no qualified callable binding, resource budget, executable instance evaluator or independent acceptance mechanism.
 
 The [Capability Registry](CAPABILITY_REGISTRY.md) and [Evidence Contract](EVIDENCE_CONTRACT.md) remain separate. Next: define dependency resolution, instance conservation, candidate routes and scoped hardwall propagation. Only then qualify adapters, controller, verification harness and adversarial controls.
+
+## Subsequent implementation — discipline obligation conservation
+
+The [obligation conservation adapter](../controllers/obligation-conservation/README.md) implements an exact twenty-discipline membership check, strongest-default composition, explicit promotions, and stable candidate obligation identities. Local synthetic tests passed 24/24 per Python mode against a projection verified against all 200 binding values. The candidate is intentionally stricter about mandatory exclusion than the conceptual profile: all mandatory exclusion requests are withheld pending separately reviewed scope revision. Scope evidence, stage obligations, predecessor continuity and planner integration are not qualified. The original JSON registry remains unchanged.
