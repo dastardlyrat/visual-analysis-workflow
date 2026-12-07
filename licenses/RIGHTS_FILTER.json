@@ -511,6 +511,42 @@
       "baseline_git_blob": "GENERATED_AFTER_BASELINE",
       "rights_disposition": "MIT_PROCEDURE",
       "basis": "Owner-directed restoration of generic methodology and inert candidate contracts; no source-specific evidence or proprietary fingerprint admitted."
+    },
+    {
+      "file_path": "specifications/EVIDENCE_CONTRACT.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic candidate evidence contracts and newly constructed synthetic procedural fixtures; no protected source or proprietary fingerprint included."
+    },
+    {
+      "file_path": "specifications/EVIDENCE_CONTRACT.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic candidate evidence contracts and newly constructed synthetic procedural fixtures; no protected source or proprietary fingerprint included."
+    },
+    {
+      "file_path": "specifications/EVIDENCE_RECORD_SCHEMA.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic candidate evidence contracts and newly constructed synthetic procedural fixtures; no protected source or proprietary fingerprint included."
+    },
+    {
+      "file_path": "fixtures/evidence-contract/README.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic candidate evidence contracts and newly constructed synthetic procedural fixtures; no protected source or proprietary fingerprint included."
+    },
+    {
+      "file_path": "fixtures/evidence-contract/synthetic-grid.pgm",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic candidate evidence contracts and newly constructed synthetic procedural fixtures; no protected source or proprietary fingerprint included."
+    },
+    {
+      "file_path": "fixtures/evidence-contract/evidence-bundle.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic candidate evidence contracts and newly constructed synthetic procedural fixtures; no protected source or proprietary fingerprint included."
     }
   ],
   "previous_baseline_commit": "6696654abdc3738d15765073b5d9227ef2069987"

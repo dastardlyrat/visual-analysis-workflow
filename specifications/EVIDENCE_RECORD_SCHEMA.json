@@ -1,0 +1,1166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/dastardlyrat/visual-analysis-workflow/specifications/EVIDENCE_RECORD_SCHEMA.json",
+  "title": "Visual evidence bundle — proposed structural schema",
+  "description": "Candidate representation only. Structural conformance is not evidentiary truth, authority, acceptance, or semantic qualification. See EVIDENCE_CONTRACT.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_identifier",
+    "bundle_identifier",
+    "scope_mode",
+    "authority_effect",
+    "source_records",
+    "representation_records",
+    "coordinate_frame_records",
+    "region_records",
+    "method_records",
+    "evidence_records",
+    "finding_records",
+    "review_records",
+    "obligation_records",
+    "acceptance_state"
+  ],
+  "properties": {
+    "schema_identifier": {
+      "const": "visual-evidence-bundle/0.1"
+    },
+    "bundle_identifier": {
+      "type": "string",
+      "minLength": 5,
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+    },
+    "scope_mode": {
+      "type": "string",
+      "enum": [
+        "RESEARCH_CANDIDATE",
+        "SYNTHETIC_SIMULATION_FIXTURE"
+      ]
+    },
+    "authority_effect": {
+      "const": "NO_AUTHORITY_GRANTED"
+    },
+    "source_records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source_record"
+      }
+    },
+    "representation_records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/representation_record"
+      }
+    },
+    "coordinate_frame_records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/coordinate_frame_record"
+      }
+    },
+    "region_records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/region_record"
+      }
+    },
+    "method_records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/method_record"
+      }
+    },
+    "evidence_records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/evidence_record"
+      }
+    },
+    "finding_records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/finding_record"
+      }
+    },
+    "review_records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/review_record"
+      }
+    },
+    "obligation_records": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/obligation_record"
+      }
+    },
+    "acceptance_state": {
+      "type": "string",
+      "enum": [
+        "ACCEPTANCE_NOT_ASSESSED",
+        "ACCEPTANCE_WITHHELD"
+      ]
+    }
+  },
+  "$defs": {
+    "source_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_identifier",
+        "encoded_digest",
+        "encoded_byte_count",
+        "format_label",
+        "custody_state",
+        "registration_receipt",
+        "rights_reference"
+      ],
+      "properties": {
+        "source_identifier": {
+          "type": "string",
+          "minLength": 5,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+        },
+        "encoded_digest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "encoded_byte_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "format_label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "custody_state": {
+          "type": "string",
+          "enum": [
+            "AVAILABLE",
+            "UNKNOWN",
+            "BLOCKED",
+            "INTEGRITY_FAILURE"
+          ]
+        },
+        "registration_receipt": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state_marker",
+                "receipt_identifier"
+              ],
+              "properties": {
+                "state_marker": {
+                  "type": "string",
+                  "enum": [
+                    "OBSERVED_VALUE"
+                  ]
+                },
+                "receipt_identifier": {
+                  "type": "string",
+                  "minLength": 5,
+                  "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state_marker",
+                "reason_text"
+              ],
+              "properties": {
+                "state_marker": {
+                  "type": "string",
+                  "enum": [
+                    "UNKNOWN"
+                  ]
+                },
+                "reason_text": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          ]
+        },
+        "rights_reference": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state_marker",
+                "authority_reference"
+              ],
+              "properties": {
+                "state_marker": {
+                  "type": "string",
+                  "enum": [
+                    "OBSERVED_VALUE"
+                  ]
+                },
+                "authority_reference": {
+                  "type": "string",
+                  "minLength": 5,
+                  "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state_marker",
+                "reason_text"
+              ],
+              "properties": {
+                "state_marker": {
+                  "type": "string",
+                  "enum": [
+                    "BLOCKED"
+                  ]
+                },
+                "reason_text": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "representation_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "representation_identifier",
+        "source_identifier",
+        "payload_digest",
+        "payload_byte_count",
+        "representation_kind",
+        "parent_representation",
+        "method_identifier",
+        "representation_descriptor"
+      ],
+      "properties": {
+        "representation_identifier": {
+          "type": "string",
+          "minLength": 5,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+        },
+        "source_identifier": {
+          "type": "string",
+          "minLength": 5,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+        },
+        "payload_digest": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "payload_byte_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "representation_kind": {
+          "type": "string",
+          "enum": [
+            "ENCODED_SOURCE",
+            "STORED_RASTER",
+            "DISPLAY_RASTER",
+            "COLOR_MANAGED_RASTER",
+            "DERIVED_RASTER",
+            "ANALYTICAL_MASK",
+            "ANALYST_ANNOTATION"
+          ]
+        },
+        "parent_representation": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state_marker"
+              ],
+              "properties": {
+                "state_marker": {
+                  "type": "string",
+                  "enum": [
+                    "SOURCE_ROOT"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state_marker",
+                "representation_identifier"
+              ],
+              "properties": {
+                "state_marker": {
+                  "type": "string",
+                  "enum": [
+                    "OBSERVED_VALUE"
+                  ]
+                },
+                "representation_identifier": {
+                  "type": "string",
+                  "minLength": 5,
+                  "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+                }
+              }
+            }
+          ]
+        },
+        "method_identifier": {
+          "type": "string",
+          "minLength": 5,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+        },
+        "representation_descriptor": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "coordinate_frame_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "frame_identifier",
+        "representation_identifier",
+        "width_pixels",
+        "height_pixels",
+        "origin_convention",
+        "axis_convention",
+        "coordinate_convention",
+        "mapping_to_parent"
+      ],
+      "properties": {
+        "frame_identifier": {
+          "type": "string",
+          "minLength": 5,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+        },
+        "representation_identifier": {
+          "type": "string",
+          "minLength": 5,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+        },
+        "width_pixels": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height_pixels": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "origin_convention": {
+          "type": "string",
+          "enum": [
+            "TOP_LEFT"
+          ]
+        },
+        "axis_convention": {
+          "type": "string",
+          "enum": [
+            "RIGHTWARD_DOWNWARD"
+          ]
+        },
+        "coordinate_convention": {
+          "type": "string",
+          "enum": [
+            "PIXEL_INDEX_HALF_OPEN_BOXES"
+          ]
+        },
+        "mapping_to_parent": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state_marker",
+                "mapping_evidence_identifier"
+              ],
+              "properties": {
+                "state_marker": {
+                  "type": "string",
+                  "enum": [
+                    "OBSERVED_VALUE"
+                  ]
+                },
+                "mapping_evidence_identifier": {
+                  "type": "string",
+                  "minLength": 5,
+                  "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state_marker",
+                "reason_text"
+              ],
+              "properties": {
+                "state_marker": {
+                  "type": "string",
+                  "enum": [
+                    "UNKNOWN"
+                  ]
+                },
+                "reason_text": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "region_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "region_identifier",
+        "frame_identifier",
+        "minimum_horizontal",
+        "minimum_vertical",
+        "maximum_horizontal",
+        "maximum_vertical",
+        "region_origin",
+        "region_description"
+      ],
+      "properties": {
+        "region_identifier": {
+          "type": "string",
+          "minLength": 5,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+        },
+        "frame_identifier": {
+          "type": "string",
+          "minLength": 5,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+        },
+        "minimum_horizontal": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "minimum_vertical": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "maximum_horizontal": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "maximum_vertical": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "region_origin": {
+          "type": "string",
+          "enum": [
+            "DECLARED_REGION",
+            "ANALYST_SELECTED",
+            "ALGORITHM_DERIVED"
+          ]
+        },
+        "region_description": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "method_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "method_identifier",
+        "method_kind",
+        "method_revision",
+        "method_description",
+        "qualification_state",
+        "qualification_reference"
+      ],
+      "properties": {
+        "method_identifier": {
+          "type": "string",
+          "minLength": 5,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+        },
+        "method_kind": {
+          "type": "string",
+          "enum": [
+            "MANUAL_EXAMINATION",
+            "DETERMINISTIC_CALCULATION",
+            "MODEL_ASSISTANCE",
+            "DOCUMENT_INSPECTION",
+            "INDEPENDENT_REVIEW",
+            "SYNTHETIC_FIXTURE_METHOD"
+          ]
+        },
+        "method_revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "method_description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "qualification_state": {
+          "type": "string",
+          "enum": [
+            "NOT_EXAMINED",
+            "QUALIFIED_WITHIN_SCOPE",
+            "FAILED_REQUIREMENT",
+            "SYNTHETIC_FIXTURE_ONLY"
+          ]
+        },
+        "qualification_reference": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state_marker",
+                "receipt_identifier"
+              ],
+              "properties": {
+                "state_marker": {
+                  "type": "string",
+                  "enum": [
+                    "OBSERVED_VALUE"
+                  ]
+                },
+                "receipt_identifier": {
+                  "type": "string",
+                  "minLength": 5,
+                  "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state_marker",
+                "reason_text"
+              ],
+              "properties": {
+                "state_marker": {
+                  "type": "string",
+                  "enum": [
+                    "UNKNOWN"
+                  ]
+                },
+                "reason_text": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "measurement_uncertainty": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state_marker",
+            "absolute_uncertainty",
+            "uncertainty_basis"
+          ],
+          "properties": {
+            "state_marker": {
+              "type": "string",
+              "enum": [
+                "OBSERVED_VALUE"
+              ]
+            },
+            "absolute_uncertainty": {
+              "type": "number",
+              "minimum": 0
+            },
+            "uncertainty_basis": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "state_marker",
+            "reason_text"
+          ],
+          "properties": {
+            "state_marker": {
+              "type": "string",
+              "enum": [
+                "UNKNOWN",
+                "NOT_APPLICABLE"
+              ]
+            },
+            "reason_text": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      ]
+    },
+    "evidence_value": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value_kind",
+            "statement_text"
+          ],
+          "properties": {
+            "value_kind": {
+              "type": "string",
+              "enum": [
+                "DIRECT_OBSERVATION",
+                "MANUAL_ANNOTATION",
+                "MODEL_CANDIDATE",
+                "DOCUMENTED_ASSERTION"
+              ]
+            },
+            "statement_text": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value_kind",
+            "numeric_value",
+            "measurement_unit",
+            "uncertainty"
+          ],
+          "properties": {
+            "value_kind": {
+              "type": "string",
+              "enum": [
+                "NUMERIC_MEASUREMENT"
+              ]
+            },
+            "numeric_value": {
+              "type": "number"
+            },
+            "measurement_unit": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uncertainty": {
+              "$ref": "#/$defs/measurement_uncertainty"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "value_kind",
+            "state_marker",
+            "reason_text"
+          ],
+          "properties": {
+            "value_kind": {
+              "type": "string",
+              "enum": [
+                "UNRESOLVED_EVIDENCE"
+              ]
+            },
+            "state_marker": {
+              "type": "string",
+              "enum": [
+                "UNKNOWN",
+                "BLOCKED",
+                "NOT_APPLICABLE",
+                "INTEGRITY_FAILURE"
+              ]
+            },
+            "reason_text": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      ]
+    },
+    "evidence_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "evidence_identifier",
+        "source_identifier",
+        "representation_identifier",
+        "region_selection",
+        "method_identifier",
+        "producer_identifier",
+        "execution_receipt",
+        "evidence_value",
+        "supporting_evidence",
+        "limitations"
+      ],
+      "properties": {
+        "evidence_identifier": {
+          "type": "string",
+          "minLength": 5,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+        },
+        "source_identifier": {
+          "type": "string",
+          "minLength": 5,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+        },
+        "representation_identifier": {
+          "type": "string",
+          "minLength": 5,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+        },
+        "region_selection": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state_marker",
+                "region_identifier"
+              ],
+              "properties": {
+                "state_marker": {
+                  "type": "string",
+                  "enum": [
+                    "OBSERVED_VALUE"
+                  ]
+                },
+                "region_identifier": {
+                  "type": "string",
+                  "minLength": 5,
+                  "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state_marker",
+                "reason_text"
+              ],
+              "properties": {
+                "state_marker": {
+                  "type": "string",
+                  "enum": [
+                    "NOT_APPLICABLE"
+                  ]
+                },
+                "reason_text": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          ]
+        },
+        "method_identifier": {
+          "type": "string",
+          "minLength": 5,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+        },
+        "producer_identifier": {
+          "type": "string",
+          "minLength": 5,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+        },
+        "execution_receipt": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state_marker",
+                "receipt_identifier"
+              ],
+              "properties": {
+                "state_marker": {
+                  "type": "string",
+                  "enum": [
+                    "OBSERVED_VALUE"
+                  ]
+                },
+                "receipt_identifier": {
+                  "type": "string",
+                  "minLength": 5,
+                  "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state_marker",
+                "reason_text"
+              ],
+              "properties": {
+                "state_marker": {
+                  "type": "string",
+                  "enum": [
+                    "UNKNOWN"
+                  ]
+                },
+                "reason_text": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          ]
+        },
+        "evidence_value": {
+          "$ref": "#/$defs/evidence_value"
+        },
+        "supporting_evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 5,
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+          },
+          "uniqueItems": true,
+          "minItems": 0
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        }
+      }
+    },
+    "finding_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "finding_identifier",
+        "examination_identifier",
+        "claim_kind",
+        "claim_statement",
+        "finding_state",
+        "supporting_evidence",
+        "contradicting_evidence",
+        "limitations"
+      ],
+      "properties": {
+        "finding_identifier": {
+          "type": "string",
+          "minLength": 5,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+        },
+        "examination_identifier": {
+          "type": "string",
+          "enum": [
+            "visual_lexical_analysis",
+            "visual_grammar",
+            "composition_analysis",
+            "anatomy_analysis",
+            "morphology_analysis",
+            "gesture_analysis",
+            "chromatic_analysis",
+            "tonal_analysis",
+            "surface_analysis",
+            "execution_analysis",
+            "rhythm_analysis",
+            "cadence_analysis",
+            "meter_analysis",
+            "perspective_analysis",
+            "negative_space_analysis",
+            "iconographic_analysis",
+            "narrative_analysis",
+            "technical_forensics",
+            "mathematical_analysis",
+            "preservation_analysis"
+          ]
+        },
+        "claim_kind": {
+          "type": "string",
+          "enum": [
+            "DESCRIPTIVE_OBSERVATION",
+            "QUANTITATIVE_FINDING",
+            "RELATIONAL_FINDING",
+            "INTERPRETIVE_CANDIDATE",
+            "FORENSIC_FINDING",
+            "PRESERVATION_REQUIREMENT"
+          ]
+        },
+        "claim_statement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "finding_state": {
+          "type": "string",
+          "enum": [
+            "PROVISIONAL_CANDIDATE",
+            "EVIDENCE_SUPPORTED",
+            "CONTRADICTED",
+            "UNKNOWN",
+            "BLOCKED",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "supporting_evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 5,
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+          },
+          "uniqueItems": true,
+          "minItems": 0
+        },
+        "contradicting_evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 5,
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+          },
+          "uniqueItems": true,
+          "minItems": 0
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        }
+      }
+    },
+    "review_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "review_identifier",
+        "finding_identifier",
+        "reviewer_identifier",
+        "review_method_identifier",
+        "reviewed_evidence",
+        "independence_state",
+        "independence_reference",
+        "review_outcome",
+        "review_statement"
+      ],
+      "properties": {
+        "review_identifier": {
+          "type": "string",
+          "minLength": 5,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+        },
+        "finding_identifier": {
+          "type": "string",
+          "minLength": 5,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+        },
+        "reviewer_identifier": {
+          "type": "string",
+          "minLength": 5,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+        },
+        "review_method_identifier": {
+          "type": "string",
+          "minLength": 5,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+        },
+        "reviewed_evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 5,
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+          },
+          "uniqueItems": true,
+          "minItems": 0
+        },
+        "independence_state": {
+          "type": "string",
+          "enum": [
+            "INDEPENDENCE_UNVERIFIED",
+            "INDEPENDENCE_DOCUMENTED",
+            "DEPENDENT_REVIEW"
+          ]
+        },
+        "independence_reference": {
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state_marker",
+                "receipt_identifier"
+              ],
+              "properties": {
+                "state_marker": {
+                  "type": "string",
+                  "enum": [
+                    "OBSERVED_VALUE"
+                  ]
+                },
+                "receipt_identifier": {
+                  "type": "string",
+                  "minLength": 5,
+                  "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+                }
+              }
+            },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "state_marker",
+                "reason_text"
+              ],
+              "properties": {
+                "state_marker": {
+                  "type": "string",
+                  "enum": [
+                    "UNKNOWN"
+                  ]
+                },
+                "reason_text": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          ]
+        },
+        "review_outcome": {
+          "type": "string",
+          "enum": [
+            "NOT_EXAMINED",
+            "SUPPORTED_WITHIN_SCOPE",
+            "CONTRADICTED",
+            "INCONCLUSIVE",
+            "BLOCKED"
+          ]
+        },
+        "review_statement": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "obligation_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "obligation_identifier",
+        "examination_identifier",
+        "requirement_level",
+        "obligation_state",
+        "finding_references",
+        "review_references",
+        "disposition_reason"
+      ],
+      "properties": {
+        "obligation_identifier": {
+          "type": "string",
+          "minLength": 5,
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+        },
+        "examination_identifier": {
+          "type": "string",
+          "enum": [
+            "visual_lexical_analysis",
+            "visual_grammar",
+            "composition_analysis",
+            "anatomy_analysis",
+            "morphology_analysis",
+            "gesture_analysis",
+            "chromatic_analysis",
+            "tonal_analysis",
+            "surface_analysis",
+            "execution_analysis",
+            "rhythm_analysis",
+            "cadence_analysis",
+            "meter_analysis",
+            "perspective_analysis",
+            "negative_space_analysis",
+            "iconographic_analysis",
+            "narrative_analysis",
+            "technical_forensics",
+            "mathematical_analysis",
+            "preservation_analysis"
+          ]
+        },
+        "requirement_level": {
+          "type": "string",
+          "enum": [
+            "MANDATORY_REQUIREMENT",
+            "OPTIONAL_REQUIREMENT",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "obligation_state": {
+          "type": "string",
+          "enum": [
+            "PENDING_DEFINITION",
+            "PENDING_EXAMINATION",
+            "SATISFIED_WITHIN_SCOPE",
+            "BLOCKED",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "finding_references": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 5,
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+          },
+          "uniqueItems": true,
+          "minItems": 0
+        },
+        "review_references": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 5,
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.:-]*$"
+          },
+          "uniqueItems": true,
+          "minItems": 0
+        },
+        "disposition_reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

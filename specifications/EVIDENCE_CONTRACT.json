@@ -1,0 +1,76 @@
+{
+  "schema_identifier": "visual-evidence-contract/0.1",
+  "contract_status": "PROVISIONAL_CANDIDATE",
+  "authority_effect": "NO_AUTHORITY_GRANTED",
+  "source_revision": "f258fb9d8355342e6890acff74e2f8b9293bf399",
+  "examination_registry": "EXAMINATION_CONTRACT_REGISTRY.json",
+  "structural_schema": "EVIDENCE_RECORD_SCHEMA.json",
+  "record_families": [
+    "source_record",
+    "representation_record",
+    "coordinate_frame_record",
+    "region_record",
+    "method_record",
+    "evidence_record",
+    "finding_record",
+    "review_record",
+    "obligation_record"
+  ],
+  "semantic_constraints": [
+    {
+      "constraint_identifier": "source_identity",
+      "contract_statement": "Every representation resolves to one registered source identity. Source-root encoded representations bind exact encoded digest and byte count. A source declaration or matching expected digest is not independent provenance or permission.",
+      "qualification_state": "NOT_EXAMINED"
+    },
+    {
+      "constraint_identifier": "representation_lineage",
+      "contract_statement": "Every non-root representation resolves its parent within the same source lineage and declares its method and revision. Reject cycles, orphan references and cross-source parent substitutions. Preserve encoded digest, payload digest and geometry-bound raster identity as distinct concepts.",
+      "qualification_state": "NOT_EXAMINED"
+    },
+    {
+      "constraint_identifier": "coordinate_integrity",
+      "contract_statement": "Every frame resolves its representation. For half-open pixel boxes require 0 <= minimum < maximum <= dimension on both axes. Mapping between frames requires explicit supporting evidence; equal dimensions do not establish registration.",
+      "qualification_state": "NOT_EXAMINED"
+    },
+    {
+      "constraint_identifier": "evidence_references",
+      "contract_statement": "Each evidence record resolves source, representation, method and any selected region. The region frame must resolve to the same representation unless a separately qualified mapping contract applies; this candidate does not implement such exceptions. Supporting evidence references resolve without cycles.",
+      "qualification_state": "NOT_EXAMINED"
+    },
+    {
+      "constraint_identifier": "finding_support",
+      "contract_statement": "Findings resolve an examination from the twenty-discipline registry. Supported findings require applicable, attributable evidence; unresolved observations and model candidates cannot independently support deterministic measurements. Preserve contradictions and limitations; no last-write-wins.",
+      "qualification_state": "NOT_EXAMINED"
+    },
+    {
+      "constraint_identifier": "method_qualification",
+      "contract_statement": "A method declaration or historical test record is not a qualified binding. A required receipt must be resolved, version-matched and applicable to the declared operation. This schema does not authenticate receipts or select resource ceilings.",
+      "qualification_state": "NOT_EXAMINED"
+    },
+    {
+      "constraint_identifier": "review_independence",
+      "contract_statement": "A review identifies its reviewer, method, actual inspected evidence and outcome. Different identifiers alone do not establish independence; documented independence requires externally grounded evidence. A dependent or unexamined review cannot satisfy independent acceptance.",
+      "qualification_state": "NOT_EXAMINED"
+    },
+    {
+      "constraint_identifier": "obligation_accounting",
+      "contract_statement": "Mandatory obligations remain pending or blocked until every required finding and applicable review satisfies its actual contract. Inapplicable or omitted obligations need explicit reasons. No acceptance from a count of completed records.",
+      "qualification_state": "NOT_EXAMINED"
+    },
+    {
+      "constraint_identifier": "authority_and_survival",
+      "contract_statement": "All records are inert. Authorization, publication, retention, error response and resource limits remain outside the bundle. Protect original encoded bytes, prior generations and lineage. Do not interpret source literals as sentinel controls.",
+      "qualification_state": "NOT_EXAMINED"
+    },
+    {
+      "constraint_identifier": "historical_compatibility",
+      "contract_statement": "Existing instrument identifiers, field names, external format terms and historical sentinels are preserved. Adapters require field-specific conversion, digest-domain separation, and fresh qualification; do not silently rename or infer mappings.",
+      "qualification_state": "NOT_EXAMINED"
+    }
+  ],
+  "runtime_validation_status": "NOT_IMPLEMENTED",
+  "receipt_resolution_status": "PENDING_DEFINITION",
+  "profile_binding_status": "PENDING_DEFINITION",
+  "resource_budget_status": "PENDING_DEFINITION",
+  "acceptance_status": "ACCEPTANCE_NOT_ASSESSED"
+}

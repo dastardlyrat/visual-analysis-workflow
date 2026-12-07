@@ -1,0 +1,167 @@
+{
+  "schema_identifier": "visual-evidence-bundle/0.1",
+  "bundle_identifier": "synthetic-evidence-example",
+  "scope_mode": "SYNTHETIC_SIMULATION_FIXTURE",
+  "authority_effect": "NO_AUTHORITY_GRANTED",
+  "source_records": [
+    {
+      "source_identifier": "source-synthetic-grid",
+      "encoded_digest": "d9c71dec324884f30f1db2ccf1dc9c857d46b3c02f7c0a3a1a702fd8f5dc1803",
+      "encoded_byte_count": 39,
+      "format_label": "ASCII PGM synthetic fixture; not supported by the existing registration prototype",
+      "custody_state": "AVAILABLE",
+      "registration_receipt": {
+        "state_marker": "UNKNOWN",
+        "reason_text": "No registration instrument was invoked."
+      },
+      "rights_reference": {
+        "state_marker": "BLOCKED",
+        "reason_text": "No operational or publication authority inferred from fixture."
+      }
+    }
+  ],
+  "representation_records": [
+    {
+      "representation_identifier": "representation-synthetic-grid",
+      "source_identifier": "source-synthetic-grid",
+      "payload_digest": "d9c71dec324884f30f1db2ccf1dc9c857d46b3c02f7c0a3a1a702fd8f5dc1803",
+      "payload_byte_count": 39,
+      "representation_kind": "ENCODED_SOURCE",
+      "parent_representation": {
+        "state_marker": "SOURCE_ROOT"
+      },
+      "method_identifier": "method-fixture-declaration",
+      "representation_descriptor": "Exact ASCII PGM file; the pixel frame is declared by its synthetic construction, not a registration receipt."
+    }
+  ],
+  "coordinate_frame_records": [
+    {
+      "frame_identifier": "frame-synthetic-grid",
+      "representation_identifier": "representation-synthetic-grid",
+      "width_pixels": 4,
+      "height_pixels": 3,
+      "origin_convention": "TOP_LEFT",
+      "axis_convention": "RIGHTWARD_DOWNWARD",
+      "coordinate_convention": "PIXEL_INDEX_HALF_OPEN_BOXES",
+      "mapping_to_parent": {
+        "state_marker": "UNKNOWN",
+        "reason_text": "Root representation has no parent frame; no mapping asserted."
+      }
+    }
+  ],
+  "region_records": [
+    {
+      "region_identifier": "region-synthetic-center",
+      "frame_identifier": "frame-synthetic-grid",
+      "minimum_horizontal": 1,
+      "minimum_vertical": 1,
+      "maximum_horizontal": 3,
+      "maximum_vertical": 2,
+      "region_origin": "DECLARED_REGION",
+      "region_description": "Two horizontal samples in the middle row, half-open box [1,3) x [1,2)."
+    }
+  ],
+  "method_records": [
+    {
+      "method_identifier": "method-fixture-declaration",
+      "method_kind": "SYNTHETIC_FIXTURE_METHOD",
+      "method_revision": "fixture/0.1",
+      "method_description": "Declare the known synthetic grid and derive rectangle area using integer bounds. No production instrument invoked.",
+      "qualification_state": "SYNTHETIC_FIXTURE_ONLY",
+      "qualification_reference": {
+        "state_marker": "UNKNOWN",
+        "reason_text": "No independent qualification receipt."
+      }
+    },
+    {
+      "method_identifier": "method-fixture-review",
+      "method_kind": "INDEPENDENT_REVIEW",
+      "method_revision": "fixture/0.1",
+      "method_description": "Placeholder for a future separately attributable review.",
+      "qualification_state": "NOT_EXAMINED",
+      "qualification_reference": {
+        "state_marker": "UNKNOWN",
+        "reason_text": "No review performed."
+      }
+    }
+  ],
+  "evidence_records": [
+    {
+      "evidence_identifier": "evidence-rectangle-area",
+      "source_identifier": "source-synthetic-grid",
+      "representation_identifier": "representation-synthetic-grid",
+      "region_selection": {
+        "state_marker": "OBSERVED_VALUE",
+        "region_identifier": "region-synthetic-center"
+      },
+      "method_identifier": "method-fixture-declaration",
+      "producer_identifier": "producer-fixture-author",
+      "execution_receipt": {
+        "state_marker": "UNKNOWN",
+        "reason_text": "Synthetic calculation, not a runtime receipt."
+      },
+      "evidence_value": {
+        "value_kind": "NUMERIC_MEASUREMENT",
+        "numeric_value": 2,
+        "measurement_unit": "square_pixel",
+        "uncertainty": {
+          "state_marker": "OBSERVED_VALUE",
+          "absolute_uncertainty": 0,
+          "uncertainty_basis": "Exact integer rectangle area in declared synthetic coordinates; not a physical measurement."
+        }
+      },
+      "supporting_evidence": [],
+      "limitations": [
+        "No semantic segmentation, optical calibration, recognition or instrument qualification."
+      ]
+    }
+  ],
+  "finding_records": [
+    {
+      "finding_identifier": "finding-rectangle-area",
+      "examination_identifier": "mathematical_analysis",
+      "claim_kind": "QUANTITATIVE_FINDING",
+      "claim_statement": "The declared rectangle contains two pixel positions.",
+      "finding_state": "PROVISIONAL_CANDIDATE",
+      "supporting_evidence": [
+        "evidence-rectangle-area"
+      ],
+      "contradicting_evidence": [],
+      "limitations": [
+        "Synthetic fixture only; not a claim about artwork."
+      ]
+    }
+  ],
+  "review_records": [
+    {
+      "review_identifier": "review-rectangle-pending",
+      "finding_identifier": "finding-rectangle-area",
+      "reviewer_identifier": "reviewer-not-assigned",
+      "review_method_identifier": "method-fixture-review",
+      "reviewed_evidence": [],
+      "independence_state": "INDEPENDENCE_UNVERIFIED",
+      "independence_reference": {
+        "state_marker": "UNKNOWN",
+        "reason_text": "No independent reviewer appointed."
+      },
+      "review_outcome": "NOT_EXAMINED",
+      "review_statement": "Await a separately governed review; this record is a placeholder."
+    }
+  ],
+  "obligation_records": [
+    {
+      "obligation_identifier": "obligation-mathematical-example",
+      "examination_identifier": "mathematical_analysis",
+      "requirement_level": "MANDATORY_REQUIREMENT",
+      "obligation_state": "PENDING_EXAMINATION",
+      "finding_references": [
+        "finding-rectangle-area"
+      ],
+      "review_references": [
+        "review-rectangle-pending"
+      ],
+      "disposition_reason": "A structurally representable finding does not satisfy independent review."
+    }
+  ],
+  "acceptance_state": "ACCEPTANCE_WITHHELD"
+}

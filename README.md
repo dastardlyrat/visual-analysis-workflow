@@ -42,6 +42,12 @@ The research is organized into twenty examination disciplines, from visual vocab
 - [Master Examination Contract Registry](specifications/EXAMINATION_CONTRACT_REGISTRY.md): twenty candidate contracts with evidence and claim boundaries.
 - [Machine-readable contract registry](specifications/EXAMINATION_CONTRACT_REGISTRY.json): inert research data; capability and profile bindings remain outstanding.
 
+## Evidence and qualification architecture
+
+- [Evidence contracts](specifications/EVIDENCE_CONTRACT.md): source identity, representation lineage, coordinate frames, region-bound evidence, findings, counterevidence, review and obligations.
+- [Machine-readable evidence contract](specifications/EVIDENCE_CONTRACT.json) and [draft structural schema](specifications/EVIDENCE_RECORD_SCHEMA.json): proposed data contracts, not a runtime validator.
+- [Synthetic evidence example](fixtures/evidence-contract/README.md): exact source bytes, a declared two-pixel region and a deliberately unaccepted finding.
+
 ## Begin examining
 
 - [Operational specification](specifications/VISUAL_WORKFLOW.md) and [structured representation](specifications/VISUAL_WORKFLOW.json)
