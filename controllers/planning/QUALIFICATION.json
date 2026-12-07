@@ -1,0 +1,42 @@
+{
+  "schema_identifier": "visual-planning-controller-qualification/0.1",
+  "qualification_state": "LOCAL_SYNTHETIC_TESTS_PASSED",
+  "authority_effect": "NO_AUTHORITY_GRANTED",
+  "baseline_commit": "a1e170d88d2ca96317eb3a63d1a1437e10c21e9b",
+  "environment": {
+    "python_version": "3.13.5",
+    "dependencies": "PYTHON_STANDARD_LIBRARY"
+  },
+  "tested_files": [
+    {
+      "filename": "planning_controller.py",
+      "sha256": "1228a37870b284e2cc734eb5360f47161fea6c38f4e447264e1a8245e0ea026f",
+      "git_blob": "8511d5ba76ddaa2d7f40ba468666048c289f186d"
+    },
+    {
+      "filename": "test_planning_controller.py",
+      "sha256": "a98860e71ec2a611ee6dd4e950a22cee20ba607582ec2f456b0093d5a2206cbd",
+      "git_blob": "d0bcf4e80569af5140ac5e001fe09be683440e93"
+    }
+  ],
+  "ordinary_passed": 20,
+  "optimized_passed": 20,
+  "test_count_per_mode": 20,
+  "scope": "Reduced synthetic dependency registry and caller-asserted operation facts. Actual repository registry inspected separately for structural compatibility, not executed in Python.",
+  "registry_static_inspection": {
+    "node_count": 40,
+    "fact_kind_count": 45,
+    "max_groups": 10,
+    "max_alternatives": 2,
+    "baseline_sha256": "f4e6be68b9428af12d27c4dc12916979581450b05d436925b3b806dfaa0ae0e6"
+  },
+  "limitations": [
+    "No trust resolution, evidence retrieval, source/operation context derivation, producer graph expansion or automatic dispatch.",
+    "Caller supplies exact scope and operation digests; equality checks do not authenticate those identities. Evidence digests are syntactic references only.",
+    "No cross-operation fact propagation. All submitted valid operation records are accounted for; expected profile obligation membership, omitted operations and revision continuity are not yet independently checked.",
+    "Registry input is a digest-bound candidate; the expected digest must come from an independently governed boundary. Extra descriptive registry fields are not interpreted.",
+    "Input/count limits are local bounds, not OS-enforced time or memory isolation. A full identifier scan, prior suites, real-registry Python execution, adversarial mutation harness and independent review remain outstanding."
+  ],
+  "dispatch_state": "DISPATCH_DISABLED",
+  "acceptance_state": "NOT_EVALUATED"
+}

@@ -67,6 +67,11 @@ The research is organized into twenty examination disciplines, from visual vocab
 - [Dependency Resolution](specifications/DEPENDENCY_RESOLUTION.md) and [machine-readable prerequisite contract](specifications/DEPENDENCY_RESOLUTION.json): 40 planning nodes, 45 scoped fact kinds and explicit all-of/any-of prerequisite groups. Blocked branches retain their obligations without automatically blocking unrelated examinations.
 - [Synthetic planning scenarios](fixtures/dependency-resolution/README.md): 10 cases and 15 construction-time truth-table checks. No callable dispatch, receipt resolution or acceptance authority is implemented.
 
+## Planning controller foundation
+
+- [Planning-only controller](controllers/planning/README.md): bounded, digest-bound evaluation of declared prerequisite groups against operation-scoped caller assertions. 20/20 synthetic tests in ordinary and optimized Python. No receipt resolution, automatic dispatch or acceptance.
+- Submitted obligations are retained; complete study-profile conservation and independently admitted evidence remain outstanding.
+
 ## Begin examining
 
 - [Operational specification](specifications/VISUAL_WORKFLOW.md) and [structured representation](specifications/VISUAL_WORKFLOW.json)

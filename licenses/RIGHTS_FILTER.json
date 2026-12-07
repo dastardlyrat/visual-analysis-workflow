@@ -673,6 +673,30 @@
       "baseline_git_blob": "GENERATED_AFTER_BASELINE",
       "rights_disposition": "MIT_PROCEDURE",
       "basis": "Generic supplied-mask adapter and synthetic test procedure; no original artwork or proprietary fingerprint."
+    },
+    {
+      "file_path": "controllers/planning/planning_controller.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic planning-only controller, synthetic tests and qualification notes; no proprietary source or fingerprint."
+    },
+    {
+      "file_path": "controllers/planning/test_planning_controller.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic planning-only controller, synthetic tests and qualification notes; no proprietary source or fingerprint."
+    },
+    {
+      "file_path": "controllers/planning/README.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic planning-only controller, synthetic tests and qualification notes; no proprietary source or fingerprint."
+    },
+    {
+      "file_path": "controllers/planning/QUALIFICATION.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic planning-only controller, synthetic tests and qualification notes; no proprietary source or fingerprint."
     }
   ],
   "previous_baseline_commit": "6696654abdc3738d15765073b5d9227ef2069987"

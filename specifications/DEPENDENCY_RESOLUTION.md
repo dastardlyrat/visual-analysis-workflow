@@ -192,3 +192,7 @@ The fixture that assumes a qualified materialization method is a hypothetical re
 - Independent tests of obligation conservation, alternative admissibility and localized hardwall propagation.
 
 The present contract checks references and finite abstract truth-table cases only. It does not implement the full semantic rules, resolve receipts, prove producer graph acyclicity, establish resource limits, execute instruments or qualify external acceptance. All original and restricted materials remain unchanged.
+
+## Subsequent implementation — planning-only controller
+
+The [planning controller foundation](../controllers/planning/README.md) implements bounded evaluation of already-declared prerequisite groups with scoped caller assertions. 20 synthetic tests passed per Python mode. It does not implement the full dependency contract: independent fact resolution, complete obligation membership, producer traversal, operational binding and acceptance remain outstanding. The original JSON planning contract is retained unchanged as the baseline.
