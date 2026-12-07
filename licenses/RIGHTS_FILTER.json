@@ -745,6 +745,30 @@
       "baseline_git_blob": "GENERATED_AFTER_BASELINE",
       "rights_disposition": "MIT_PROCEDURE",
       "basis": "Generic receipt-reference checker, synthetic tests and qualification documentation; no proprietary material."
+    },
+    {
+      "file_path": "controllers/fact-admission/fact_admission.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic signed-review verifier, synthetic tests and documentation; no keys, proprietary source or third-party library bundled."
+    },
+    {
+      "file_path": "controllers/fact-admission/test_fact_admission.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic signed-review verifier, synthetic tests and documentation; no keys, proprietary source or third-party library bundled."
+    },
+    {
+      "file_path": "controllers/fact-admission/README.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic signed-review verifier, synthetic tests and documentation; no keys, proprietary source or third-party library bundled."
+    },
+    {
+      "file_path": "controllers/fact-admission/QUALIFICATION.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic signed-review verifier, synthetic tests and documentation; no keys, proprietary source or third-party library bundled."
     }
   ],
   "previous_baseline_commit": "6696654abdc3738d15765073b5d9227ef2069987"

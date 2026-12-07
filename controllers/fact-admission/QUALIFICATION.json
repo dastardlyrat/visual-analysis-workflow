@@ -1,0 +1,36 @@
+{
+  "schema_identifier": "visual-signed-review-qualification/0.1",
+  "baseline_commit": "974c26ef53294020dc64332be003ae9b280353d6",
+  "qualification_state": "LOCAL_SYNTHETIC_TESTS_PASSED",
+  "environment": {
+    "python_version": "3.13.5",
+    "cryptography_version": "46.0.4"
+  },
+  "tested_files": [
+    {
+      "filename": "fact_admission.py",
+      "sha256": "1d39969c6d4aba2102d5326b967323e7f9b09d41f1acbe4065b0933ead986fcd",
+      "git_blob": "fca8443ce2c5e9383fef0f6dfd2557633721958f"
+    },
+    {
+      "filename": "test_fact_admission.py",
+      "sha256": "d8671b63a88602a65565abf77f79ba6efa76c4200c63ca1af7ccf469bc8f4e9a",
+      "git_blob": "f2d63bec1f0c9957640c296fb7586cea61b383b8"
+    }
+  ],
+  "ordinary_passed": 20,
+  "optimized_passed": 20,
+  "test_count_per_mode": 20,
+  "scope": "Synthetic signed review decisions using ephemeral Ed25519 keys; no real provider, trust root or independent reviewer.",
+  "limitations": [
+    "External grant custody and current epoch are caller-supplied; independence evidence reference is not resolved.",
+    "Actual receipt catalog integration, factual truth, producer identity and institutional independence remain unverified.",
+    "Epoch equality is not durable monotonicity, live revocation or replay prevention.",
+    "Only five non-authority fact identifiers are reviewable. No planner fact emission or authority grant.",
+    "Test environment dependency version observed, not enforced at runtime; native build qualification and resource isolation remain outstanding.",
+    "No simultaneous full regression, full naming scan or independently qualified harness."
+  ],
+  "dispatch_state": "DISPATCH_DISABLED",
+  "authority_effect": "NO_AUTHORITY_GRANTED",
+  "acceptance_state": "NOT_EVALUATED"
+}

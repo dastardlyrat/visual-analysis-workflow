@@ -81,6 +81,10 @@ The research is organized into twenty examination disciplines, from visual vocab
 
 - [Receipt-reference resolver](controllers/receipt-resolution/README.md): exact catalog membership, context binding, receipt and evidence byte verification; 16/16 local synthetic tests in each Python mode. External trust, factual admission and planner integration remain unverified. No dispatch or acceptance.
 
+## Signed review decision boundary
+
+- [Signed-review verification](controllers/fact-admission/README.md): scoped Ed25519 reviewer decisions against an externally pinned grant and epoch. Twenty synthetic tests passed per Python mode. Actual independent grant custody, evidence truth, receipt-catalog integration and fact admission remain outstanding; no dispatch or acceptance.
+
 ## Begin examining
 
 - [Operational specification](specifications/VISUAL_WORKFLOW.md) and [structured representation](specifications/VISUAL_WORKFLOW.json)

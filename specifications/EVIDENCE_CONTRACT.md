@@ -133,3 +133,7 @@ No runtime evidence validator, receipt resolver, instrument adapter, controller 
 ## Subsequent receipt-reference implementation
 
 The [scoped receipt-reference resolver](../controllers/receipt-resolution/README.md) checks exact catalog membership, scope, operation, method binding, receipt bytes and evidence bytes. Local synthetic tests passed 16/16 in both Python modes. Independent trust, semantic admission, receipt-ID mapping and planner integration remain outstanding; the original evidence JSON contract is unchanged.
+
+## Subsequent signed-review decision boundary
+
+The [signed-review verifier](../controllers/fact-admission/README.md) checks an exact externally pinned grant, epoch, receipt, evidence and Ed25519 signature. Twenty synthetic tests passed in each Python mode. External custody, independence, receipt-catalog integration and actual fact admission remain separate hardwalls. The evidence JSON contract remains unchanged.
