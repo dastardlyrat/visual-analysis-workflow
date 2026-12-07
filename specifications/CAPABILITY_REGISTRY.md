@@ -122,3 +122,7 @@ The historical gap described above now has a [separate implementation](../instru
 ## Managed-color identity — subsequent development
 
 The [managed-color identity adapter](../instruments/managed-color-identity/README.md) establishes a separate descriptor-bound identity for transformed pixels. It composes the existing materialization and color converter and refuses cross-domain digest substitution. Local synthetic tests passed 12/12 in both Python modes. Only same-profile sRGB transformation is exercised by the positive fixture. No controller binding or independent acceptance is qualified.
+
+## Supplied-mask provenance — subsequent development
+
+The [supplied-mask provenance adapter](../instruments/supplied-mask-provenance/README.md) binds a caller-supplied mask to exact annotation bytes, study scope and verified stored raster. Both measurement and same-frame comparison passed local synthetic qualification (15/15 in each Python mode). This does not resolve semantic segmentation, independently verified annotation provenance or operational binding. Cross-frame comparisons remain outside the profile.

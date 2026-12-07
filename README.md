@@ -55,6 +55,8 @@ The research is organized into twenty examination disciplines, from visual vocab
 
 - [Managed-color identity adapter](instruments/managed-color-identity/README.md): separate identity domain for explicitly transformed pixels; 12/12 local synthetic tests per Python mode. Stored-raster identity remains distinct.
 
+- [Supplied-mask provenance adapter](instruments/supplied-mask-provenance/README.md): verified stored-frame geometric measurement and comparison with bound annotation identity; 15/15 synthetic tests in both modes. Semantic recognition is unqualified.
+
 ## Examination profiles
 
 - [Examination Profile Registry](specifications/EXAMINATION_PROFILE_REGISTRY.md) and [machine-readable profile matrix](specifications/EXAMINATION_PROFILE_REGISTRY.json): ten original research purposes, twenty examination disciplines and 200 proposed default obligation bindings.

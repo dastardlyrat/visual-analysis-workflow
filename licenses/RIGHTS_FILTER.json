@@ -649,6 +649,30 @@
       "baseline_git_blob": "GENERATED_AFTER_BASELINE",
       "rights_disposition": "MIT_PROCEDURE",
       "basis": "Generic adapter, synthetic tests and qualification documentation; no proprietary source or embedded third-party profile artifacts."
+    },
+    {
+      "file_path": "instruments/supplied-mask-provenance/mask_provenance.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic supplied-mask adapter and synthetic test procedure; no original artwork or proprietary fingerprint."
+    },
+    {
+      "file_path": "instruments/supplied-mask-provenance/test_mask_provenance.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic supplied-mask adapter and synthetic test procedure; no original artwork or proprietary fingerprint."
+    },
+    {
+      "file_path": "instruments/supplied-mask-provenance/README.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic supplied-mask adapter and synthetic test procedure; no original artwork or proprietary fingerprint."
+    },
+    {
+      "file_path": "instruments/supplied-mask-provenance/QUALIFICATION.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic supplied-mask adapter and synthetic test procedure; no original artwork or proprietary fingerprint."
     }
   ],
   "previous_baseline_commit": "6696654abdc3738d15765073b5d9227ef2069987"

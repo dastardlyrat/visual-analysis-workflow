@@ -360,6 +360,17 @@
       "qualification_reference": {
         "state_marker": "HISTORICAL_GROUP_RESULTS_ONLY",
         "group_identifier": "spatial_instruments_32_tests"
+      },
+      "provenance_adapter": {
+        "module_path": "instruments/supplied-mask-provenance/mask_provenance.py",
+        "entrypoints": [
+          "execute_mask_measurement"
+        ],
+        "sha256": "4e4a2ca695b075196457fe4d2a95acc17f94203774adc4c2abc2545b97d62a7f",
+        "qualification_reference": "instruments/supplied-mask-provenance/QUALIFICATION.json",
+        "qualification_state": "LOCAL_SYNTHETIC_TESTS_PASSED",
+        "binding_state": "BINDING_NOT_QUALIFIED",
+        "scope": "Supplied binary masks on one verified stored-raster frame with caller-bound scope and annotation identity; geometric contribution only."
       }
     },
     {
@@ -389,6 +400,17 @@
       "qualification_reference": {
         "state_marker": "HISTORICAL_GROUP_RESULTS_ONLY",
         "group_identifier": "spatial_instruments_32_tests"
+      },
+      "provenance_adapter": {
+        "module_path": "instruments/supplied-mask-provenance/mask_provenance.py",
+        "entrypoints": [
+          "execute_mask_comparison"
+        ],
+        "sha256": "4e4a2ca695b075196457fe4d2a95acc17f94203774adc4c2abc2545b97d62a7f",
+        "qualification_reference": "instruments/supplied-mask-provenance/QUALIFICATION.json",
+        "qualification_state": "LOCAL_SYNTHETIC_TESTS_PASSED",
+        "binding_state": "BINDING_NOT_QUALIFIED",
+        "scope": "Supplied binary masks on one verified stored-raster frame with caller-bound scope and annotation identity; geometric contribution only."
       }
     },
     {
@@ -864,7 +886,8 @@
     {
       "blocker_identifier": "semantic_mask_gap",
       "blocked_capability_reference": "supplied_mask_measurement",
-      "reason_text": "Supplied-mask geometry has no qualified semantic mask producer."
+      "reason_text": "Supplied-mask provenance and same-stored-frame geometry adapter locally tested. No qualified semantic mask producer, independent provenance admission or operational binding is established.",
+      "resolution_state": "SEMANTIC_RECOGNITION_REMAINS_BLOCKED"
     },
     {
       "blocker_identifier": "independence_binding_gap",

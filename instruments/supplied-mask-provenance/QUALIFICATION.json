@@ -1,0 +1,49 @@
+{
+  "schema_identifier": "visual-supplied-mask-provenance-qualification/0.1",
+  "qualification_state": "LOCAL_SYNTHETIC_TESTS_PASSED",
+  "authority_effect": "NO_AUTHORITY_GRANTED",
+  "baseline_commit": "115d1e0f7020638b6faaed848bdec21f3c502d9c",
+  "environment": {
+    "python_version": "3.13.5",
+    "network_checkout": "UNAVAILABLE",
+    "source_acquisition": "PINNED_REMOTE_TEXT_TRANSCRIPTION_VERIFIED_AGAINST_GIT_BLOBS"
+  },
+  "dependency_records": [
+    {
+      "path": "instruments/spatial-analysis/coordinate_registry.py",
+      "git_blob": "3d94f9b76b45376f2e64462a1c10f4ce4ae655ef",
+      "sha256": "2f647cb5bad01bc9432ca09840324da3b943b89c3b58dc8f18c0bf2c9009a73c"
+    },
+    {
+      "path": "instruments/spatial-analysis/mask_geometry.py",
+      "git_blob": "99886d4ec61a7a78438d0e48c84c784967251463",
+      "sha256": "2495d36bda3d58f242850052c2adff005113d9ee6d236afbb19ed32c59e9a8dd"
+    }
+  ],
+  "tested_files": [
+    {
+      "filename": "mask_provenance.py",
+      "sha256": "4e4a2ca695b075196457fe4d2a95acc17f94203774adc4c2abc2545b97d62a7f",
+      "git_blob": "91aed8bf0070455d8272c8321d868bd160824558"
+    },
+    {
+      "filename": "test_mask_provenance.py",
+      "sha256": "51c6d67128a1ee3c0a69bff2d718269a39907a9e3a41c0b620848255e0da5244",
+      "git_blob": "e6fa50e021b3de1e52f6c2878fc328393f8cc1eb"
+    }
+  ],
+  "ordinary_passed": 15,
+  "optimized_passed": 15,
+  "test_count_per_mode": 15,
+  "scope": "Synthetic 3 by 3 stored raster and binary masks; actual pinned coordinate and mask geometry modules; no image decoding, independent annotation admission, or semantic recognition.",
+  "limitations": [
+    "Expected scope, raster and annotation identities are supplied by a caller. Their correspondence does not prove custody, producer identity, source-byte provenance, authorization or semantic correctness.",
+    "Only the same stored frame is admitted; cross-image, managed-color, display-orientation and transformed-mask correspondence remain outside the profile.",
+    "Mask comparison is geometric only, including when semantic candidates differ. Equal mask bytes do not imply equal annotation identities.",
+    "A matching annotation digest does not establish independently verified producer provenance; no semantic segmentation provider qualified.",
+    "Resource limits are local input limits, not enforced time or memory isolation; adversarial harness and independent review remain outstanding.",
+    "Existing instrument suites were not rerun; no full naming scan conducted."
+  ],
+  "dispatch_state": "DISPATCH_DISABLED",
+  "acceptance_state": "NOT_EVALUATED"
+}
